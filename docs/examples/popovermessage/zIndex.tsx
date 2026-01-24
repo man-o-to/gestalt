@@ -10,7 +10,7 @@ import {
   Switch,
   TapArea,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

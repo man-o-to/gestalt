@@ -1,4 +1,4 @@
-import { DeviceTypeProvider, Flex, Image, Toast } from 'gestalt';
+import { DeviceTypeProvider, Flex, Image, Toast } from 'morphe';
 
 export default function Example() {
   return (

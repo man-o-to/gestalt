@@ -1,4 +1,4 @@
-import { ChartGraph } from 'gestalt-charts';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Example() {
   const data = [

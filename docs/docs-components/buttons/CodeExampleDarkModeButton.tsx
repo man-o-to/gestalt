@@ -1,4 +1,4 @@
-import { IconButton } from 'gestalt';
+import { IconButton } from 'morphe';
 import trackButtonClick from './trackButtonClick';
 
 type Props = {

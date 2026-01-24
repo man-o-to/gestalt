@@ -1,4 +1,4 @@
-import { Flex, Label, Switch, Text } from 'gestalt';
+import { Flex, Label, Switch, Text } from 'morphe';
 
 export default function SwitchExample() {
   return (

@@ -1,5 +1,5 @@
 import { ComponentProps, useCallback, useMemo, useRef, useState } from 'react';
-import { Button, Dropdown, Flex, GlobalEventsHandlerProvider, Link, Text } from 'gestalt';
+import { Button, Dropdown, Flex, GlobalEventsHandlerProvider, Link, Text } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

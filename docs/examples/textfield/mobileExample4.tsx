@@ -1,5 +1,5 @@
-import { Box } from 'gestalt';
-import { DatePicker } from 'gestalt-datepicker';
+import { Box } from 'morphe';
+import { DatePicker } from 'morphe-datepicker';
 
 export default function Example() {
   return (

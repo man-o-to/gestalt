@@ -1,4 +1,4 @@
-import { Box, Heading } from 'gestalt';
+import { Box, Heading } from 'morphe';
 
 export default function Example() {
   return (

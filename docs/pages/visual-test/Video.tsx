@@ -1,4 +1,4 @@
-import { Box, Video } from 'gestalt';
+import { Box, Video } from 'morphe';
 
 export default function Snapshot() {
   return (

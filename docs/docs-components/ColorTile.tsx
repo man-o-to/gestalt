@@ -1,7 +1,7 @@
-import { Box, Text, useColorScheme } from 'gestalt';
-import { TOKEN_COLOR_TRANSPARENT } from 'gestalt-design-tokens';
-import darkModeTokens from 'gestalt-design-tokens/dist/json/classic/variables-dark.json';
-import tokens from 'gestalt-design-tokens/dist/json/classic/variables-light.json';
+import { Box, Text, useColorScheme } from 'morphe';
+import { TOKEN_COLOR_TRANSPARENT } from 'morphe-design-tokens';
+import darkModeTokens from 'morphe-design-tokens/dist/json/classic/variables-dark.json';
+import tokens from 'morphe-design-tokens/dist/json/classic/variables-light.json';
 
 type Props = {
   token: string | null | undefined;

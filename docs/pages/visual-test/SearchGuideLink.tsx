@@ -1,4 +1,4 @@
-import { Box, SearchGuideLink } from 'gestalt';
+import { Box, SearchGuideLink } from 'morphe';
 
 export default function Screenshot() {
   return (

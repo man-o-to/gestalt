@@ -1,5 +1,5 @@
 import React from 'react';
-import { DefaultLabelProvider, SideNavigation } from 'gestalt';
+import { DefaultLabelProvider, SideNavigation } from 'morphe';
 
 export default function Example() {
   return (

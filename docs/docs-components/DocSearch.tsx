@@ -1,5 +1,5 @@
 import { Fragment, Ref, useCallback, useEffect, useState } from 'react';
-import { Box, FixedZIndex, Icon, IconButton, Tooltip } from 'gestalt';
+import { Box, FixedZIndex, Icon, IconButton, Tooltip } from 'morphe';
 
 const INPUT_ID = 'algolia-doc-search';
 const DEFAULT_VERSION = '/v1';

@@ -1,4 +1,4 @@
-import { Box, TapArea } from 'gestalt';
+import { Box, TapArea } from 'morphe';
 
 export default function Example() {
   return (

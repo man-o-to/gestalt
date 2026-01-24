@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Image, Label, Mask, Switch, TapArea, Text } from 'gestalt';
+import { Box, Flex, Image, Label, Mask, Switch, TapArea, Text } from 'morphe';
 
 export default function Example() {
   const [disabled, setDisabled] = useState(false);

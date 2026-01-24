@@ -1,4 +1,4 @@
-import { Box, Flex, Spinner, useReducedMotion } from 'gestalt';
+import { Box, Flex, Spinner, useReducedMotion } from 'morphe';
 
 export default function Example() {
   const reduced = useReducedMotion();

@@ -1,4 +1,4 @@
-import { Box, Button, Link, Text, Tooltip } from 'gestalt';
+import { Box, Button, Link, Text, Tooltip } from 'morphe';
 
 export default function Example() {
   return (

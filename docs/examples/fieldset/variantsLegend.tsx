@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Checkbox, Fieldset, Flex, Heading, Link, Text } from 'gestalt';
+import { Checkbox, Fieldset, Flex, Heading, Link, Text } from 'morphe';
 
 export default function Example() {
   const [checkedSell, setCheckedSell] = useState(false);

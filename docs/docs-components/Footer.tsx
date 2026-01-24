@@ -1,4 +1,4 @@
-import { Box, Flex, Icon, Link, Text } from 'gestalt';
+import { Box, Flex, Icon, Link, Text } from 'morphe';
 import trackButtonClick from './buttons/trackButtonClick';
 
 const links: ReadonlyArray<{

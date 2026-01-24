@@ -1,5 +1,5 @@
 import { ComponentProps, Fragment, useRef, useState } from 'react';
-import { Box, Button, CompositeZIndex, Dropdown, FixedZIndex } from 'gestalt';
+import { Box, Button, CompositeZIndex, Dropdown, FixedZIndex } from 'morphe';
 
 export default function CustomDisabledDropdown() {
   const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

@@ -1,4 +1,4 @@
-import { Dropdown, IconButton, Image, PageHeader } from 'gestalt';
+import { Dropdown, IconButton, Image, PageHeader } from 'morphe';
 
 export default function IncludeImageExample() {
   return (

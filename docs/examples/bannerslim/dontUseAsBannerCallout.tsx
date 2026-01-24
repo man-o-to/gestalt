@@ -1,4 +1,4 @@
-import { BannerSlim, Box, Flex, Text } from 'gestalt';
+import { BannerSlim, Box, Flex, Text } from 'morphe';
 
 export default function Example() {
   return (

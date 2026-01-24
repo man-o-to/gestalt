@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, SideNavigation } from 'gestalt';
+import { Box, SideNavigation } from 'morphe';
 
 export default function Example() {
   return (

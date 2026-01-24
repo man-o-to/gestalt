@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Checkbox, Fieldset, Flex, Image } from 'gestalt';
+import { Box, Checkbox, Fieldset, Flex, Image } from 'morphe';
 
 export default function CheckboxExample() {
   const [checkedCoral, setCheckedCoral] = useState(false);

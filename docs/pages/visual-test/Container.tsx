@@ -1,4 +1,4 @@
-import { Box, Container, Text } from 'gestalt';
+import { Box, Container, Text } from 'morphe';
 
 export default function Snapshot() {
   return (

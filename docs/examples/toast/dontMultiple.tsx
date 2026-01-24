@@ -1,4 +1,4 @@
-import { Avatar, Box, Flex, Icon, Toast } from 'gestalt';
+import { Avatar, Box, Flex, Icon, Toast } from 'morphe';
 
 export default function Example() {
   return (

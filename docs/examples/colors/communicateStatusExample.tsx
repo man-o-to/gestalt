@@ -1,4 +1,4 @@
-import { Badge, Flex } from 'gestalt';
+import { Badge, Flex } from 'morphe';
 
 export default function CommunicateStatusExample() {
   return (

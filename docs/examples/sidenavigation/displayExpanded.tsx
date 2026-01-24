@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, SideNavigation } from 'gestalt';
+import { Box, SideNavigation } from 'morphe';
 
 export default function Example() {
   const [expandedElements, setExpandedElements] = useState<ReadonlyArray<string>>([

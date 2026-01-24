@@ -1,4 +1,4 @@
-import { Flex, Link, Text } from 'gestalt';
+import { Flex, Link, Text } from 'morphe';
 import Card from '../../../docs-components/Card';
 import Markdown from '../../../docs-components/Markdown';
 import Page from '../../../docs-components/Page';
@@ -62,7 +62,7 @@ yarn add gestalt-datepicker
           <Markdown
             text="
 ~~~jsx
-import { Text } from 'gestalt';
+import { Text } from 'morphe';
 import 'gestalt/dist/gestalt.css';
 ~~~
 "
@@ -70,7 +70,7 @@ import 'gestalt/dist/gestalt.css';
           <Markdown
             text="
 ~~~jsx
-import { DatePicker } from 'gestalt-datepicker';
+import { DatePicker } from 'morphe-datepicker';
 import 'gestalt-datepicker/dist/gestalt-datepicker.css';
 ~~~
 "
@@ -78,7 +78,7 @@ import 'gestalt-datepicker/dist/gestalt-datepicker.css';
           <Markdown
             text="
 ~~~jsx
-import { ChartGraph } from 'gestalt-charts';
+import { ChartGraph } from 'morphe-charts';
 ~~~
 "
           />

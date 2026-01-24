@@ -1,4 +1,4 @@
-import { Box, Collage, Flex, Image, Mask, Text } from 'gestalt';
+import { Box, Collage, Flex, Image, Mask, Text } from 'morphe';
 
 const images = [
   {

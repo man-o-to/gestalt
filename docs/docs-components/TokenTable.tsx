@@ -1,6 +1,6 @@
 import { Fragment } from 'react';
-import { Badge, Box, ColorSchemeProvider, DesignTokensProvider, Flex, Table, Text } from 'gestalt';
-import tokensDark from 'gestalt-design-tokens/dist/js/classic/tokens_dark';
+import { Badge, Box, ColorSchemeProvider, DesignTokensProvider, Flex, Table, Text } from 'morphe';
+import tokensDark from 'morphe-design-tokens/dist/js/classic/tokens_dark';
 import { TokenExample } from './TokenExample';
 
 function TableHeaders({ hasDarkValues }: { hasDarkValues: boolean }) {

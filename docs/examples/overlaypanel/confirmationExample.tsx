@@ -11,7 +11,7 @@ import {
   RadioGroup,
   Text,
   TextField,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

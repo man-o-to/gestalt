@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Flex, Image, Masonry, Text } from 'gestalt';
+import { Box, Flex, Image, Masonry, Text } from 'morphe';
 
 type Pin = {
   color: string;

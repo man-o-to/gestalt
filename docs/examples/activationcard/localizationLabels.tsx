@@ -1,4 +1,4 @@
-import { ActivationCard, Box, DefaultLabelProvider } from 'gestalt';
+import { ActivationCard, Box, DefaultLabelProvider } from 'morphe';
 
 export default function Example() {
   return (

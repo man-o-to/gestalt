@@ -1,4 +1,4 @@
-import { Avatar, Flex, Text } from 'gestalt';
+import { Avatar, Flex, Text } from 'morphe';
 
 export default function Example() {
   const src = 'https://i.pinimg.com/564x/b9/f0/56/b9f0561e2d7927fa427f2306a41bce11.jpg';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, DeviceTypeProvider, Dropdown, Flex, SideNavigation } from 'gestalt';
+import { Box, Button, DeviceTypeProvider, Dropdown, Flex, SideNavigation } from 'morphe';
 
 export default function Example() {
   const [mobile, setMobile] = useState(false);

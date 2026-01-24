@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Heading, Link, RadioGroup, Text } from 'gestalt';
+import { Box, Flex, Heading, Link, RadioGroup, Text } from 'morphe';
 
 export default function RadioButtonExample() {
   const [goal, setGoal] = useState('');

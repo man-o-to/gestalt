@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Badge, Box, Flex, Heading, TapAreaLink, Text, WashAnimated } from 'gestalt';
+import { Badge, Box, Flex, Heading, TapAreaLink, Text, WashAnimated } from 'morphe';
 import { MIN_SVG_ILLUSTRATION_WIDTH } from './IllustrationSection';
 import illustrations, { Illustrations } from '../graphics/index';
 

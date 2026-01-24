@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, Label, Switch, Text } from 'gestalt';
+import { Flex, Label, Switch, Text } from 'morphe';
 
 export default function Example() {
   const [switched, setSwitched] = useState(false);

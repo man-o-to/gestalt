@@ -1,4 +1,4 @@
-import { Box, Flex, Status } from 'gestalt';
+import { Box, Flex, Status } from 'morphe';
 
 export default function Screenshot() {
   return (

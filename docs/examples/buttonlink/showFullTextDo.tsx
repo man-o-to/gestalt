@@ -1,4 +1,4 @@
-import { ButtonLink, Flex } from 'gestalt';
+import { ButtonLink, Flex } from 'morphe';
 
 export default function Example() {
   return (

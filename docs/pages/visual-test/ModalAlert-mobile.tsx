@@ -5,7 +5,7 @@ import {
   DeviceTypeProvider,
   ModalAlert,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

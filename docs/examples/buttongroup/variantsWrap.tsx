@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, ButtonGroup, Flex, Label, Text } from 'gestalt';
+import { Box, Button, ButtonGroup, Flex, Label, Text } from 'morphe';
 
 export default function Example() {
   const [width, setWidth] = useState(150);

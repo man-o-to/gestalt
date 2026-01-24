@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, TableOfContents, Text } from 'gestalt';
+import { Box, Flex, Heading, TableOfContents, Text } from 'morphe';
 
 export default function Example() {
   const { hash } = window.location;

@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { BannerSlim } from 'gestalt';
+import { BannerSlim } from 'morphe';
 import MainSection from './MainSection';
 import SandpackExample from './SandpackExample';
 

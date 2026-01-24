@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, Tag } from 'gestalt';
+import { DefaultLabelProvider, Flex, Tag } from 'morphe';
 
 export default function Example() {
   return (

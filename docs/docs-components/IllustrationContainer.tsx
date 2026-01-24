@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 
 type Props = {
   children?: ReactNode;

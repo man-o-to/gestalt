@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, NumberField } from 'gestalt';
+import { Box, Flex, NumberField } from 'morphe';
 
 export default function Example() {
   const [currentValue, setCurrentValue] = useState<undefined | number>();

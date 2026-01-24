@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, SelectList } from 'gestalt';
+import { Box, Flex, SelectList } from 'morphe';
 
 export default function Example() {
   const [range, setRange] = useState('');

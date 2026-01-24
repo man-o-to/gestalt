@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Dropdown, Flex, IconButtonFloating } from 'gestalt';
+import { Dropdown, Flex, IconButtonFloating } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

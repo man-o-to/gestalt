@@ -1,4 +1,4 @@
-import { Badge, Flex, Table, Text } from 'gestalt';
+import { Badge, Flex, Table, Text } from 'morphe';
 
 export default function Example() {
   return (

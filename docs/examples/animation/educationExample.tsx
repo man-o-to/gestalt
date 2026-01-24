@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Text, Video } from 'gestalt';
+import { Box, Flex, Text, Video } from 'morphe';
 
 export default function Example() {
   const [playing, setPlaying] = useState(false);

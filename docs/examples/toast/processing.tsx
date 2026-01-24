@@ -1,4 +1,4 @@
-import { Flex, Toast } from 'gestalt';
+import { Flex, Toast } from 'morphe';
 
 export default function Example() {
   return (

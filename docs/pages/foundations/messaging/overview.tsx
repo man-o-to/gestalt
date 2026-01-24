@@ -1,5 +1,5 @@
 import React from 'react';
-import { BannerSlim, Box, Image } from 'gestalt';
+import { BannerSlim, Box, Image } from 'morphe';
 import MainSection from '../../../docs-components/MainSection';
 import Page from '../../../docs-components/Page';
 import PageHeader from '../../../docs-components/PageHeader';

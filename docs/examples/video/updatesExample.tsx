@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, Flex, Label, Text, TextField, Video } from 'gestalt';
+import { Box, Button, Flex, Label, Text, TextField, Video } from 'morphe';
 
 export default function Example() {
   const [input, setInput] = useState(

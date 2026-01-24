@@ -19,7 +19,7 @@ import {
   Text,
   TextArea,
   TextField,
-} from 'gestalt';
+} from 'morphe';
 
 function ExpandedContents() {
   const [tabItem, setTabItem] = useState('campaign');

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Accordion, Box, Flex, Text } from 'gestalt';
+import { Accordion, Box, Flex, Text } from 'morphe';
 
 export default function Example() {
   const [extExpandedId, setExtExpandedId] = useState<number | string | null>(null);

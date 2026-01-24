@@ -1,4 +1,4 @@
-import { Flex, Tag } from 'gestalt';
+import { Flex, Tag } from 'morphe';
 
 export default function Snapshot() {
   return (

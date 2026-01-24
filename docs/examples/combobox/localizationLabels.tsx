@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ComboBox, DefaultLabelProvider } from 'gestalt';
+import { Box, ComboBox, DefaultLabelProvider } from 'morphe';
 
 export default function Example() {
   const PRONOUNS = [

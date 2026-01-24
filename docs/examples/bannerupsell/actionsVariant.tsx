@@ -12,7 +12,7 @@ import {
   Text,
   TextArea,
   TextField,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [showModal, setShowModal] = useState(false);

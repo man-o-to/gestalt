@@ -1,4 +1,4 @@
-import { Flex, HelpButton } from 'gestalt';
+import { Flex, HelpButton } from 'morphe';
 
 export default function Example() {
   return (

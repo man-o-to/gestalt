@@ -9,7 +9,7 @@ import {
   SelectList,
   Text,
   TextField,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   return (

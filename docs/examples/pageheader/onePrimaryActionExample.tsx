@@ -1,4 +1,4 @@
-import { Button, Dropdown, PageHeader } from 'gestalt';
+import { Button, Dropdown, PageHeader } from 'morphe';
 
 export default function OnePrimaryActionExample() {
   return (

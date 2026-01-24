@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, TagData } from 'gestalt';
+import { Box, Flex, TagData } from 'morphe';
 
 type DataVisualizationColors =
   | '01'

@@ -1,4 +1,4 @@
-import { Flex, Link, Text } from 'gestalt';
+import { Flex, Link, Text } from 'morphe';
 import MainSection from '../../../docs-components/MainSection';
 import Page from '../../../docs-components/Page';
 import PageHeader from '../../../docs-components/PageHeader';

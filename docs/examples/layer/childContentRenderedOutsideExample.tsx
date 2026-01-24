@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, IconButton, Layer, Text } from 'gestalt';
+import { Box, Button, IconButton, Layer, Text } from 'morphe';
 
 export default function Example() {
   const [showLayer, setShowLayer] = useState(false);

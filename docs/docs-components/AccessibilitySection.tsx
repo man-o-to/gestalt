@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 import AccessibilityChecklist from './AccessibilityChecklist';
 import Card from './Card';
 import { DOCS_COPY_MAX_WIDTH_PX } from './consts';

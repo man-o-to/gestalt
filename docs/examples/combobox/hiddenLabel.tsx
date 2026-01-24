@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ComboBox, Flex, Heading, Link, Text } from 'gestalt';
+import { Box, ComboBox, Flex, Heading, Link, Text } from 'morphe';
 
 export default function Example() {
   const CATEGORIES = [

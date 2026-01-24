@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Button, Dropdown, Flex, SelectList } from 'gestalt';
+import { Box, Button, Dropdown, Flex, SelectList } from 'morphe';
 
 export default function SubtextIconButtonFlyoutExample() {
   const [open, setOpen] = useState(false);

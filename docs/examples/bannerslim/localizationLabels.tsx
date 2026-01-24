@@ -1,4 +1,4 @@
-import { BannerSlim, Box, DefaultLabelProvider } from 'gestalt';
+import { BannerSlim, Box, DefaultLabelProvider } from 'morphe';
 
 export default function Example() {
   return (

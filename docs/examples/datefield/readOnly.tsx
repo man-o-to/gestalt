@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Box, Flex } from 'gestalt';
-import { DateField } from 'gestalt-datepicker';
+import { Box, Flex } from 'morphe';
+import { DateField } from 'morphe-datepicker';
 
 export default function TextFieldSizes() {
   const [input1Text, setInput1Text] = useState<Date | null>(new Date('1995-12-17T03:24:00'));

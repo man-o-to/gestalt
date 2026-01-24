@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Flex, TextField } from 'gestalt';
+import { Flex, TextField } from 'morphe';
 
 export default function Example() {
   const ref = useRef<null | HTMLInputElement>(null);

@@ -10,7 +10,7 @@ import {
   OverlayPanel,
   RadioGroup,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

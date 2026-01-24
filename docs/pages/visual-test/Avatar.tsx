@@ -1,4 +1,4 @@
-import { Avatar, Box } from 'gestalt';
+import { Avatar, Box } from 'morphe';
 
 export default function Snapshot() {
   return (

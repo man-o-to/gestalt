@@ -2,7 +2,7 @@ import { ComponentProps, ReactElement, useRef } from 'react';
 import {
   SEMA_SPACE_800,
   SEMA_SPACE_1200,
-} from 'gestalt-design-tokens/dist/js/vr-theme/constants.es';
+} from 'morphe-design-tokens/dist/js/vr-theme/constants.es';
 import DismissButton from './DismissButton';
 import Footer from './Footer';
 import HeaderSection from './HeaderSection';

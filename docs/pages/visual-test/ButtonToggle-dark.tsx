@@ -1,4 +1,4 @@
-import { Box, ButtonGroup, ButtonToggle, ColorSchemeProvider, DesignTokensProvider } from 'gestalt';
+import { Box, ButtonGroup, ButtonToggle, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
 
 export default function Snapshot() {
   return (

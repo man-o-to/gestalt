@@ -5,7 +5,7 @@ import {
   DesignTokensProvider,
   Dropdown,
   PageHeader,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

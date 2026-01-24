@@ -8,7 +8,7 @@ import {
   SelectList,
   TextField,
   Tooltip,
-} from 'gestalt';
+} from 'morphe';
 
 export default function PageHeaderCenterExample() {
   return (

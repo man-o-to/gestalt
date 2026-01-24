@@ -1,4 +1,4 @@
-import { BannerCallout, Box, Flex } from 'gestalt';
+import { BannerCallout, Box, Flex } from 'morphe';
 
 export default function Example() {
   return (

@@ -8,9 +8,9 @@
     "outDir": "./dist",
     "rootDir": "./src",
     "paths": {
-      "gestalt": ["../gestalt"]
+      "morphe": ["../morphe"]
     }
   },
-  "references": [{ "path": "../gestalt" }],
+  "references": [{ "path": "../morphe" }],
   "include": ["./src/**/*"]
 }

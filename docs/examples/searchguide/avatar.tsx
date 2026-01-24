@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Avatar, Box, Flex, Popover, SearchGuide } from 'gestalt';
+import { Avatar, Box, Flex, Popover, SearchGuide } from 'morphe';
 
 export default function Example() {
   const soraRef = useRef(null);

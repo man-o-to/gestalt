@@ -12,7 +12,7 @@ import {
   Modal,
   Text,
   Tooltip,
-} from 'gestalt';
+} from 'morphe';
 
 /* ======= Z-INDEX  ======= */
 const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

@@ -16,16 +16,16 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "paths": {
-      "gestalt": ["../packages/gestalt"],
-      "gestalt-charts": ["../packages/gestalt-charts"],
-      "gestalt-datepicker": ["../packages/gestalt-datepicker"]
+      "morphe": ["../packages/morphe"],
+      "morphe-charts": ["../packages/morphe-charts"],
+      "morphe-datepicker": ["../packages/morphe-datepicker"]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
   "exclude": ["node_modules"],
   "references": [
-    { "path": "../packages/gestalt" },
-    { "path": "../packages/gestalt-charts" },
-    { "path": "../packages/gestalt-datepicker" }
+    { "path": "../packages/morphe" },
+    { "path": "../packages/morphe-charts" },
+    { "path": "../packages/morphe-datepicker" }
   ]
 }

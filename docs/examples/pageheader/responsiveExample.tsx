@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Button, Dropdown, IconButton, PageHeader, Tooltip } from 'gestalt';
+import { Button, Dropdown, IconButton, PageHeader, Tooltip } from 'morphe';
 
 export default function SecondaryActionsExample() {
   const [open, setOpen] = useState(false);

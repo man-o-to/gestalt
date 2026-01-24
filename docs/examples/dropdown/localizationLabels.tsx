@@ -7,7 +7,7 @@ import {
   FixedZIndex,
   Flex,
   IconButton,
-} from 'gestalt';
+} from 'morphe';
 
 export default function CustomIconButtonPopoverExample() {
   const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

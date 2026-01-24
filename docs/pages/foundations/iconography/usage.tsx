@@ -1,4 +1,4 @@
-import { Box, Flex, Icon, Text } from 'gestalt';
+import { Box, Flex, Icon, Text } from 'morphe';
 import { DOCS_COPY_MAX_WIDTH_PX } from '../../../docs-components/consts';
 import MainSection from '../../../docs-components/MainSection';
 import Markdown from '../../../docs-components/Markdown';

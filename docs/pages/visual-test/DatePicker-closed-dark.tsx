@@ -1,5 +1,5 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider } from 'gestalt';
-import { DatePicker } from 'gestalt-datepicker';
+import { Box, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
+import { DatePicker } from 'morphe-datepicker';
 
 export default function Snapshot() {
   return (

@@ -1,4 +1,4 @@
-import { Flex, TextCompact } from 'gestalt';
+import { Flex, TextCompact } from 'morphe';
 
 export default function Example() {
   return (

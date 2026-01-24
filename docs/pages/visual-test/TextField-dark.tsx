@@ -1,4 +1,4 @@
-import { ColorSchemeProvider, DesignTokensProvider } from 'gestalt';
+import { ColorSchemeProvider, DesignTokensProvider } from 'morphe';
 import TextFieldScreenshot from './TextField';
 
 export default function Screenshot() {

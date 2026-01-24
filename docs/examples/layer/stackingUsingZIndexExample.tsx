@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, CompositeZIndex, FixedZIndex, IconButton, Layer, Text } from 'gestalt';
+import { Box, Button, CompositeZIndex, FixedZIndex, IconButton, Layer, Text } from 'morphe';
 
 const HEADER_ZINDEX = new FixedZIndex(100);
 

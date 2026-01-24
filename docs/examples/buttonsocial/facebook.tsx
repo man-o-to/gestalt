@@ -1,4 +1,4 @@
-import { ButtonSocial, Flex } from 'gestalt';
+import { ButtonSocial, Flex } from 'morphe';
 
 export default function Example() {
   return (

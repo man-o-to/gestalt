@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import { Button, Text } from 'gestalt';
+import { Button, Text } from 'morphe';
 
 class ErrorBoundary extends React.Component<
   {

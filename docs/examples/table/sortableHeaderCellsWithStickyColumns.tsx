@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Table, Text } from 'gestalt';
+import { Box, Table, Text } from 'morphe';
 
 export default function SortableHeaderExample() {
   const [sortOrder, setSortOrder] = useState('desc');

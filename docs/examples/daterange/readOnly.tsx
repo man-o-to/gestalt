@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Flex } from 'gestalt';
-import { DateRange } from 'gestalt-datepicker';
+import { Flex } from 'morphe';
+import { DateRange } from 'morphe-datepicker';
 
 export default function Example() {
   const [startDate, setStartDate] = useState<Date | null>(new Date());

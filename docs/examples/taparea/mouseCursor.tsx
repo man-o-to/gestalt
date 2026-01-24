@@ -1,4 +1,4 @@
-import { Box, Flex, TapArea, Text } from 'gestalt';
+import { Box, Flex, TapArea, Text } from 'morphe';
 
 const descriptions = {
   'copy': 'Use the copy cursor to indicate an element is to be copied.',

@@ -1,4 +1,4 @@
-import { BannerSlim, Box, Flex } from 'gestalt';
+import { BannerSlim, Box, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

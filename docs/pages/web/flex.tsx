@@ -1,4 +1,4 @@
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import { multipleDocGen, MultipleDocGenType } from '../../docs-components/docgen';

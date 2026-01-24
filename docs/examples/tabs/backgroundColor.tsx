@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Label, Switch, Tabs, Text } from 'gestalt';
+import { Box, Flex, Label, Switch, Tabs, Text } from 'morphe';
 
 export default function Example() {
   const [activeIndex, setActiveIndex] = useState(0);

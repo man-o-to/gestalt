@@ -1,4 +1,4 @@
-import { Flex, Image, Mask } from 'gestalt';
+import { Flex, Image, Mask } from 'morphe';
 
 export default function Example() {
   const alt = 'Ayesha Avatar';

@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Box, CompositeZIndex, Dropdown, FixedZIndex, Flex, IconButton } from 'gestalt';
+import { Box, CompositeZIndex, Dropdown, FixedZIndex, Flex, IconButton } from 'morphe';
 
 export default function CustomIconButtonPopoverExample() {
   const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

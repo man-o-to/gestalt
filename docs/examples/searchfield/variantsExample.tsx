@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, SearchField } from 'gestalt';
+import { Box, SearchField } from 'morphe';
 
 export default function SearchFieldExample() {
   const [searchValue, setSearchValue] = useState('');

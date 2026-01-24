@@ -1,4 +1,4 @@
-import { ColorSchemeProvider, DesignTokensProvider } from 'gestalt';
+import { ColorSchemeProvider, DesignTokensProvider } from 'morphe';
 import ComboBoxClosedSnapshot from './ComboBox-closed';
 
 export default function Snapshot() {

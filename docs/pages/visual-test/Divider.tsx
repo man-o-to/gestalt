@@ -1,4 +1,4 @@
-import { Box, Divider, Flex } from 'gestalt';
+import { Box, Divider, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

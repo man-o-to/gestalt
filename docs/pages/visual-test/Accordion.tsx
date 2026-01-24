@@ -1,5 +1,5 @@
 import { useRouter } from 'next/router';
-import { Accordion, Box, Flex, IconButton, Text } from 'gestalt';
+import { Accordion, Box, Flex, IconButton, Text } from 'morphe';
 
 export default function Screenshot() {
   const { query } = useRouter();

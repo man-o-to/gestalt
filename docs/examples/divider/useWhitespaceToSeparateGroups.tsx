@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Text } from 'gestalt';
+import { Box, Flex, Heading, Text } from 'morphe';
 
 function Block({ title, text }: { title: string; text: string }) {
   return (

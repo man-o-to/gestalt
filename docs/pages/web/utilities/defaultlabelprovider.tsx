@@ -1,4 +1,4 @@
-import { Link, Table, Text } from 'gestalt';
+import { Link, Table, Text } from 'morphe';
 import docGen, { DocGen } from '../../../docs-components/docgen';
 import GeneratedPropTable from '../../../docs-components/GeneratedPropTable';
 import InternalDocumentationSection from '../../../docs-components/InternalDocumentationSection';

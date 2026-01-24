@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
-import { Flex, SelectList, SideNavigation } from 'gestalt';
+import { Flex, SelectList, SideNavigation } from 'morphe';
 import { useDocsConfig } from './contexts/DocsConfigProvider';
 import { useNavigationContext } from './navigationContext';
 import newSidebarIndex, { siteIndexType } from './siteIndex';

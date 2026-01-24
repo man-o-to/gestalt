@@ -6,7 +6,7 @@ import {
   Flex,
   OverlayPanel,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

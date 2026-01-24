@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, RadioGroup } from 'gestalt';
+import { Box, RadioGroup } from 'morphe';
 
 export default function RadioButtonExample() {
   const [state, setState] = useState('checked');

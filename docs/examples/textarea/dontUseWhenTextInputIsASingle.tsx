@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, TextArea } from 'gestalt';
+import { Box, TextArea } from 'morphe';
 
 export default function Example() {
   const [value, setValue] = useState('https://www.pinterest.com/pin/768145280205600341/');

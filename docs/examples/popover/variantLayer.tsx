@@ -13,7 +13,7 @@ import {
   TapArea,
   Text,
   TextArea,
-} from 'gestalt';
+} from 'morphe';
 
 const images = [
   {

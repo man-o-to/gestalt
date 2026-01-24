@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, TextField } from 'gestalt';
+import { Box, Flex, TextField } from 'morphe';
 
 export default function Example() {
   const [passwordValue, setPasswordValue] = useState('');

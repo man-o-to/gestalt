@@ -3,8 +3,8 @@ import {
   TOKEN_COLOR_BORDER_CONTAINER,
   TOKEN_COLOR_WHITE_MOCHIMALIST_0,
 } from 'morphe-design-tokens';
-import darkColorDesignTokens from 'gestalt-design-tokens/dist/json/classic/variables-dark.json';
-import lightColorDesignTokens from 'gestalt-design-tokens/dist/json/classic/variables-light.json';
+import darkColorDesignTokens from 'morphe-design-tokens/dist/json/classic/variables-dark.json';
+import lightColorDesignTokens from 'morphe-design-tokens/dist/json/classic/variables-light.json';
 import { DataVisualizationColors } from './types';
 
 export const useHexColor: () => (arg1: DataVisualizationColors) => string = () => {

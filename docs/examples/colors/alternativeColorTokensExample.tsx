@@ -8,7 +8,7 @@ import {
   SearchField,
   TapArea,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function AlternativeColorTokensExample() {
   return (

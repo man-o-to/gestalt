@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, Image, Layer, Link, Text, Toast } from 'gestalt';
+import { Box, Button, Image, Layer, Link, Text, Toast } from 'morphe';
 
 export default function Example() {
   const [showToast, setShowToast] = useState(false);

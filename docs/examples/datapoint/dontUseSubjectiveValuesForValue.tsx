@@ -1,4 +1,4 @@
-import { Box, Datapoint } from 'gestalt';
+import { Box, Datapoint } from 'morphe';
 
 export default function Example() {
   return (

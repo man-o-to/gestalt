@@ -1,5 +1,5 @@
-import { Box, Flex } from 'gestalt';
-import { TOKEN_COLOR_PINK_FLAMINGLOW_400 } from 'gestalt-design-tokens';
+import { Box, Flex } from 'morphe';
+import { TOKEN_COLOR_PINK_FLAMINGLOW_400 } from 'morphe-design-tokens';
 
 export default function Example() {
   return (

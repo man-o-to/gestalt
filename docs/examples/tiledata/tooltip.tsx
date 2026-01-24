@@ -1,4 +1,4 @@
-import { Flex, TileData } from 'gestalt';
+import { Flex, TileData } from 'morphe';
 
 export default function Example() {
   return (

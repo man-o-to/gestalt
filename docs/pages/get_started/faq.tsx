@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import { Box, Flex, Heading, Link, List, Text } from 'gestalt';
+import { Box, Flex, Heading, Link, List, Text } from 'morphe';
 import Card from '../../docs-components/Card';
 import Markdown from '../../docs-components/Markdown';
 import Page from '../../docs-components/Page';
@@ -76,7 +76,7 @@ padding 0 .. 12
             <Markdown
               text="
 ~~~jsx
-import { Button, Text } from 'gestalt';
+import { Button, Text } from 'morphe';
 ~~~"
             />
           </Text>

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Flex, Label, Link, Switch, TextUI } from 'gestalt';
+import { Box, Flex, Label, Link, Switch, TextUI } from 'morphe';
 
 export default function Example() {
   const [showLongText, setShowLongText] = useState(false);

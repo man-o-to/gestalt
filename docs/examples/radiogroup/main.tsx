@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, RadioGroup } from 'gestalt';
+import { Box, RadioGroup } from 'morphe';
 
 export default function Example() {
   const [favorite, setFavorite] = useState<undefined | string>();

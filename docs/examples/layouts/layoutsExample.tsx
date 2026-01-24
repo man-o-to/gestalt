@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Heading, SelectList, TextField } from 'gestalt';
+import { Box, Button, Flex, Heading, SelectList, TextField } from 'morphe';
 
 export default function LayoutsExample() {
   return (

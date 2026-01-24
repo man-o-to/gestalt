@@ -10,7 +10,7 @@ import NextApp, { AppInitialProps } from 'next/app';
 import { useRouter } from 'next/router';
 import parser from 'ua-parser-js';
 import Cookies from 'universal-cookie';
-import { Box, DeviceTypeProvider } from 'gestalt';
+import { Box, DeviceTypeProvider } from 'morphe';
 import App from '../docs-components/App';
 import { DocsConfigProvider } from '../docs-components/contexts/DocsConfigProvider';
 import DocsDefaultLabelProvider from '../docs-components/contexts/DocsDefaultLabelProvider';

@@ -1,4 +1,4 @@
-import { Box, Flex, TagData } from 'gestalt';
+import { Box, Flex, TagData } from 'morphe';
 
 export default function Example() {
   return (

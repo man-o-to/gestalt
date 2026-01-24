@@ -1,4 +1,4 @@
-import { Box, CompositeZIndex, FixedZIndex, Sticky, Text } from 'gestalt';
+import { Box, CompositeZIndex, FixedZIndex, Sticky, Text } from 'morphe';
 
 const BOX_ZINDEX = new FixedZIndex(1);
 const STICKY_ZINDEX = new CompositeZIndex([BOX_ZINDEX]);

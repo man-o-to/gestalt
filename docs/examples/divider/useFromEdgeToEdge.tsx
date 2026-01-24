@@ -1,4 +1,4 @@
-import { AvatarGroup, Box, Divider, Flex, Icon, Mask, Text } from 'gestalt';
+import { AvatarGroup, Box, Divider, Flex, Icon, Mask, Text } from 'morphe';
 
 function Block({ title, url, locked }: { title: string; url: string; locked?: boolean }) {
   return (

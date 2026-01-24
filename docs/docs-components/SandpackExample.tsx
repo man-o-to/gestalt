@@ -6,7 +6,7 @@ import {
   SandpackProvider,
   useSandpack,
 } from '@codesandbox/sandpack-react';
-import { Box, Flex } from 'gestalt';
+import { Box, Flex } from 'morphe';
 import { useAppContext } from './appContext';
 import CodeExampleDarkModeButton from './buttons/CodeExampleDarkModeButton';
 import CodeExampleTextDirectionButton from './buttons/CodeExampleTextDirectionButton';
@@ -250,7 +250,7 @@ export default function SandpackExample({
           code: `import React, { StrictMode } from "react";
           import { createRoot } from "react-dom/client";
           import "./styles.css";
-          import { Box, ColorSchemeProvider, ExperimentProvider, DesignTokensProvider } from 'gestalt';
+          import { Box, ColorSchemeProvider, ExperimentProvider, DesignTokensProvider } from 'morphe';
           import App from "./App";
 
           const html = document.querySelector('html');

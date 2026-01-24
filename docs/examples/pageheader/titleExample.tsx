@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Image, OverlayPanel, PageHeader, Text } from 'gestalt';
+import { Image, OverlayPanel, PageHeader, Text } from 'morphe';
 
 export default function PageHeaderTitleExample() {
   const [open, setOpen] = useState(false);

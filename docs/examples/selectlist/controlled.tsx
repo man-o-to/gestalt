@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, SelectList } from 'gestalt';
+import { Box, SelectList } from 'morphe';
 
 export default function Example() {
   const [country, setCountry] = useState('');

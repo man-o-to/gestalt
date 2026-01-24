@@ -1,11 +1,11 @@
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 import {
   TOKEN_COLOR_TEXT_DEFAULT,
   TOKEN_COLOR_TRANSPARENT,
   TOKEN_FONT_SIZE_500,
   TOKEN_FONT_SIZE_600,
   TOKEN_SPACE_1600,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import { Token } from '../pages/foundations/design_tokens/overview';
 
 type BaseProps = {

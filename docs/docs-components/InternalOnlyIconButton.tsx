@@ -1,4 +1,4 @@
-import { IconButton } from 'gestalt';
+import { IconButton } from 'morphe';
 
 type Props = {
   size?: 'xs' | 'sm';

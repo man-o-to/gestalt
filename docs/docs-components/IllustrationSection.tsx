@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, Flex, Heading } from 'gestalt';
+import { Box, Flex, Heading } from 'morphe';
 import IllustrationContainer from './IllustrationContainer';
 
 export const MIN_SVG_ILLUSTRATION_WIDTH = 245;

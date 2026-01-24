@@ -1,4 +1,4 @@
-import { Box, DefaultLabelProvider, TableOfContents } from 'gestalt';
+import { Box, DefaultLabelProvider, TableOfContents } from 'morphe';
 
 export default function Example() {
   const { hash } = window.location;

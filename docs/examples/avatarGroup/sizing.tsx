@@ -1,4 +1,4 @@
-import { AvatarGroup, Box, Flex, Link, Text } from 'gestalt';
+import { AvatarGroup, Box, Flex, Link, Text } from 'morphe';
 
 export default function Example() {
   return (

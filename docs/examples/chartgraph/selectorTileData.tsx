@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { TileData } from 'gestalt';
-import { ChartGraph } from 'gestalt-charts';
+import { TileData } from 'morphe';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Example() {
   const dataA = [

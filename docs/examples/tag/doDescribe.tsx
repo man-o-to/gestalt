@@ -1,4 +1,4 @@
-import { Box, Divider, Flex, Tag, Text } from 'gestalt';
+import { Box, Divider, Flex, Tag, Text } from 'morphe';
 
 export default function Example() {
   return (

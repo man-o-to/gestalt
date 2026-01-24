@@ -3,7 +3,7 @@ import {
   DesignTokensProvider,
   DeviceTypeProvider,
   SheetMobile,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

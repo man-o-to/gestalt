@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BannerUpsell, Box, Image, TextField } from 'gestalt';
+import { BannerUpsell, Box, Image, TextField } from 'morphe';
 
 type SubmitHandler = (arg1: {
   event:

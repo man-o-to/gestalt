@@ -1,4 +1,4 @@
-import { Box, DefaultLabelProvider, Flex, Image, Mask, TapAreaLink, Text } from 'gestalt';
+import { Box, DefaultLabelProvider, Flex, Image, Mask, TapAreaLink, Text } from 'morphe';
 
 export default function Example() {
   return (

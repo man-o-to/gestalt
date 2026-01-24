@@ -1,4 +1,4 @@
-import { Text } from 'gestalt';
+import { Text } from 'morphe';
 import Page from '../../../../docs-components/Page';
 import PageHeader from '../../../../docs-components/PageHeader';
 

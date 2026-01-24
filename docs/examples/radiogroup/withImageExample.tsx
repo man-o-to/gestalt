@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Image, RadioGroup } from 'gestalt';
+import { Box, Image, RadioGroup } from 'morphe';
 
 export default function RadioButtonExample() {
   const [artPreference, setArtPreference] = useState('');

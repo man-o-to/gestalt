@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Checkbox } from 'gestalt';
+import { Box, Checkbox } from 'morphe';
 
 export default function Example() {
   const [checked1, setChecked1] = useState(false);

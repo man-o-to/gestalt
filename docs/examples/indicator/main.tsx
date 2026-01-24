@@ -1,4 +1,4 @@
-import { Flex, Indicator } from 'gestalt';
+import { Flex, Indicator } from 'morphe';
 
 export default function Example() {
   return (

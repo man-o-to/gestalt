@@ -1,4 +1,4 @@
-import { Flex, Image, Link, Text, Toast } from 'gestalt';
+import { Flex, Image, Link, Text, Toast } from 'morphe';
 
 export default function Example() {
   return (

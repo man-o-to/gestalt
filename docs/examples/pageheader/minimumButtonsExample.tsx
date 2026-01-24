@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Button, Datapoint, Dropdown, OverlayPanel, PageHeader, Text } from 'gestalt';
+import { Button, Datapoint, Dropdown, OverlayPanel, PageHeader, Text } from 'morphe';
 
 export default function MinimumButtonsExample() {
   const [open, setOpen] = useState(false);

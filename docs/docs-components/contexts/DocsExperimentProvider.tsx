@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { ExperimentProvider } from 'gestalt';
+import { ExperimentProvider } from 'morphe';
 import { useAppContext } from '../appContext';
 
 /**

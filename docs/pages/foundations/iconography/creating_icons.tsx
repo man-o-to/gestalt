@@ -1,4 +1,4 @@
-import { Link, List, Text } from 'gestalt';
+import { Link, List, Text } from 'morphe';
 import InternalOnlyIconButton from '../../../docs-components/InternalOnlyIconButton';
 import MainSection from '../../../docs-components/MainSection';
 import Page from '../../../docs-components/Page';

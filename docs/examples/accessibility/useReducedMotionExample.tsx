@@ -1,4 +1,4 @@
-import { Box, Text, useReducedMotion } from 'gestalt';
+import { Box, Text, useReducedMotion } from 'morphe';
 
 export default function UseReducedMotionExample() {
   const shouldReduceMotion = useReducedMotion();

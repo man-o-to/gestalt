@@ -1,7 +1,7 @@
 import { ReactNode } from 'react';
-import { Badge, Box, Flex, Heading, Link, Text } from 'gestalt';
-import * as gestaltChart from 'gestalt-charts'; // eslint-disable-line import/no-namespace
-import * as gestaltDatepicker from 'gestalt-datepicker'; // eslint-disable-line import/no-namespace
+import { Badge, Box, Flex, Heading, Link, Text } from 'morphe';
+import * as gestaltChart from 'morphe-charts'; // eslint-disable-line import/no-namespace
+import * as gestaltDatepicker from 'morphe-datepicker'; // eslint-disable-line import/no-namespace
 import trackButtonClick from './buttons/trackButtonClick';
 import { DOCS_COPY_MAX_WIDTH_PX } from './consts';
 import componentData from './data/components';

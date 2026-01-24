@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Heading, Text } from 'gestalt';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Heading, Text } from 'morphe';
 import {
   TOKEN_COLOR_DATA_VISUALIZATION_01,
   TOKEN_COLOR_DATA_VISUALIZATION_02,
@@ -16,7 +16,7 @@ import {
   TOKEN_COLOR_DATA_VISUALIZATION_ERROR_TEXT,
   TOKEN_COLOR_DATA_VISUALIZATION_SUCCESS_GRAPH,
   TOKEN_COLOR_DATA_VISUALIZATION_SUCCESS_TEXT,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import ColorTile from '../../../../docs-components/ColorTile';
 import MainSection from '../../../../docs-components/MainSection';
 import Page from '../../../../docs-components/Page';

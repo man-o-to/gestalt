@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BannerSlim, Box, Table, Text } from 'gestalt';
+import { BannerSlim, Box, Table, Text } from 'morphe';
 
 export default function Example() {
   const [showdrawer, setShowDrawer] = useState(true);

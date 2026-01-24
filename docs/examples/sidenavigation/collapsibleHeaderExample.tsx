@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Box, Flex, Heading, Icon, SideNavigation } from 'gestalt';
+import { Box, Flex, Heading, Icon, SideNavigation } from 'morphe';
 
 export default function Example() {
   const [page, setPage] = useState('');

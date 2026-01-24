@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, Image, SearchGuide } from 'gestalt';
+import { Flex, Image, SearchGuide } from 'morphe';
 
 export default function Example() {
   const [design, setDesign] = useState(false);

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Box, Flex } from 'gestalt';
-import { DatePicker } from 'gestalt-datepicker';
+import { Box, Flex } from 'morphe';
+import { DatePicker } from 'morphe-datepicker';
 
 export default function Example() {
   const [dateValueMd, setDateValueMd] = useState<Date | null>(null);

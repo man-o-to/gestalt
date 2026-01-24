@@ -1,5 +1,5 @@
 import React from 'react';
-import { BannerCallout, Box, Flex, Image, Mask, Text } from 'gestalt';
+import { BannerCallout, Box, Flex, Image, Mask, Text } from 'morphe';
 import { DOCS_COPY_MAX_WIDTH_PX } from '../../../../docs-components/consts';
 import MainSection from '../../../../docs-components/MainSection';
 import Page from '../../../../docs-components/Page';

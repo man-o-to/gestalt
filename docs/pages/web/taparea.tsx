@@ -1,4 +1,4 @@
-import { Box, TapArea } from 'gestalt';
+import { Box, TapArea } from 'morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen, DocType } from '../../docs-components/docgen';

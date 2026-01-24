@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BannerOverlay, Button, FixedZIndex, Image, Link, Text } from 'gestalt';
+import { BannerOverlay, Button, FixedZIndex, Image, Link, Text } from 'morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

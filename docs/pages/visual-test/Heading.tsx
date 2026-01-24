@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import { Box, Heading } from 'gestalt';
+import { Box, Heading } from 'morphe';
 
 export default function Snapshot() {
   return (

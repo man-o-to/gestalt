@@ -11,7 +11,7 @@ import {
   Modal,
   Text,
   Tooltip,
-} from 'gestalt';
+} from 'morphe';
 
 const MODAL_Z_INDEX = new FixedZIndex(11);
 

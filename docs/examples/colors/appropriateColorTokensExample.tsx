@@ -1,4 +1,4 @@
-import { Button, Flex, IconButton, SearchField, Text } from 'gestalt';
+import { Button, Flex, IconButton, SearchField, Text } from 'morphe';
 
 export default function AppropriateColorTokensExample() {
   return (

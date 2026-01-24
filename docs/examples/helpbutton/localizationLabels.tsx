@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, HelpButton } from 'gestalt';
+import { DefaultLabelProvider, Flex, HelpButton } from 'morphe';
 
 export default function Example() {
   return (

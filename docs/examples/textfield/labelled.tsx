@@ -1,4 +1,4 @@
-import { Box, Flex, Label, Text, TextField } from 'gestalt';
+import { Box, Flex, Label, Text, TextField } from 'morphe';
 
 export default function Example() {
   return (

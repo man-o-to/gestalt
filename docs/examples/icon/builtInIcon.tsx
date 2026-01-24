@@ -1,4 +1,4 @@
-import { Flex, Icon } from 'gestalt';
+import { Flex, Icon } from 'morphe';
 
 export default function Example() {
   return (

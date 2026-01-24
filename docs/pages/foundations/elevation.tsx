@@ -1,5 +1,5 @@
 import { ComponentProps } from 'react';
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Text } from 'gestalt';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Text } from 'morphe';
 import MainSection from '../../docs-components/MainSection';
 import Page from '../../docs-components/Page';
 import PageHeader from '../../docs-components/PageHeader';

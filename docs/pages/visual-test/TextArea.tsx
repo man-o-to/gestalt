@@ -1,4 +1,4 @@
-import { Box, TextArea } from 'gestalt';
+import { Box, TextArea } from 'morphe';
 
 export default function Screenshot() {
   return (

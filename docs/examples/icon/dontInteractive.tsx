@@ -1,4 +1,4 @@
-import { Flex, Icon, TapArea, Tooltip } from 'gestalt';
+import { Flex, Icon, TapArea, Tooltip } from 'morphe';
 
 export default function Example() {
   return (

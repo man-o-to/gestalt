@@ -1,4 +1,4 @@
-import { Box, ComboBox, Flex } from 'gestalt';
+import { Box, ComboBox, Flex } from 'morphe';
 
 export default function Example() {
   return (

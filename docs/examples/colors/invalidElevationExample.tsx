@@ -1,4 +1,4 @@
-import { Box, Flex, Image } from 'gestalt';
+import { Box, Flex, Image } from 'morphe';
 
 export default function InvalidElevationExample() {
   return (

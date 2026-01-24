@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Avatar, Box, Link, Table, Text, WashAnimated } from 'gestalt';
+import { Avatar, Box, Link, Table, Text, WashAnimated } from 'morphe';
 
 function HeaderRow() {
   return (

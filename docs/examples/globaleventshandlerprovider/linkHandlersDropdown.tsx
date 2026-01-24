@@ -7,7 +7,7 @@ import {
   GlobalEventsHandlerProvider,
   Link,
   RadioGroup,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [onNavigationMode, setOnNavigationMode] = useState<'default' | 'custom'>('default');

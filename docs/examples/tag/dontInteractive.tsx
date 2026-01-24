@@ -1,4 +1,4 @@
-import { Flex, Tag, TapArea } from 'gestalt';
+import { Flex, Tag, TapArea } from 'morphe';
 
 export default function Example() {
   return (

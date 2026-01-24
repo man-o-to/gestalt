@@ -1,4 +1,4 @@
-import { Box, Flex, Label, SelectList, Text } from 'gestalt';
+import { Box, Flex, Label, SelectList, Text } from 'morphe';
 
 export default function SoleIndicatorExample() {
   return (

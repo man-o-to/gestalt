@@ -12,7 +12,7 @@ import {
   RadioGroup,
   TapAreaLink,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [onNavigationMode, setOnNavigationMode] = useState<'default' | 'custom'>('default');

@@ -1,4 +1,4 @@
-import { Box, SearchField } from 'gestalt';
+import { Box, SearchField } from 'morphe';
 
 export default function Example() {
   return (

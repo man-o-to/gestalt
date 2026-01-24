@@ -8,7 +8,7 @@ import {
   TapArea,
   Text,
   Tooltip,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [content, setContent] = useState<null | string>(null);

@@ -1,5 +1,5 @@
 import { ReactNode, useRef, useState } from 'react';
-import { Box, Dropdown, Flex, IconButtonFloating, Image, Mask } from 'gestalt';
+import { Box, Dropdown, Flex, IconButtonFloating, Image, Mask } from 'morphe';
 
 const pins = [
   {

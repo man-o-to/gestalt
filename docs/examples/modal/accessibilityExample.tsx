@@ -10,7 +10,7 @@ import {
   Layer,
   Modal,
   RadioGroup,
-} from 'gestalt';
+} from 'morphe';
 
 export default function AccessibilityExample() {
   const [showComponent, setShowComponent] = useState(true);

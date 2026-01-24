@@ -7,7 +7,7 @@ import {
   Divider,
   Flex,
   Icon,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   return (

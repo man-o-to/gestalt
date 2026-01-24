@@ -1,4 +1,4 @@
-import { Box, Flex, Label, Switch, Text } from 'gestalt';
+import { Box, Flex, Label, Switch, Text } from 'morphe';
 
 export default function Snapshot() {
   return (

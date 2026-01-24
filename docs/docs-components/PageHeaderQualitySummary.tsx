@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import { BannerSlim, Box, Divider, Flex, Text } from 'gestalt';
+import { BannerSlim, Box, Divider, Flex, Text } from 'morphe';
 import componentData from './data/components';
 import { COMPONENT_STATUS_MESSAGING, STATUS_DESCRIPTION } from './data/componentStatusMessaging';
 import { StatusType } from './data/types';

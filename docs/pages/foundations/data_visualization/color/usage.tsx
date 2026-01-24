@@ -1,4 +1,4 @@
-import { BannerSlim, Box, Flex, Image } from 'gestalt';
+import { BannerSlim, Box, Flex, Image } from 'morphe';
 import {
   TOKEN_COLOR_DATA_VISUALIZATION_01,
   TOKEN_COLOR_DATA_VISUALIZATION_02,
@@ -17,7 +17,7 @@ import {
   TOKEN_COLOR_DATA_VISUALIZATION_PRIMARY,
   TOKEN_COLOR_DATA_VISUALIZATION_SUCCESS_GRAPH,
   TOKEN_COLOR_DATA_VISUALIZATION_SUCCESS_TEXT,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import ColorTile from '../../../../docs-components/ColorTile';
 import MainSection from '../../../../docs-components/MainSection';
 import Page from '../../../../docs-components/Page';

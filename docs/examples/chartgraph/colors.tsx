@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Flex } from 'gestalt';
-import { ChartGraph } from 'gestalt-charts';
+import { Flex } from 'morphe';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Example() {
   const [visualPatternSelected, setVisualPatternSelected] = useState('default');

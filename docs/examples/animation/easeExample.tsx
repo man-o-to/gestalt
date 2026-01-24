@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, Divider, Flex, Text } from 'gestalt';
+import { Box, Button, Divider, Flex, Text } from 'morphe';
 
 function GestaltLogo() {
   return (

@@ -1,4 +1,4 @@
-import { Box, Flex, Table, Text } from 'gestalt';
+import { Box, Flex, Table, Text } from 'morphe';
 
 export default function ScreenSizesWeb() {
   return (

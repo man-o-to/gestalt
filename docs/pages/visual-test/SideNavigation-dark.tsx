@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, SideNavigation } from 'gestalt';
+import { Box, ColorSchemeProvider, DesignTokensProvider, SideNavigation } from 'morphe';
 
 export default function Snapshot() {
   return (

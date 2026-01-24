@@ -1,4 +1,4 @@
-import { Box, Flex, RadioGroup, Text } from 'gestalt';
+import { Box, Flex, RadioGroup, Text } from 'morphe';
 
 const noop = () => {};
 

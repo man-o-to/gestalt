@@ -1,4 +1,4 @@
-import { Box, Checkbox, Label, Table, Text } from 'gestalt';
+import { Box, Checkbox, Label, Table, Text } from 'morphe';
 
 function BaseRow({
   id,

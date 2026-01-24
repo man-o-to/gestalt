@@ -1,4 +1,4 @@
-import { Flex, SearchGuide } from 'gestalt';
+import { Flex, SearchGuide } from 'morphe';
 
 export default function Example() {
   return (

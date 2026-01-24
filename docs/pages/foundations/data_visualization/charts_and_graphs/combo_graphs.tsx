@@ -1,4 +1,4 @@
-import { BannerSlim, Box, Image } from 'gestalt';
+import { BannerSlim, Box, Image } from 'morphe';
 import Page from '../../../../docs-components/Page';
 import PageHeader from '../../../../docs-components/PageHeader';
 

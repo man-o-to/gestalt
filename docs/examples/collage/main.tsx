@@ -1,4 +1,4 @@
-import { Box, Collage, Flex, Image, Mask } from 'gestalt';
+import { Box, Collage, Flex, Image, Mask } from 'morphe';
 
 export default function Example() {
   return (

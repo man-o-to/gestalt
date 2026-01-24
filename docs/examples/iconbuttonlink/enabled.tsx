@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, IconButtonLink } from 'gestalt';
+import { Flex, IconButtonLink } from 'morphe';
 
 export default function Example() {
   return (

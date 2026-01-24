@@ -1,4 +1,4 @@
-import { Pog } from 'gestalt';
+import { Pog } from 'morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen } from '../../docs-components/docgen';

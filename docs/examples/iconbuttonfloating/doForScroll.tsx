@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Dropdown, Flex, IconButtonFloating, Image, Text } from 'gestalt';
+import { Box, Dropdown, Flex, IconButtonFloating, Image, Text } from 'morphe';
 
 const cards = [
   {

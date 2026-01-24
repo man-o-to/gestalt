@@ -1,4 +1,4 @@
-import { Box, Image, PageHeader } from 'gestalt';
+import { Box, Image, PageHeader } from 'morphe';
 
 export default function Snapshot() {
   return (

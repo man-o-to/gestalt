@@ -17,7 +17,7 @@ The experimental component should always be discussed with Gestalt design and en
 
 ```js
 // Your file in Pinboard
-import { DatePicker } from 'gestalt-datepicker';
+import { DatePicker } from 'morphe-datepicker';
 import BetterDatePicker from 'packages/gestaltExtensions/BetterDatePicker';
  
 amIinThisExperiment('better_datepicker') ? BetterDatePicker : DatePicker;
@@ -30,7 +30,7 @@ Create a duplicate component in Gestalt and export it. We've done this successfu
 
 ```js
 // Your file in Pinboard
-import { Masonry, ExperimentalMasonry } from 'gestalt';
+import { Masonry, ExperimentalMasonry } from 'morphe';
  
 amIinThisExperiment('better_box') ? ExperimentalMasonry : Masonry;
 
@@ -41,7 +41,7 @@ Parameterize your change as an optional prop value then set up the experiment in
 
 ```js
 // Your file in Pinboard
-import { Button } from 'gestalt';
+import { Button } from 'morphe';
  
 export default <Button color={amIinThisExperiment('fancy_buttons') ? 'fancyRed' : 'red'} />
 
@@ -53,7 +53,7 @@ Create an optional prop prefixed with `_experimental____` then set up the experi
 
 ```js
 // Your file in Pinboard
-import { Popover } from 'gestalt';
+import { Popover } from 'morphe';
  
 export default <Popover _experimentalPopover={amIinThisExperiment('replace_experimental_popover') ? 'newPopover' : 'default'} />
 
@@ -70,7 +70,7 @@ Create a wrapper of a Gestalt component in Pinboard. This wrapper components use
 
 ```js
 // Your file in Pinboard
-import { Masonry } from 'gestalt';
+import { Masonry } from 'morphe';
 
 export default <Masonry _experimentalChange={amIinThisExperiment('experimental_masonry_change') ? 'experimentalChange' : 'default'} />
 
@@ -106,7 +106,7 @@ Finally, import ExperimentProvider from Gestalt and implement it in your app. Im
 
 ```js
 // Your file in Pinboard
-import { ExperimentProvider } from 'gestalt';
+import { ExperimentProvider } from 'morphe';
 
 // activate the experiments
 useActivateExperiment('mweb_gestalt_semibold_weight');

@@ -1,4 +1,4 @@
-import { Box, Icon } from 'gestalt';
+import { Box, Icon } from 'morphe';
 
 export default function Example() {
   return (

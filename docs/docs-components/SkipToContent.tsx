@@ -1,5 +1,5 @@
 import { Fragment, useCallback, useEffect, useState } from 'react';
-import { Box, FixedZIndex, Flex, TapArea, Text } from 'gestalt';
+import { Box, FixedZIndex, Flex, TapArea, Text } from 'morphe';
 
 /**
  * Skip to content allows you to skip directly to the content on the page

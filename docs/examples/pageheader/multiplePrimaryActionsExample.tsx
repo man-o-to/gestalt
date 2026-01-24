@@ -9,7 +9,7 @@ import {
   PageHeader,
   Table,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function OnePrimaryActionExample() {
   const tableID = 'Audience table';

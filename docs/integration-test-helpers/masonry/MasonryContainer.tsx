@@ -3,7 +3,7 @@ import {
   ColumnSpanConfig,
   ResponsiveModuleConfig,
 } from 'packages/gestalt/src/Masonry/multiColumnLayout';
-import { Masonry, MasonryV2 } from 'gestalt';
+import { Masonry, MasonryV2 } from 'morphe';
 import ExampleGridItem from './ExampleGridItem';
 import getClassicGridServerStyles from './getClassicGridServerStyles';
 import getFlexibleGridServerStyles from './getFlexibleGridServerStyles';

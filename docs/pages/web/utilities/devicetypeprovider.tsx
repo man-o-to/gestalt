@@ -1,4 +1,4 @@
-import { BannerSlim } from 'gestalt';
+import { BannerSlim } from 'morphe';
 import docGen, { DocGen } from '../../../docs-components/docgen';
 import GeneratedPropTable from '../../../docs-components/GeneratedPropTable';
 import InternalDocumentationSection from '../../../docs-components/InternalDocumentationSection';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { BannerCallout, Box, Flex } from 'gestalt';
+import { BannerCallout, Box, Flex } from 'morphe';
 
 export default function ResponsiveExample() {
   return (

@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Avatar, AvatarGroup, Box, Flex, Icon, Image, Layer, Popover, SearchGuide } from 'gestalt';
+import { Avatar, AvatarGroup, Box, Flex, Icon, Image, Layer, Popover, SearchGuide } from 'morphe';
 
 export default function Example() {
   const [showDefault, setShowDefault] = useState(false);

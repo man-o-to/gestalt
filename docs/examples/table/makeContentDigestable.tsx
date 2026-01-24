@@ -1,4 +1,4 @@
-import { Table, Text } from 'gestalt';
+import { Table, Text } from 'morphe';
 
 function HeaderRow() {
   return (

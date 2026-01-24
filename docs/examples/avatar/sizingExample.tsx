@@ -1,4 +1,4 @@
-import { Avatar, Flex } from 'gestalt';
+import { Avatar, Flex } from 'morphe';
 
 export default function Example() {
   const name = 'Fatima';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Checkbox, Table, Text } from 'gestalt';
+import { Box, Checkbox, Table, Text } from 'morphe';
 
 export default function Example() {
   const [selected, setSelectedRow] = useState<ReadonlyArray<string>>([]);

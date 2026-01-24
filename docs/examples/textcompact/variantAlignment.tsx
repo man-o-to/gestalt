@@ -1,4 +1,4 @@
-import { Divider, Flex, TextCompact } from 'gestalt';
+import { Divider, Flex, TextCompact } from 'morphe';
 
 export default function Example() {
   return (

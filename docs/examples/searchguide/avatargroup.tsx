@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { AvatarGroup, Box, Flex, Popover, SearchGuide } from 'gestalt';
+import { AvatarGroup, Box, Flex, Popover, SearchGuide } from 'morphe';
 
 export default function Example() {
   const pinsRef = useRef(null);

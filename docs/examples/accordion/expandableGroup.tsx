@@ -1,4 +1,4 @@
-import { Accordion, Box, Text } from 'gestalt';
+import { Accordion, Box, Text } from 'morphe';
 
 export default function Example() {
   return (

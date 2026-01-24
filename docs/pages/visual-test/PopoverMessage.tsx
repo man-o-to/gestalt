@@ -6,7 +6,7 @@ import {
   Flex,
   IconButton,
   PopoverMessage,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   const anchorRef = useRef<null | HTMLButtonElement>(null);

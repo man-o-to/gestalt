@@ -1,4 +1,4 @@
-import { Accordion, Link, List, Text } from 'gestalt';
+import { Accordion, Link, List, Text } from 'morphe';
 import Card from './Card';
 
 type Props = {

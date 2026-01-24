@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, Toast } from 'gestalt';
+import { DefaultLabelProvider, Flex, Toast } from 'morphe';
 
 export default function Example() {
   return (

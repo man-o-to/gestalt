@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Icon, SegmentedControl, Text } from 'gestalt';
+import { Box, Icon, SegmentedControl, Text } from 'morphe';
 
 export default function Example() {
   const [itemIndex, setItemIndex] = useState(0);

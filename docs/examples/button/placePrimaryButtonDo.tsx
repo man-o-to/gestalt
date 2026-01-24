@@ -1,4 +1,4 @@
-import { Box, Button, ButtonGroup, Divider, Flex } from 'gestalt';
+import { Box, Button, ButtonGroup, Divider, Flex } from 'morphe';
 
 export default function Example() {
   return (

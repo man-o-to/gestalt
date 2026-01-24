@@ -8,7 +8,7 @@ import {
   Link,
   Text,
   WashAnimated,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

@@ -1,4 +1,4 @@
-import { Badge, Flex, Label, Switch, Text } from 'gestalt';
+import { Badge, Flex, Label, Switch, Text } from 'morphe';
 
 export default function RepurposeExample() {
   return (

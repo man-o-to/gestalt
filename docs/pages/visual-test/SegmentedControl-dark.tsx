@@ -1,4 +1,4 @@
-import { ColorSchemeProvider, DesignTokensProvider } from 'gestalt';
+import { ColorSchemeProvider, DesignTokensProvider } from 'morphe';
 import SegmentedControlSnapshot from './SegmentedControl';
 
 export default function Snapshot() {

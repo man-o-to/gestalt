@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, Flex, Icon } from 'gestalt';
+import { BannerUpsell, Box, Flex, Icon } from 'morphe';
 
 export default function Example() {
   return (

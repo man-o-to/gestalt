@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ButtonToggle, Flex } from 'gestalt';
+import { ButtonToggle, Flex } from 'morphe';
 
 export default function Example() {
   const [selected, setSelected] = useState(false);

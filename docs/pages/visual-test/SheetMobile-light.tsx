@@ -6,7 +6,7 @@ import {
   Flex,
   SheetMobile,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

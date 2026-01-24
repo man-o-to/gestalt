@@ -2,7 +2,7 @@ import { ReactElement, useEffect, useState } from 'react';
 import LazyHydrate from 'react-lazy-hydration';
 import generateResPonsiveModuleItems from 'docs/integration-test-helpers/masonry/items-utils/generateResponsiveModuleItems';
 import { useRouter } from 'next/router';
-import { ColorSchemeProvider, DesignTokensProvider, Masonry, MasonryV2 } from 'gestalt';
+import { ColorSchemeProvider, DesignTokensProvider, Masonry, MasonryV2 } from 'morphe';
 import generateExampleItems from '../../integration-test-helpers/masonry/items-utils/generateExampleItems';
 import generateFixedTreeColumnExampleItems from '../../integration-test-helpers/masonry/items-utils/generateFixedTreeColumnExampleItems';
 import generateMultiColumnExampleItems from '../../integration-test-helpers/masonry/items-utils/generateMultiColumnExampleItems';

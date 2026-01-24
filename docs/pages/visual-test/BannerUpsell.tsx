@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, Icon } from 'gestalt';
+import { BannerUpsell, Box, Icon } from 'morphe';
 
 export default function Snapshot() {
   return (

@@ -1,4 +1,4 @@
-import { Checkbox, Flex } from 'gestalt';
+import { Checkbox, Flex } from 'morphe';
 
 export default function CheckboxExample() {
   return (

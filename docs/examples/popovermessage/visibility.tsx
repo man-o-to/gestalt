@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Flex, IconButton, PopoverMessage } from 'gestalt';
+import { Flex, IconButton, PopoverMessage } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

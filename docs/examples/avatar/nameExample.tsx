@@ -1,4 +1,4 @@
-import { Avatar, Flex, Text } from 'gestalt';
+import { Avatar, Flex, Text } from 'morphe';
 
 export default function Example() {
   const name = 'Ayesha Rashad';

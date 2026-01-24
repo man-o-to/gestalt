@@ -7,7 +7,7 @@ import {
   Flex,
   Modal,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   return (

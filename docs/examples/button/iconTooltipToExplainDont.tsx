@@ -1,4 +1,4 @@
-import { Button, Flex, Tooltip } from 'gestalt';
+import { Button, Flex, Tooltip } from 'morphe';
 
 export default function Example() {
   return (

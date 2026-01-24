@@ -1,4 +1,4 @@
-import { Flex, IconButton } from 'gestalt';
+import { Flex, IconButton } from 'morphe';
 
 export default function Example() {
   return (

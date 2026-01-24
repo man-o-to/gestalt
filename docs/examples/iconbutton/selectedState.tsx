@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Dropdown, Flex, IconButton } from 'gestalt';
+import { Box, Dropdown, Flex, IconButton } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

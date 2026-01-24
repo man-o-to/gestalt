@@ -1,4 +1,4 @@
-import { Box, Dropdown, Link, PageHeader, Text } from 'gestalt';
+import { Box, Dropdown, Link, PageHeader, Text } from 'morphe';
 
 export default function Snapshot() {
   return (

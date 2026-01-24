@@ -1,6 +1,6 @@
 import { useId, useRef, useState } from 'react';
-import { Box, Flex, Label, RadioGroup, Text } from 'gestalt';
-import { ChartGraph } from 'gestalt-charts';
+import { Box, Flex, Label, RadioGroup, Text } from 'morphe';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Example() {
   const labelId = useId();

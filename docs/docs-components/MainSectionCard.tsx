@@ -1,14 +1,14 @@
 import { ReactNode, useCallback } from 'react';
 import { LiveError, LivePreview, LiveProvider } from 'react-live';
-import { Box, Text } from 'gestalt';
-import * as gestalt from 'gestalt'; // eslint-disable-line import/no-namespace
-import * as gestaltChart from 'gestalt-charts'; // eslint-disable-line import/no-namespace
-import * as gestaltDatepicker from 'gestalt-datepicker'; // eslint-disable-line import/no-namespace
+import { Box, Text } from 'morphe';
+import * as gestalt from 'morphe'; // eslint-disable-line import/no-namespace
+import * as gestaltChart from 'morphe-charts'; // eslint-disable-line import/no-namespace
+import * as gestaltDatepicker from 'morphe-datepicker'; // eslint-disable-line import/no-namespace
 import {
   TOKEN_COLOR_BACKGROUND_DEFAULT,
   TOKEN_COLOR_BACKGROUND_ERROR_BASE,
   TOKEN_COLOR_BACKGROUND_SUCCESS_BASE,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import theme from './atomDark';
 import OpenSandboxButton from './buttons/OpenSandboxButton';
 import { DOCS_COPY_MAX_WIDTH_PX } from './consts';

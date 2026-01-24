@@ -1,7 +1,7 @@
-import { Box, Flex, Mask, Text, useColorScheme } from 'gestalt';
-import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'gestalt-design-tokens';
-import darkColorDesignTokens from 'gestalt-design-tokens/dist/json/classic/variables-dark.json';
-import lightColorDesignTokens from 'gestalt-design-tokens/dist/json/classic/variables-light.json';
+import { Box, Flex, Mask, Text, useColorScheme } from 'morphe';
+import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'morphe-design-tokens';
+import darkColorDesignTokens from 'morphe-design-tokens/dist/json/classic/variables-dark.json';
+import lightColorDesignTokens from 'morphe-design-tokens/dist/json/classic/variables-light.json';
 
 type DataVisualizationColors =
   | '01'

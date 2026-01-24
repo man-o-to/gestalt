@@ -1,4 +1,4 @@
-import { BannerSlim, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'gestalt';
+import { BannerSlim, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

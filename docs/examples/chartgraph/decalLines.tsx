@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { FixedZIndex } from 'gestalt';
-import { ChartGraph } from 'gestalt-charts';
+import { FixedZIndex } from 'morphe';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Example() {
   const [visualPatternSelected, setVisualPatternSelected] = useState('visualPattern');

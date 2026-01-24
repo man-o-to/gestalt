@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button, ButtonGroup, ButtonToggle, Flex, Toast } from 'gestalt';
+import { Button, ButtonGroup, ButtonToggle, Flex, Toast } from 'morphe';
 
 export default function Example() {
   const [filterPuppies, setFilterPuppies] = useState(true);

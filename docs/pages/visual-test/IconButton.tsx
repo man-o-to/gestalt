@@ -1,4 +1,4 @@
-import { Box, IconButton } from 'gestalt';
+import { Box, IconButton } from 'morphe';
 
 export default function Snapshot() {
   return (

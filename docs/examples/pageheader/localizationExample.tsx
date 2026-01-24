@@ -1,4 +1,4 @@
-import { Button, Datapoint, Dropdown, PageHeader } from 'gestalt';
+import { Button, Datapoint, Dropdown, PageHeader } from 'morphe';
 
 export default function PageHeaderLocalizationExample() {
   return (

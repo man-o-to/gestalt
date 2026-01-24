@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Flex, RadioGroup, SideNavigation } from 'gestalt';
+import { Flex, RadioGroup, SideNavigation } from 'morphe';
 
 export default function Example() {
   const [organisedBy, setOrganisedBy] = useState('categorized');

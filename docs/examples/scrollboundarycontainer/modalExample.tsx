@@ -13,7 +13,7 @@ import {
   OverlayPanel,
   RadioGroup,
   TextField,
-} from 'gestalt';
+} from 'morphe';
 
 export default function ScrollBoundaryContainerExample() {
   const [showComponent, setShowComponent] = useState(false);

@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, Flex, Heading, Text } from 'gestalt';
+import { Box, Flex, Heading, Text } from 'morphe';
 
 type Props = {
   heading: string;

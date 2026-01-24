@@ -1,5 +1,5 @@
 import React from 'react';
-import { BannerSlim, Box } from 'gestalt';
+import { BannerSlim, Box } from 'morphe';
 
 export default function ResponsiveExample() {
   return (

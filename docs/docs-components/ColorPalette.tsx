@@ -1,4 +1,4 @@
-import { Box, Text } from 'gestalt';
+import { Box, Text } from 'morphe';
 import ColorTile from './ColorTile';
 
 type Props = {

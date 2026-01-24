@@ -1,7 +1,7 @@
 import LZString from 'lz-string';
-import * as gestalt from 'gestalt'; // eslint-disable-line import/no-namespace
-import * as gestaltChart from 'gestalt-charts'; // eslint-disable-line import/no-namespace
-import * as gestaltDatepicker from 'gestalt-datepicker'; // eslint-disable-line import/no-namespace
+import * as gestalt from 'morphe'; // eslint-disable-line import/no-namespace
+import * as gestaltChart from 'morphe-charts'; // eslint-disable-line import/no-namespace
+import * as gestaltDatepicker from 'morphe-datepicker'; // eslint-disable-line import/no-namespace
 
 const compress = (object: {
   files: {

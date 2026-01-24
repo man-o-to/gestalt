@@ -1,4 +1,4 @@
-import { Flex, Status } from 'gestalt';
+import { Flex, Status } from 'morphe';
 
 export default function EstablishedExample() {
   return (

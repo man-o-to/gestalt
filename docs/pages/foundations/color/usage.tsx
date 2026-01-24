@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, ColorSchemeProvider, Flex, Text } from 'gestalt';
+import { Box, ColorSchemeProvider, Flex, Text } from 'morphe';
 import {
   TOKEN_COLOR_BACKGROUND_BRAND,
   TOKEN_COLOR_BACKGROUND_ERROR_BASE,
@@ -32,7 +32,7 @@ import {
   TOKEN_COLOR_TEXT_SUBTLE,
   TOKEN_COLOR_TEXT_SUCCESS,
   TOKEN_COLOR_TEXT_WARNING,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import ColorTile from '../../../docs-components/ColorTile';
 import MainSection from '../../../docs-components/MainSection';
 import Page from '../../../docs-components/Page';

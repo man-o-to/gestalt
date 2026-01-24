@@ -1,4 +1,4 @@
-import { Avatar, Box, Button, Flex, Link, Text, WashAnimated } from 'gestalt';
+import { Avatar, Box, Button, Flex, Link, Text, WashAnimated } from 'morphe';
 
 export default function Example() {
   return (

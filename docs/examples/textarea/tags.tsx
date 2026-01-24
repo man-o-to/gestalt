@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Flex, Tag, TextArea } from 'gestalt';
+import { Box, Flex, Tag, TextArea } from 'morphe';
 
 type ChangeTagHandler = (arg1: {
   event: React.ChangeEvent<HTMLTextAreaElement>;

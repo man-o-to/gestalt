@@ -1,4 +1,4 @@
-import { Box, Flex, Heading } from 'gestalt';
+import { Box, Flex, Heading } from 'morphe';
 import MainSection from '../../docs-components/MainSection';
 import Markdown from '../../docs-components/Markdown';
 import Page from '../../docs-components/Page';

@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Avatar, AvatarGroup, Box, Flex, Layer, Popover, Text } from 'gestalt';
+import { Avatar, AvatarGroup, Box, Flex, Layer, Popover, Text } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

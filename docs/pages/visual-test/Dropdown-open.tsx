@@ -6,7 +6,7 @@ import {
   Dropdown,
   Flex,
   IconButton,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Snapshot() {
   const [open, setOpen] = useState(false);

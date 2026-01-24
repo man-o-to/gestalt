@@ -1,4 +1,4 @@
-import { Avatar, AvatarGroup, Flex, Icon, Image, SearchGuideLink } from 'gestalt';
+import { Avatar, AvatarGroup, Flex, Icon, Image, SearchGuideLink } from 'morphe';
 
 export default function Example() {
   return (

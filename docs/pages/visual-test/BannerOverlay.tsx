@@ -1,4 +1,4 @@
-import { BannerOverlay, FixedZIndex, Image, Link, Text } from 'gestalt';
+import { BannerOverlay, FixedZIndex, Image, Link, Text } from 'morphe';
 
 export default function Example() {
   return (

@@ -1,6 +1,6 @@
 import { ReactNode, useEffect } from 'react';
 import { useRouter } from 'next/router';
-import { ColorSchemeProvider, DesignTokensProvider, GlobalEventsHandlerProvider } from 'gestalt';
+import { ColorSchemeProvider, DesignTokensProvider, GlobalEventsHandlerProvider } from 'morphe';
 import { AppContextConsumer, AppContextProvider } from './appContext';
 import AppLayout from './AppLayout';
 import DocsExperimentProvider from './contexts/DocsExperimentProvider';

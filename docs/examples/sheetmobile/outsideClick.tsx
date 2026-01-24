@@ -8,7 +8,7 @@ import {
   Layer,
   SheetMobile,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

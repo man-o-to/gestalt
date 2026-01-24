@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Accordion, Box, Flex, IconButton, SegmentedControl, Text } from 'gestalt';
+import { Accordion, Box, Flex, IconButton, SegmentedControl, Text } from 'morphe';
 
 export default function Example() {
   const sizes = ['sm', 'md', 'lg'];

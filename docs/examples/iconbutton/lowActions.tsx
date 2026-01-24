@@ -10,7 +10,7 @@ import {
   Layer,
   Modal,
   TextField,
-} from 'gestalt';
+} from 'morphe';
 
 function ModalWithHeading({ onDismiss }: { onDismiss: () => void }) {
   return (

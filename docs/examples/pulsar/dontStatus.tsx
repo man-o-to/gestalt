@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Flex, IconButton, PopoverMessage, Pulsar } from 'gestalt';
+import { Box, Flex, IconButton, PopoverMessage, Pulsar } from 'morphe';
 
 export default function Example() {
   const [showEducation, setShowEducation] = useState(false);

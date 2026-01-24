@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Heading, SegmentedControl } from 'gestalt';
+import { Box, Flex, Heading, SegmentedControl } from 'morphe';
 
 export default function SegmentedControlExample() {
   const [item1Index, setItem1Index] = useState(0);

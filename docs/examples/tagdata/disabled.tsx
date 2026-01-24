@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, TagData } from 'gestalt';
+import { Flex, TagData } from 'morphe';
 
 export default function Example() {
   const [isSelected, setSelected] = useState(true);

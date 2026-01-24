@@ -1,4 +1,4 @@
-import { Badge, Box, Flex } from 'gestalt';
+import { Badge, Box, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

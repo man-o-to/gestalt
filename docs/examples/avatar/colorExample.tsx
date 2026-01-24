@@ -1,4 +1,4 @@
-import { Avatar, Box, Flex } from 'gestalt';
+import { Avatar, Box, Flex } from 'morphe';
 
 type Color = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
 

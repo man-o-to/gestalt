@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, Flex } from 'gestalt';
+import { Box, Flex } from 'morphe';
 import { useAppContext } from './appContext';
 import Checkerboard from './Checkerboard';
 import MainSectionCard from './MainSectionCard';

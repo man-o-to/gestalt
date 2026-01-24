@@ -1,4 +1,4 @@
-import { Box, Flex, TextUI } from 'gestalt';
+import { Box, Flex, TextUI } from 'morphe';
 
 export default function Example() {
   return (

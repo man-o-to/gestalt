@@ -1,5 +1,5 @@
-import { Flex, HelpButton } from 'gestalt';
-import { ChartGraph } from 'gestalt-charts';
+import { Flex, HelpButton } from 'morphe';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Example() {
   const data = [

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Icon, IconButton, RadioGroup, Text, Tooltip } from 'gestalt';
+import { Box, Flex, Icon, IconButton, RadioGroup, Text, Tooltip } from 'morphe';
 
 export default function Example() {
   const [content, setContent] = useState<string | null>(null);

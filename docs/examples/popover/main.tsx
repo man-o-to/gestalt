@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Button, Flex, Image, Mask, Popover, SearchField, TapArea, Text } from 'gestalt';
+import { Box, Button, Flex, Image, Mask, Popover, SearchField, TapArea, Text } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

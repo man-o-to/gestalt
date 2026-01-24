@@ -1,4 +1,4 @@
-import { BannerSlim, Box, Table, Text } from 'gestalt';
+import { BannerSlim, Box, Table, Text } from 'morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import docGen, { DocGen } from '../../docs-components/docgen';
 import GeneratedPropTable from '../../docs-components/GeneratedPropTable';

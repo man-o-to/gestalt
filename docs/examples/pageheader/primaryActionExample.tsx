@@ -9,7 +9,7 @@ import {
   PageHeader,
   Text,
   Tooltip,
-} from 'gestalt';
+} from 'morphe';
 
 export default function PrimaryActionExample() {
   const [open, setOpen] = useState(false);

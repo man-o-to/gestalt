@@ -1,4 +1,4 @@
-import { Image, Toast } from 'gestalt';
+import { Image, Toast } from 'morphe';
 
 export default function Snapshot() {
   return (

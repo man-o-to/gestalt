@@ -1,4 +1,4 @@
-import { Avatar, Box, Divider, Flex, Heading, Tabs, TextField } from 'gestalt';
+import { Avatar, Box, Divider, Flex, Heading, Tabs, TextField } from 'morphe';
 
 export default function Example() {
   return (

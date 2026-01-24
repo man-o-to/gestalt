@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Spinner } from 'gestalt';
+import { Box, Flex, Heading, Spinner } from 'morphe';
 
 function Card({ text }: { text: string }) {
   return (

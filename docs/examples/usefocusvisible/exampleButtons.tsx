@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Flex, Text, useFocusVisible } from 'gestalt';
-import { TOKEN_COLOR_BORDER_FOCUS } from 'gestalt-design-tokens';
+import { Flex, Text, useFocusVisible } from 'morphe';
+import { TOKEN_COLOR_BORDER_FOCUS } from 'morphe-design-tokens';
 
 export default function Example() {
   const { isFocusVisible } = useFocusVisible();

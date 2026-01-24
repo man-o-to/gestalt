@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Link, NumberField, Text } from 'gestalt';
+import { Box, Flex, Link, NumberField, Text } from 'morphe';
 
 function TextExample({
   linkDisplay,

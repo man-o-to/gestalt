@@ -1,4 +1,4 @@
-import { Box, NumberField } from 'gestalt';
+import { Box, NumberField } from 'morphe';
 
 export default function Screenshot() {
   return (

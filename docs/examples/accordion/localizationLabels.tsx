@@ -1,4 +1,4 @@
-import { Accordion, Box, DefaultLabelProvider, Text } from 'gestalt';
+import { Accordion, Box, DefaultLabelProvider, Text } from 'morphe';
 
 export default function Example() {
   return (

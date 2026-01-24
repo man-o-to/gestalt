@@ -1,5 +1,5 @@
 import { ReactNode, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Box, TableOfContents } from 'gestalt';
+import { Box, TableOfContents } from 'morphe';
 
 const HEADER_HEIGHT_PX = 60;
 const FOOTER_HEIGHT_PX = 112;

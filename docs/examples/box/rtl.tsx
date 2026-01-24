@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Text } from 'gestalt';
+import { Box, Button, Flex, Text } from 'morphe';
 
 type Margin =
   | -12

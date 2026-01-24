@@ -1,4 +1,4 @@
-import { Badge, Box, Column, Flex, Link, Table, Text } from 'gestalt';
+import { Badge, Box, Column, Flex, Link, Table, Text } from 'morphe';
 import componentData from '../../docs-components/data/components';
 import {
   COMPONENT_STATUS_MESSAGING,

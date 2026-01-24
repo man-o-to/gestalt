@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Spinner, Text } from 'gestalt';
+import { Box, Flex, Heading, Spinner, Text } from 'morphe';
 
 export default function Example() {
   return (

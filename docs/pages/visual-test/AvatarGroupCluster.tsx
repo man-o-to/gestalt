@@ -1,4 +1,4 @@
-import { AvatarGroupCluster, Flex } from 'gestalt';
+import { AvatarGroupCluster, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

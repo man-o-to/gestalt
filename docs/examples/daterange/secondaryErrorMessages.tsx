@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { DeviceTypeProvider, Flex } from 'gestalt';
-import { DateRange } from 'gestalt-datepicker';
+import { DeviceTypeProvider, Flex } from 'morphe';
+import { DateRange } from 'morphe-datepicker';
 
 export default function Example() {
   const year = new Date().getFullYear();

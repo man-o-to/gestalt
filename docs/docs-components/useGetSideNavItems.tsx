@@ -1,5 +1,5 @@
 import { useRouter } from 'next/router';
-import { SideNavigation } from 'gestalt';
+import { SideNavigation } from 'morphe';
 import { useNavigationContext } from './navigationContext';
 import { siteIndexType } from './siteIndex';
 

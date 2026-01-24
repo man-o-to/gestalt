@@ -1,4 +1,4 @@
-import { BannerSlim, Button } from 'gestalt';
+import { BannerSlim, Button } from 'morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen, DocType } from '../../docs-components/docgen';

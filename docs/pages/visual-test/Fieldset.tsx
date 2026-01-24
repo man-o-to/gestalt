@@ -1,4 +1,4 @@
-import { Box, Checkbox, Fieldset, Flex } from 'gestalt';
+import { Box, Checkbox, Fieldset, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

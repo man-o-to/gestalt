@@ -8,7 +8,7 @@ import {
   Flex,
   SelectList,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [scheme, setScheme] = useState<'light' | 'dark' | 'userPreference'>('light');

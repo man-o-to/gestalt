@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Accordion, Box, Flex, Text, TextField } from 'gestalt';
+import { Accordion, Box, Flex, Text, TextField } from 'morphe';
 
 export default function Example() {
   const [value, setValue] = useState('');

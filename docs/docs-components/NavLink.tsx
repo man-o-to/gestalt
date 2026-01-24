@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 import { useRouter } from 'next/router';
-import { Box, Link, Text } from 'gestalt';
+import { Box, Link, Text } from 'morphe';
 import { useNavigationContext } from './navigationContext';
 
 type Props = {

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Fieldset, Flex, SideNavigation, Text } from 'gestalt';
-import { DatePicker } from 'gestalt-datepicker';
+import { Fieldset, Flex, SideNavigation, Text } from 'morphe';
+import { DatePicker } from 'morphe-datepicker';
 
 export default function Example() {
   return (

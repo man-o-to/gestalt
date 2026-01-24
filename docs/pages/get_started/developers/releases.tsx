@@ -92,12 +92,12 @@ Codemod to **RENAME** Gestalt **components**
 
 Example: transforms first code (top) into second code (bottom)
 ~~~js
-import { Flyout } from 'gestalt'
+import { Flyout } from 'morphe'
 
 <Flyout />
 ~~~
  ~~~js
-import { Popover } from 'gestalt'
+import { Popover } from 'morphe'
 
 <Popover />
 ~~~
@@ -132,24 +132,24 @@ Codemod to **MODIFY (REPLACE or REMOVE)** Gestalt component **props**.
 
 Example (REPLACE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box size="" />
 ~~~
  ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box renamedSize="" />
 ~~~
 
 Example (REMOVE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box size="" />
 ~~~
  ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box />
 ~~~
@@ -204,36 +204,36 @@ Codemod to **MODIFY (REPLACE, ADD, or REMOVE)** **prop-value combinations** in G
 
 Example (REPLACE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box color="red" />
 ~~~
  ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box variant="error" />
 ~~~
 
 Example (ADD): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box />
 ~~~
  ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box variant="error"/>
 ~~~
 
 Example (REMOVE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box color="red"   />
 ~~~
  ~~~js
-import { Box } from 'gestalt'
+import { Box } from 'morphe'
 
 <Box />
 ~~~
@@ -314,12 +314,12 @@ Codemod to **DETECT COMPLEX MANUAL CHANGES** of components, props, and prop-valu
 Example: throws an error when detects that the arguments matching in code (top) so that engingeers can manually refactor the code.
 
 ~~~js
-import { Icon } from 'gestalt'
+import { Icon } from 'morphe'
 
 <Icon icon="warning" />
 ~~~
  ~~~js
-import { Status } from 'gestalt'
+import { Status } from 'morphe'
 
 <Status icon="warning" size="sm" />
 ~~~

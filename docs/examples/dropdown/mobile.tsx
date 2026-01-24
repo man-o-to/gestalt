@@ -10,7 +10,7 @@ import {
   Flex,
   Link,
   Text,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

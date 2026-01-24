@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { DefaultLabelProvider } from 'gestalt';
+import { DefaultLabelProvider } from 'morphe';
 
 type Props = {
   children: ReactNode;

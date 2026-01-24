@@ -1,5 +1,5 @@
 import { Fragment, ReactElement, useState } from 'react';
-import { Box, Button, Flex, Tag } from 'gestalt';
+import { Box, Button, Flex, Tag } from 'morphe';
 
 export default function Example() {
   // eslint-disable-next-line no-use-before-define

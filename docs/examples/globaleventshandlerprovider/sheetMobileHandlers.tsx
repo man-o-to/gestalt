@@ -9,7 +9,7 @@ import {
   GlobalEventsHandlerProvider,
   Layer,
   SheetMobile,
-} from 'gestalt';
+} from 'morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState<null | boolean>(true);

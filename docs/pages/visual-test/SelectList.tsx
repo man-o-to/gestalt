@@ -1,4 +1,4 @@
-import { Box, SelectList } from 'gestalt';
+import { Box, SelectList } from 'morphe';
 
 export default function Screenshot() {
   return (

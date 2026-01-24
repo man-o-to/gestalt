@@ -1,5 +1,5 @@
 import React from 'react';
-import { SideNavigation } from 'gestalt';
+import { SideNavigation } from 'morphe';
 
 export default function Example() {
   const reactRouterPath = '/sidenavigation';

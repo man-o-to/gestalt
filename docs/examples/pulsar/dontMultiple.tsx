@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Pulsar } from 'gestalt';
+import { Box, Button, Flex, Pulsar } from 'morphe';
 
 export default function Example() {
   return (

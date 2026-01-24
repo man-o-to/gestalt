@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, RadioGroup } from 'gestalt';
+import { Box, Flex, RadioGroup } from 'morphe';
 
 export default function RadioButtonExample() {
   const [favorite, setFavorite] = useState('');

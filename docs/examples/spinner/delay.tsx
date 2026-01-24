@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, Flex, Spinner } from 'gestalt';
+import { Box, Button, Flex, Spinner } from 'morphe';
 
 export default function Example() {
   const [show, setShow] = useState(true);

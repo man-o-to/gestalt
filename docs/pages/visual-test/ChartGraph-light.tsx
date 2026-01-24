@@ -1,5 +1,5 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider } from 'gestalt';
-import { ChartGraph } from 'gestalt-charts';
+import { Box, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
+import { ChartGraph } from 'morphe-charts';
 
 export default function Snapshot() {
   return (

@@ -1,4 +1,4 @@
-import { BannerCallout, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'gestalt';
+import { BannerCallout, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'morphe';
 
 export default function Snapshot() {
   return (

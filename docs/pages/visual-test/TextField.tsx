@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Heading, Tag, TextField } from 'gestalt';
+import { Box, Flex, Heading, Tag, TextField } from 'morphe';
 
 export default function TextFieldScreenshot() {
   const [input1text, setInput1Text] = useState('');

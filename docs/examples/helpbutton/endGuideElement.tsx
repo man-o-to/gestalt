@@ -1,4 +1,4 @@
-import { Checkbox, Flex, HelpButton, Text } from 'gestalt';
+import { Checkbox, Flex, HelpButton, Text } from 'morphe';
 
 export default function Example() {
   return (

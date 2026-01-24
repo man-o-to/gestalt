@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Flex, IconButton, Layer, Popover, Text } from 'gestalt';
+import { Box, Flex, IconButton, Layer, Popover, Text } from 'morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

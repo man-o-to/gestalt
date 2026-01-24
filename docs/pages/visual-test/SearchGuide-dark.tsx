@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, SearchGuide } from 'gestalt';
+import { Box, ColorSchemeProvider, DesignTokensProvider, SearchGuide } from 'morphe';
 
 export default function Screenshot() {
   return (

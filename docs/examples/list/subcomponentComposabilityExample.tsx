@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import { Box, List } from 'gestalt';
+import { Box, List } from 'morphe';
 
 export default function Example() {
   const someCondition = true;

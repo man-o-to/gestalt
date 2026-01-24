@@ -1,8 +1,8 @@
-import { Box, Flex, Heading, Text } from 'gestalt';
+import { Box, Flex, Heading, Text } from 'morphe';
 import {
   TOKEN_COLOR_BLUE_SKYCICLE_450,
   TOKEN_COLOR_TEAL_SPABATTICAL_450,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import IllustrationCard from '../docs-components/IllustrationCard';
 import IllustrationSection from '../docs-components/IllustrationSection';
 import Page from '../docs-components/Page';
