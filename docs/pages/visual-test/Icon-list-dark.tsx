@@ -1,5 +1,5 @@
 import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Icon, Text } from 'morphe';
-import icons from '../../../packages/gestalt/src/icons/index';
+import icons from '../../../packages/morphe/src/icons/index';
 
 export default function Snapshot() {
   return (

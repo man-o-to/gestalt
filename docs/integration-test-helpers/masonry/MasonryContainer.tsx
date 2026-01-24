@@ -2,7 +2,7 @@ import { Component, ComponentProps, createRef, ReactElement } from 'react';
 import {
   ColumnSpanConfig,
   ResponsiveModuleConfig,
-} from 'packages/gestalt/src/Masonry/multiColumnLayout';
+} from 'packages/morphe/src/Masonry/multiColumnLayout';
 import { Masonry, MasonryV2 } from 'morphe';
 import ExampleGridItem from './ExampleGridItem';
 import getClassicGridServerStyles from './getClassicGridServerStyles';

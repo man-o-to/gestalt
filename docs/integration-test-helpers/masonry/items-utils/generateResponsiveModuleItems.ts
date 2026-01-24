@@ -1,7 +1,7 @@
 import {
   ColumnSpanConfig,
   ResponsiveModuleConfig,
-} from 'packages/gestalt/src/Masonry/multiColumnLayout';
+} from 'packages/morphe/src/Masonry/multiColumnLayout';
 import getRandomColor from './getRandomColor';
 import getRandomNumberGenerator from './getRandomNumberGenerator';
 
