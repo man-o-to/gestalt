@@ -1,4 +1,4 @@
-# Gestalt Codemods
+# Morphe Codemods
 
 Before you start building codemods, please read the following documentation.
 

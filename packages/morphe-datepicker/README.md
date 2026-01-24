@@ -1,4 +1,4 @@
-# Gestalt DatePicker
+# Morphe DatePicker
 
 [![NPM Version](https://img.shields.io/npm/v/gestalt-datepicker.svg)](https://www.npmjs.com/package/gestalt-datepicker)
 
@@ -7,15 +7,15 @@
 The package can be installed via npm:
 
 ```bash
-npm i gestalt --save
-npm i gestalt-datepicker --save
+npm i morphe --save
+npm i morphe-datepicker --save
 ```
 
 Or via yarn:
 
 ```bash
-yarn add gestalt
-yarn add gestalt-datepicker
+yarn add morphe
+yarn add morphe-datepicker
 ```
 
 ## Usage

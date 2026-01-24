@@ -1,4 +1,4 @@
-# Gestalt ChartGraph
+# Morphe ChartGraph
 
 [![NPM Version](https://img.shields.io/npm/v/gestalt-charts.svg)](https://www.npmjs.com/package/gestalt-charts)
 
@@ -7,15 +7,15 @@
 The package can be installed via npm:
 
 ```bash
-npm i gestalt --save
-npm i gestalt-charts --save
+npm i morphe --save
+npm i morphe-charts --save
 ```
 
 Or via yarn:
 
 ```bash
-yarn add gestalt
-yarn add gestalt-charts
+yarn add morphe
+yarn add morphe-charts
 ```
 
 ## Usage
