@@ -14,7 +14,7 @@ const baseExtends = [
 
 const basePlugins = [
   'eslint-comments',
-  'eslint-plugin-gestalt',
+  'eslint-plugin-morphe',
   'import',
   'jest',
   'jsx-a11y',
@@ -28,7 +28,7 @@ const basePlugins = [
 
 const baseRules = {
   'eslint-comments/no-unused-disable': ERROR,
-  'gestalt/only-valid-tokens': ERROR,
+  'morphe/only-valid-tokens': ERROR,
   'import/extensions': [
     ERROR,
     {
@@ -91,7 +91,7 @@ const baseRules = {
           `^(${require('module').builtinModules.join('|')})(/|$)`, // node builtins
           '^react',
           '^', // catch-all for other packages
-          '^gestalt',
+          '^morphe',
           '^\\.', // relative paths for "siblings" (e.g. ./Button)
           '^\\.\\.', // relative paths for "parents" (e.g. ../Button)
         ],
@@ -148,9 +148,9 @@ module.exports = {
       },
     },
     {
-      'files': ['packages/gestalt-design-tokens/**/*.{js,ts,tsx}'],
+      'files': ['packages/morphe-design-tokens/**/*.{js,ts,tsx}'],
       'rules': {
-        'gestalt/only-valid-tokens': OFF,
+        'morphe/only-valid-tokens': OFF,
       },
     },
     {
@@ -160,7 +160,7 @@ module.exports = {
       },
     },
     {
-      'files': ['packages/gestalt-codemods/**/*.{js,ts,tsx}'],
+      'files': ['packages/morphe-codemods/**/*.{js,ts,tsx}'],
       'rules': {
         'react/jsx-sort-props': OFF,
       },
