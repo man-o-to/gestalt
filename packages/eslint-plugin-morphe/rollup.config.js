@@ -9,16 +9,16 @@ const rollupConfig = {
   input: 'src/index.ts',
   output: [
     {
-      file: 'dist/eslint-plugin-gestalt.js',
+      file: 'dist/eslint-plugin-morphe.js',
       format: 'umd',
-      name: 'eslint-plugin-gestalt',
+      name: 'eslint-plugin-morphe',
       exports: 'named',
       sourcemap: false,
     },
     {
-      file: 'dist/eslint-plugin-gestalt.es.js',
+      file: 'dist/eslint-plugin-morphe.es.js',
       format: 'es',
-      name: 'eslint-plugin-gestalt',
+      name: 'eslint-plugin-morphe',
       exports: 'named',
       sourcemap: false,
     },

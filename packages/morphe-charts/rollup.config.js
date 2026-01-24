@@ -1,13 +1,13 @@
 // eslint-disable-next-line import/no-relative-packages
-import { acornInjectPlugins, plugins } from '../gestalt-core/build';
+import { acornInjectPlugins, plugins } from '../morphe-core/build';
 
 const rollupConfig = {
   input: 'src/index.ts',
   output: [
     {
-      file: 'dist/gestalt-charts.js',
+      file: 'dist/morphe-charts.js',
       format: 'umd',
-      name: 'gestalt-charts',
+      name: 'morphe-charts',
       exports: 'named',
       globals: {
         react: 'React',
@@ -19,9 +19,9 @@ const rollupConfig = {
       sourcemap: true,
     },
     {
-      file: 'dist/gestalt-charts.es.js',
+      file: 'dist/morphe-charts.es.js',
       format: 'es',
-      name: 'gestalt-charts',
+      name: 'morphe-charts',
       exports: 'named',
       globals: {
         react: 'React',
@@ -41,10 +41,10 @@ const rollupConfig = {
     'classnames',
     'react-dom',
     'recharts',
-    'gestalt',
+    'morphe',
   ],
   acornInjectPlugins,
-  plugins: plugins('gestalt-charts'),
+  plugins: plugins('morphe-charts'),
 };
 
 export default rollupConfig;

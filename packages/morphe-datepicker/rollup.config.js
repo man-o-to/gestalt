@@ -1,13 +1,13 @@
 // eslint-disable-next-line import/no-relative-packages
-import { acornInjectPlugins, plugins } from '../gestalt-core/build';
+import { acornInjectPlugins, plugins } from '../morphe-core/build';
 
 const rollupConfig = {
   input: 'src/index.ts',
   output: [
     {
-      file: 'dist/gestalt-datepicker.js',
+      file: 'dist/morphe-datepicker.js',
       format: 'umd',
-      name: 'gestalt-datepicker',
+      name: 'morphe-datepicker',
       exports: 'named',
       globals: {
         react: 'React',
@@ -19,9 +19,9 @@ const rollupConfig = {
       sourcemap: true,
     },
     {
-      file: 'dist/gestalt-datepicker.es.js',
+      file: 'dist/morphe-datepicker.es.js',
       format: 'es',
-      name: 'gestalt-datepicker',
+      name: 'morphe-datepicker',
       exports: 'named',
       globals: {
         react: 'React',
@@ -42,10 +42,10 @@ const rollupConfig = {
     'classnames',
     'react-dom',
     'react-datepicker',
-    'gestalt',
+    'morphe',
   ],
   acornInjectPlugins,
-  plugins: plugins('gestalt-datepicker'),
+  plugins: plugins('morphe-datepicker'),
 };
 
 export default rollupConfig;

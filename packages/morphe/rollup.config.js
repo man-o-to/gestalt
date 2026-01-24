@@ -1,13 +1,13 @@
 // eslint-disable-next-line import/no-relative-packages
-import { acornInjectPlugins, plugins } from '../gestalt-core/build';
+import { acornInjectPlugins, plugins } from '../morphe-core/build';
 
 const rollupConfig = {
   input: 'src/index.ts',
   output: [
     {
-      file: 'dist/gestalt.js',
+      file: 'dist/morphe.js',
       format: 'umd',
-      name: 'gestalt',
+      name: 'morphe',
       exports: 'named',
       globals: {
         react: 'React',
@@ -18,9 +18,9 @@ const rollupConfig = {
       sourcemap: true,
     },
     {
-      file: 'dist/gestalt.es.js',
+      file: 'dist/morphe.es.js',
       format: 'es',
-      name: 'gestalt',
+      name: 'morphe',
       exports: 'named',
       globals: {
         react: 'React',
@@ -40,7 +40,7 @@ const rollupConfig = {
     'react-dom/client',
   ],
   acornInjectPlugins,
-  plugins: plugins('gestalt'),
+  plugins: plugins('morphe'),
 };
 
 export default rollupConfig;
