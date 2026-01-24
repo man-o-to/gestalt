@@ -1,12 +1,12 @@
 {
-  "name": "eslint-plugin-gestalt",
+  "name": "eslint-plugin-morphe",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://gestalt.pinterest.systems/",
   "description": "ESLint rules for Pinterest's design language Gestalt",
-  "main": "dist/eslint-plugin-gestalt.js",
-  "jsnext:main": "dist/eslint-plugin-gestalt.es.js",
-  "module": "dist/eslint-plugin-gestalt.es.js",
+  "main": "dist/eslint-plugin-morphe.js",
+  "jsnext:main": "dist/eslint-plugin-morphe.es.js",
+  "module": "dist/eslint-plugin-morphe.es.js",
   "devDependencies": {
     "eslint": "8.23.0"
   },
