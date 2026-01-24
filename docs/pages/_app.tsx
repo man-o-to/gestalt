@@ -1,7 +1,7 @@
 import '../docs.css';
 // import css in the order rollut build them in the dist/
-import 'gestalt/dist/gestalt.css';
-import 'gestalt-datepicker/dist/gestalt-datepicker.css';
+import 'morphe/dist/morphe.css';
+import 'morphe-datepicker/dist/morphe-datepicker.css';
 import { promises as fs } from 'fs';
 import path from 'path';
 import { ReactNode, useState } from 'react';
