@@ -31,10 +31,10 @@
         "_darkMode": "Unsupported color"
       },
       "shopping": {
-        "value": "{color.blue.skycicle.300.value}"
+        "value": "{color.blue.periwinkle.300.value}"
       },
       "link": {
-        "value": "{color.blue.skycicle.400.value}"
+        "value": "{color.blue.periwinkle.400.value}"
       }
     },
     "icon": {
@@ -60,7 +60,7 @@
         "value": "{color.yellow.caramellow.400.value}"
       },
       "info": {
-        "value": "{color.blue.skycicle.300.value}"
+        "value": "{color.blue.periwinkle.300.value}"
       },
       "recommendation": {
         "value": "{color.purple.mysticool.300.value}"
@@ -69,11 +69,11 @@
         "value": "{color.black.cosmicore.900.value}"
       },
       "shopping": {
-        "value": "{color.blue.skycicle.300.value}"
+        "value": "{color.blue.periwinkle.300.value}"
       },
       "brand": {
         "primary": {
-          "value": "{color.red.pushpin.450.value}",
+          "value": "{color.orange.tigerflame.450.value}",
           "_darkMode": "Unsupported color"
         }
       },
@@ -92,14 +92,14 @@
       },
       "info": {
         "base": {
-          "value": "{color.blue.skycicle.300.value}"
+          "value": "{color.blue.periwinkle.300.value}"
         },
         "weak": {
-          "value": "{color.blue.skycicle.800.value}"
+          "value": "{color.blue.periwinkle.800.value}"
         },
 
         "strong": {
-          "value": "{color.blue.skycicle.200.value}"
+          "value": "{color.blue.periwinkle.200.value}"
         }
       },
       "error": {
@@ -138,19 +138,19 @@
         "value": "{color.gray.roboflow.300.value}"
       },
       "shopping": {
-        "value": "{color.blue.skycicle.300.value}"
+        "value": "{color.blue.periwinkle.300.value}"
       },
       "primary": {
         "base": {
-          "value": "{color.red.pushpin.450.value}",
+          "value": "{color.orange.tigerflame.450.value}",
           "_darkMode": "Unsupported color"
         },
         "strong": {
-          "value": "{color.red.pushpin.600.value}",
+          "value": "{color.orange.tigerflame.600.value}",
           "_darkMode": "Unsupported color"
         },
         "weak": {
-          "value": "{color.red.pushpin.300.value}",
+          "value": "{color.orange.tigerflame.300.value}",
           "_darkMode": "Unsupported color"
         }
       },
@@ -203,11 +203,11 @@
         }
       },
       "brand": {
-        "value": "{color.red.pushpin.450.value}",
+        "value": "{color.orange.tigerflame.450.value}",
         "_darkMode": "Unsupported color"
       },
       "education": {
-        "value": "{color.blue.skycicle.300.value}"
+        "value": "{color.blue.periwinkle.300.value}"
       },
       "wash": {
         "dark": {

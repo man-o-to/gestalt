@@ -2,7 +2,7 @@
   "color": {
     "data-visualization": {
       "01": {
-        "value": "{color.blue.skycicle.600.value}"
+        "value": "{color.blue.periwinkle.600.value}"
       },
       "02": {
         "value": "{color.teal.spabattical.200.value}"
@@ -14,7 +14,7 @@
         "value": "#FDA600"
       },
       "05": {
-        "value": "{color.blue.skycicle.300.value}"
+        "value": "{color.blue.periwinkle.300.value}"
       },
       "06": {
         "value": "{color.pink.flaminglow.500.value}"
@@ -26,7 +26,7 @@
         "value": "{color.purple.mysticool.500.value}"
       },
       "09": {
-        "value": "{color.orange.firetini.450.value}"
+        "value": "{color.orange.tigerflame.450.value}"
       },
       "10": {
         "value": "#007A72"
@@ -35,7 +35,7 @@
         "value": "{color.pink.flaminglow.400.value}"
       },
       "12": {
-        "value": "{color.orange.firetini.200.value}"
+        "value": "{color.orange.tigerflame.200.value}"
       }
     }
   }

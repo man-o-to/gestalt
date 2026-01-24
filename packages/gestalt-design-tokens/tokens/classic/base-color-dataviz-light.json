@@ -2,7 +2,7 @@
   "color": {
     "data-visualization": {
       "01": {
-        "value": "{color.blue.skycicle.800.value}"
+        "value": "{color.blue.periwinkle.800.value}"
       },
       "02": {
         "value": "#11A69C"
@@ -35,7 +35,7 @@
         "value": "{color.pink.flaminglow.500.value}"
       },
       "12": {
-        "value": "{color.orange.firetini.900.value}"
+        "value": "{color.orange.tigerflame.900.value}"
       }
     }
   }

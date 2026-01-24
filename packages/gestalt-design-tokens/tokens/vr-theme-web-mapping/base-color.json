@@ -33,7 +33,7 @@
       }
     },
     "blue": {
-      "skycicle": {
+      "periwinkle": {
         "0": { "value": "{base.color.blue.100.value}" },
         "50": { "value": "{base.color.blue.100.value}" },
         "100": { "value": "{base.color.blue.100.value}" },
@@ -97,7 +97,7 @@
       }
     },
     "orange": {
-      "firetini": {
+      "tigerflame": {
         "0": { "value": "{base.color.orange.100.value}" },
         "50": { "value": "{base.color.orange.100.value}" },
         "100": { "value": "{base.color.orange.100.value}" },

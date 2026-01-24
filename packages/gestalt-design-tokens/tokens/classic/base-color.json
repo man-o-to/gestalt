@@ -33,19 +33,19 @@
       }
     },
     "blue": {
-      "skycicle": {
-        "0": { "value": "#F7FBFF" },
-        "50": { "value": "#E6F4FF" },
-        "100": { "value": "#D7EDFF" },
-        "200": { "value": "#ABDBFF" },
-        "300": { "value": "#75BFFF" },
-        "400": { "value": "#45A3FE" },
-        "450": { "value": "#007CFF" },
-        "500": { "value": "#0074E8" },
-        "600": { "value": "#005FCB" },
-        "700": { "value": "#004BA9" },
-        "800": { "value": "#003C96" },
-        "900": { "value": "#002966" }
+      "periwinkle": {
+        "0": { "value": "#F8F8FE" },
+        "50": { "value": "#EDEDFC" },
+        "100": { "value": "#E2E2FA" },
+        "200": { "value": "#C5C6F5" },
+        "300": { "value": "#A5A7EC" },
+        "400": { "value": "#9194E3" },
+        "450": { "value": "#7D80DA" },
+        "500": { "value": "#7073C5" },
+        "600": { "value": "#5F62B0" },
+        "700": { "value": "#4E5095" },
+        "800": { "value": "#3E407A" },
+        "900": { "value": "#2E305E" }
       }
     },
     "teal": {
@@ -97,19 +97,19 @@
       }
     },
     "orange": {
-      "firetini": {
-        "0": { "value": "#FFF6EB" },
-        "50": { "value": "#FFF0DB" },
-        "100": { "value": "#FFE4C1" },
-        "200": { "value": "#FFC58F" },
-        "300": { "value": "#FDA161" },
-        "400": { "value": "#F77A38" },
-        "450": { "value": "#FF5B45" },
-        "500": { "value": "#DE3700" },
-        "600": { "value": "#C32F00" },
-        "700": { "value": "#A42700" },
-        "800": { "value": "#842000" },
-        "900": { "value": "#660E00" }
+      "tigerflame": {
+        "0": { "value": "#FFF9F6" },
+        "50": { "value": "#FFEDDB" },
+        "100": { "value": "#FFE0C2" },
+        "200": { "value": "#FFC388" },
+        "300": { "value": "#FFA350" },
+        "400": { "value": "#FF7E27" },
+        "450": { "value": "#FE5A1D" },
+        "500": { "value": "#E04F19" },
+        "600": { "value": "#C24515" },
+        "700": { "value": "#A33B11" },
+        "800": { "value": "#85300E" },
+        "900": { "value": "#66240A" }
       }
     },
     "yellow": {
