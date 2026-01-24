@@ -1,5 +1,5 @@
 {
-  "name": "gestalt-design-tokens",
+  "name": "morphe-design-tokens",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://gestalt.pinterest.systems/",
@@ -25,7 +25,7 @@
     "tinycolor2": "1.6.0"
   },
   "peerDependencies": {
-    "gestalt": ">0.0.0"
+    "morphe": ">0.0.0"
   },
   "scripts": {
     "build": "rm -rf dist && node src/build.js",
@@ -42,7 +42,7 @@
   "keywords": [
     "design system",
     "design tokens",
-    "gestalt",
+    "morphe",
     "pinterest",
     "ui library"
   ],

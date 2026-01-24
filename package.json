@@ -60,7 +60,7 @@
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-eslint-comments": "^3.2.0",
-    "eslint-plugin-gestalt": ">0.0.0",
+    "eslint-plugin-morphe": "workspace:*",
     "eslint-plugin-import": "^2.25.2",
     "eslint-plugin-jest": "^26.1.5",
     "eslint-plugin-jsx-a11y": "^6.5.1",
@@ -126,10 +126,10 @@
     "a11y:generate": "./scripts/generateAccessibilitySpec.js",
     "a11y:validate": "yarn babel-node ./scripts/validateAccessibilitySpecs.js",
     "babel-node": "./node_modules/.bin/babel-node -x .ts -x .js",
-    "build": "cd packages/gestalt-design-tokens && yarn build && cd ../gestalt && yarn build && cd ../gestalt-charts && yarn build && cd ../gestalt-datepicker && yarn build && cd ../eslint-plugin-gestalt && yarn build && cd ../../docs && yarn build",
-    "codemod": "./packages/gestalt-codemods/generic-codemods/entry.sh",
+    "build": "cd packages/morphe-design-tokens && yarn build && cd ../morphe && yarn build && cd ../morphe-charts && yarn build && cd ../morphe-datepicker && yarn build && cd ../eslint-plugin-morphe && yarn build && cd ../../docs && yarn build",
+    "codemod": "./packages/morphe-codemods/generic-codemods/entry.sh",
     "css:validate": "./scripts/cssValidate.js",
-    "dev": "(cd docs && yarn dev) & (cd packages/gestalt && yarn watch) & (cd packages/gestalt-charts && yarn watch) & (cd packages/gestalt-datepicker && yarn watch) & (cd packages/eslint-plugin-gestalt && yarn watch) & (cd packages/gestalt-design-tokens && yarn watch)",
+    "dev": "(cd docs && yarn dev) & (cd packages/morphe && yarn watch) & (cd packages/morphe-charts && yarn watch) & (cd packages/morphe-datepicker && yarn watch) & (cd packages/eslint-plugin-morphe && yarn watch) & (cd packages/morphe-design-tokens && yarn watch)",
     "docs": "(cd docs && yarn start)",
     "eslint": "eslint --max-warnings 0",
     "format": "prettier --write \"**/*.{css,html,js,md,yml,json}\"",
@@ -148,7 +148,7 @@
     "start": "netlify dev -c \"yarn dev\"",
     "svgIcons:validate": "./scripts/validateIconSvgSpecs.js",
     "test": "./scripts/test.sh",
-    "tokens:test": "(cd packages/gestalt-design-tokens && yarn test --updateSnapshot)",
+    "tokens:test": "(cd packages/morphe-design-tokens && yarn test --updateSnapshot)",
     "tsc": "tsc --build --force",
     "ts:removeUnusedTsExpectErrors": "./scripts/ts/tsRemoveUnusedTsExpectErrors.sh"
   },
@@ -168,8 +168,8 @@
           "<rootDir>/scripts/templates/",
           ".jsdom.test.ts",
           ".jsdom.test.tsx",
-          "<rootDir>/packages/gestalt-codemods/generic-codemods/__tests__/utils.ts",
-          "<rootDir>/packages/gestalt-design-tokens/"
+          "<rootDir>/packages/morphe-codemods/generic-codemods/__tests__/utils.ts",
+          "<rootDir>/packages/morphe-design-tokens/"
         ],
         "setupFilesAfterEnv": [
           "<rootDir>scripts/setupJest.js"
@@ -187,9 +187,9 @@
           "/.rollup.cache/",
           "<rootDir>/playwright/",
           "<rootDir>/scripts/templates/",
-          "<rootDir>/packages/gestalt-codemods",
-          "<rootDir>/packages/gestalt-core",
-          "<rootDir>/packages/gestalt-design-tokens"
+          "<rootDir>/packages/morphe-codemods",
+          "<rootDir>/packages/morphe-core",
+          "<rootDir>/packages/morphe-design-tokens"
         ],
         "setupFilesAfterEnv": [
           "<rootDir>scripts/setupJest.js"

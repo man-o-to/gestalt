@@ -1,14 +1,14 @@
 {
-  "name": "gestalt",
+  "name": "morphe",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://gestalt.pinterest.systems/",
   "description": "A set of React UI components which enforce Pinterest's design language",
-  "main": "dist/gestalt.js",
+  "main": "dist/morphe.js",
   "types": "dist/index.d.ts",
-  "jsnext:main": "dist/gestalt.es.js",
-  "module": "dist/gestalt.es.js",
-  "style": "dist/gestalt.css",
+  "jsnext:main": "dist/morphe.es.js",
+  "module": "dist/morphe.es.js",
+  "style": "dist/morphe.css",
   "files": [
     "dist",
     "src"
@@ -16,7 +16,7 @@
   "dependencies": {
     "@floating-ui/react": "^0.25.4",
     "classnames": "^2.2.6",
-    "gestalt-design-tokens": ">0.0.0"
+    "morphe-design-tokens": ">0.0.0"
   },
   "peerDependencies": {
     "react": "^19.0.0",

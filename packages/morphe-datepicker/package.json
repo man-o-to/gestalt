@@ -1,14 +1,14 @@
 {
-  "name": "gestalt-datepicker",
+  "name": "morphe-datepicker",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://gestalt.pinterest.systems/",
   "description": "A React UI datepicker component which enforces Pinterest's design language",
-  "main": "dist/gestalt-datepicker.js",
+  "main": "dist/morphe-datepicker.js",
   "types": "dist/index.d.ts",
-  "jsnext:main": "dist/gestalt-datepicker.es.js",
-  "module": "dist/gestalt-datepicker.es.js",
-  "style": "dist/gestalt-datepicker.css",
+  "jsnext:main": "dist/morphe-datepicker.es.js",
+  "module": "dist/morphe-datepicker.es.js",
+  "style": "dist/morphe-datepicker.css",
   "files": [
     "dist",
     "src"
@@ -23,7 +23,7 @@
     "react-datepicker": "7.5.0"
   },
   "peerDependencies": {
-    "gestalt": ">0.0.0",
+    "morphe": ">0.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0"
   },
