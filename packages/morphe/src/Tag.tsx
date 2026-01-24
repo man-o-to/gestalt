@@ -1,5 +1,5 @@
 import classnames from 'classnames';
-import { TOKEN_COLOR_BORDER_TAG_DISABLED } from 'gestalt-design-tokens';
+import { TOKEN_COLOR_BORDER_TAG_DISABLED } from 'morphe-design-tokens';
 import Box from './Box';
 import { useDefaultLabelContext } from './contexts/DefaultLabelProvider';
 import focusStyles from './Focus.css';

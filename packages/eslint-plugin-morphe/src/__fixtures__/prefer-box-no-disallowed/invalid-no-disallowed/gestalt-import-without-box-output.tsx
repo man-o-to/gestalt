@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, Flex, Text } from 'gestalt';
+import { Box, Flex, Text } from 'morphe';
 export default function TestElement() {
   return (
     <Box onBlur={() => {}}>

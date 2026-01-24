@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Heading } from 'gestalt';
+import { Heading } from 'morphe';
 export default function TestElement() {
   return (
     <>

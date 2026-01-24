@@ -16,7 +16,7 @@ import {
   useDefaultLabel,
   useDeviceType,
   useGlobalEventsHandler,
-} from 'gestalt';
+} from 'morphe';
 import InternalDatePicker from './DatePicker/InternalDatePicker';
 
 interface Indexable {

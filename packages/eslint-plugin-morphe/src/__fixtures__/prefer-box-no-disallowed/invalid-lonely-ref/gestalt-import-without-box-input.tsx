@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { useRef } from 'react';
-import { Text, Flex } from 'gestalt';
+import { Text, Flex } from 'morphe';
 export default function TestElement() {
   const ref = useRef(null);
   return (

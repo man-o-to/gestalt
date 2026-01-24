@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 
 export default function TestElement() {
   return <Box display="flex" padding={2} />;

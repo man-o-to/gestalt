@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Link } from 'gestalt';
+import { Link } from 'morphe';
 export default function TestElement() {
   const props = { onBlur: () => {} };
   return (

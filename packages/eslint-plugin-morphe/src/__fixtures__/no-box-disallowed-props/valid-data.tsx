@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 
 export default function TestElement() {
   return <Box data-pinId="12345">Test</Box>;

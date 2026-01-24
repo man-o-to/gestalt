@@ -2,7 +2,7 @@ import {
   TOKEN_COLOR_BACKGROUND_BUTTON_SELECTED_DEFAULT,
   TOKEN_COLOR_BORDER_DEFAULT,
   TOKEN_COLOR_BORDER_FOCUS,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import styles from './ColorPicker.css';
 import Box from '../Box';
 import useExperimentalTheme from '../utils/useExperimentalTheme';

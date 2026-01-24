@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Button } from 'gestalt';
+import { Button } from 'morphe';
 
 export default function TestElement() {
   return <Button role='link'/>

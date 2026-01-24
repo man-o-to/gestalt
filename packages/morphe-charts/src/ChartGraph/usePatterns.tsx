@@ -1,8 +1,8 @@
-import { useColorScheme } from 'gestalt';
+import { useColorScheme } from 'morphe';
 import {
   TOKEN_COLOR_BORDER_CONTAINER,
   TOKEN_COLOR_WHITE_MOCHIMALIST_0,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import darkColorDesignTokens from 'gestalt-design-tokens/dist/json/classic/variables-dark.json';
 import lightColorDesignTokens from 'gestalt-design-tokens/dist/json/classic/variables-light.json';
 import { DataVisualizationColors } from './types';

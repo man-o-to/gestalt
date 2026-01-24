@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, Flex, Heading, IconButton, Text, useDefaultLabel } from 'gestalt';
+import { Box, Flex, Heading, IconButton, Text, useDefaultLabel } from 'morphe';
 import { useChartContext } from './ChartGraphContext';
 
 export default function Header({

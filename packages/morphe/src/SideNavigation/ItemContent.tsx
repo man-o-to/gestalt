@@ -3,7 +3,7 @@ import {
   TOKEN_COLOR_BACKGROUND_SELECTED_BASE,
   TOKEN_SPACE_400,
   TOKEN_SPACE_1200,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import PrimaryActionIconButton from './PrimaryActionIconButton';
 import Badge from '../Badge';
 import Box from '../Box';

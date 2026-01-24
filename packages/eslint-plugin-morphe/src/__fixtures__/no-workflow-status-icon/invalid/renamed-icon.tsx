@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Icon as RenamedIcon } from 'gestalt';
+import { Icon as RenamedIcon } from 'morphe';
 
 export default function TestElement() {
   return (

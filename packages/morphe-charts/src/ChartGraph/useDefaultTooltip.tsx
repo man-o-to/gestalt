@@ -1,5 +1,5 @@
 import { ReactNode, useCallback } from 'react';
-import { Box, Flex, Text } from 'gestalt';
+import { Box, Flex, Text } from 'morphe';
 import LegendIcon from './LegendIcon';
 
 export default function useDefaultTooltip({

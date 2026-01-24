@@ -3,7 +3,7 @@ import {
   TOKEN_COLOR_BORDER_DEFAULT,
   TOKEN_COLOR_GRAY_ROBOFLOW_300,
   TOKEN_COLOR_TRANSPARENT,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 
 export type InteractionStates = {
   disabled: boolean;

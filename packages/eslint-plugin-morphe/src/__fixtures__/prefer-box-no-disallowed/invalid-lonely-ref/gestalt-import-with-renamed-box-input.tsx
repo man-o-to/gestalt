@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { useRef } from 'react';
-import { Box as RenamedBox } from 'gestalt';
+import { Box as RenamedBox } from 'morphe';
 export default function TestElement() {
   const ref = useRef(null);
   return (

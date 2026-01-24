@@ -1,6 +1,6 @@
 import { ReactNode, useState } from 'react';
 import classnames from 'classnames';
-import { TOKEN_COLOR_BACKGROUND_FORMFIELD_PRIMARY } from 'gestalt-design-tokens';
+import { TOKEN_COLOR_BACKGROUND_FORMFIELD_PRIMARY } from 'morphe-design-tokens';
 import Box from './Box';
 import IconCompact from './IconCompact';
 import layout from './Layout.css';

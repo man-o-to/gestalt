@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 import classnames from 'classnames';
-import { Box, Flex, IconCompact, Text } from 'gestalt';
+import { Box, Flex, IconCompact, Text } from 'morphe';
 import styles from './HelperText.css';
 
 type SizeType = 'sm' | 'md' | 'lg';

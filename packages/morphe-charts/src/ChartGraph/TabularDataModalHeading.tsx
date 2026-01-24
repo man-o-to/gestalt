@@ -1,4 +1,4 @@
-import { Flex, Heading, IconButton, Text, useDefaultLabel, useDeviceType } from 'gestalt';
+import { Flex, Heading, IconButton, Text, useDefaultLabel, useDeviceType } from 'morphe';
 
 type Props = {
   title: string;

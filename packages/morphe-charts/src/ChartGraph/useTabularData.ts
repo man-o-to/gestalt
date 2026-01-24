@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { useDefaultLabel } from 'gestalt';
+import { useDefaultLabel } from 'morphe';
 
 export type SortChangeType = 'series' | 'x' | 'y';
 export type FilterIdType = null | SortChangeType;

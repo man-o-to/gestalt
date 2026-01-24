@@ -8,7 +8,7 @@ import {
   useState,
 } from 'react';
 import classnames from 'classnames';
-import { Icon, TapArea, TextUI, useDefaultLabel } from 'gestalt';
+import { Icon, TapArea, TextUI, useDefaultLabel } from 'morphe';
 import styles from './VRDateInput.css';
 import ErrorMessage from '../subcomponents/ErrorMessage';
 import HelperText from '../subcomponents/HelperText';

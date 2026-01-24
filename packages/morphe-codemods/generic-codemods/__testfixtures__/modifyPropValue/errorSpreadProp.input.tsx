@@ -1,6 +1,6 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import { Box, Flex } from 'gestalt';
+import { Box, Flex } from 'morphe';
 
 export default function TestComp() {
   const props = {}

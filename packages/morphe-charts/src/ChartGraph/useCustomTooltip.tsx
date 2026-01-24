@@ -1,5 +1,5 @@
 import { ReactNode, useCallback } from 'react';
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 
 export default function useCustomTooltip({
   isDarkMode,

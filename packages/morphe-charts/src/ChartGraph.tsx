@@ -8,8 +8,8 @@ import {
   ResponsiveContainer,
   Tooltip,
 } from 'recharts';
-import { Box, Flex, useColorScheme, useDefaultLabel } from 'gestalt';
-import { TOKEN_COLOR_BORDER_CONTAINER, TOKEN_OPACITY_100 } from 'gestalt-design-tokens';
+import { Box, Flex, useColorScheme, useDefaultLabel } from 'morphe';
+import { TOKEN_COLOR_BORDER_CONTAINER, TOKEN_OPACITY_100 } from 'morphe-design-tokens';
 import BarLabel from './ChartGraph/BarLabel';
 import { ChartProvider } from './ChartGraph/ChartGraphContext';
 import EmptyBox from './ChartGraph/EmptyBox';

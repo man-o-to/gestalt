@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { Fragment } from 'react';
-import { Button, IconButton, TapArea } from 'gestalt';
+import { Button, IconButton, TapArea } from 'morphe';
 
 export default function TestElement() {
   return (

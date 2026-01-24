@@ -4,7 +4,7 @@ import {
   TOKEN_COLOR_BACKGROUND_AVATAR_PLACEHOLDER,
   TOKEN_COLOR_BACKGROUND_DEFAULT,
   TOKEN_SPACE_0,
-} from 'gestalt-design-tokens';
+} from 'morphe-design-tokens';
 import avatarStyles from './AvatarFoundation.css';
 import DefaultAvatar from './DefaultAvatar';
 import Box from '../Box';

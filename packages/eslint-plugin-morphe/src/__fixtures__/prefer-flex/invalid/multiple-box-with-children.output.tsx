@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { Fragment } from 'react';
-import { Box, Flex } from 'gestalt';
+import { Box, Flex } from 'morphe';
 
 export default function TestElement() {
   return (

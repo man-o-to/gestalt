@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 
 export default function TestComponent() {
   return <Box alignContent="start" display={true ? 'flex' : undefined} />;

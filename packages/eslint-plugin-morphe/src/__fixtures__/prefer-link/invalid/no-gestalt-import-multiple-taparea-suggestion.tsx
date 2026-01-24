@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { TapArea } from 'gestalt';
+import { TapArea } from 'morphe';
 export default function TestElement() {
   const noop = () => {}
   return (

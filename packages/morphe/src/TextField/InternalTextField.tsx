@@ -8,7 +8,7 @@ import {
   useState,
 } from 'react';
 import classnames from 'classnames';
-import { TOKEN_SPACE_100 } from 'gestalt-design-tokens';
+import { TOKEN_SPACE_100 } from 'morphe-design-tokens';
 import styles from './InternalTextField.css';
 import Box from '../Box';
 import focusStyles from '../Focus.css';

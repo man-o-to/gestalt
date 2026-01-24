@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { SelectList } from 'gestalt';
+import { SelectList } from 'morphe';
 
 export default function TestElement() {
   return <SelectList />;

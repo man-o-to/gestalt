@@ -1,5 +1,5 @@
 import { forwardRef, useImperativeHandle, useRef } from 'react';
-import { Box, Icon, TapArea, TextField, useDefaultLabel, useExperimentalTheme } from 'gestalt';
+import { Box, Icon, TapArea, TextField, useDefaultLabel, useExperimentalTheme } from 'morphe';
 import VRDateInput from './VRDateInput';
 import styles from '../DatePicker.css';
 

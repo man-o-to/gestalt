@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { ComboBox } from 'gestalt';
+import { ComboBox } from 'morphe';
 
 export default function TestElement() {
   return <ComboBox />;

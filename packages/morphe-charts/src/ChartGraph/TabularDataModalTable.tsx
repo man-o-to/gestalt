@@ -1,4 +1,4 @@
-import { Table, Text, useDefaultLabel } from 'gestalt';
+import { Table, Text, useDefaultLabel } from 'morphe';
 import {
   FilterIdType,
   FilterOrderType,

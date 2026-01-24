@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, ComboBox, TextField, SelectList, SearchField } from 'gestalt';
+import { Box, ComboBox, TextField, SelectList, SearchField } from 'morphe';
 
 export default function TestElement() {
   return (

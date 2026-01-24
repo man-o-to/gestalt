@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box } from 'gestalt';
+import { Box } from 'morphe';
 
 export default function TestComponent() {
   const displayVar = 'flex';

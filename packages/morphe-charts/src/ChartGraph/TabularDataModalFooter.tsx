@@ -1,4 +1,4 @@
-import { Button, ButtonGroup, Flex, useDefaultLabel } from 'gestalt';
+import { Button, ButtonGroup, Flex, useDefaultLabel } from 'morphe';
 import { TransformedTabularDataType, useBuildCsvData } from './useTabularData';
 
 type Props = {

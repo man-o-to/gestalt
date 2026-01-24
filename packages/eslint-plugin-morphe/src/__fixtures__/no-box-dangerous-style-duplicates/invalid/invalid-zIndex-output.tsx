@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, FixedZIndex } from 'gestalt';
+import { Box, FixedZIndex } from 'morphe';
 
 export default function TestElement() {
   return <Box zIndex={new FixedZIndex(1000)} />;

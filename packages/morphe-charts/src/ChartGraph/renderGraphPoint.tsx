@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'gestalt-design-tokens';
+import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'morphe-design-tokens';
 import { DataVisualizationColors } from './types';
 import { useHexColor } from './usePatterns';
 

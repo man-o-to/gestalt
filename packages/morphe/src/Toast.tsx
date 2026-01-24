@@ -1,5 +1,5 @@
 import { Children, ComponentProps, isValidElement, ReactElement, ReactNode } from 'react';
-import { TOKEN_ROUNDING_300, TOKEN_ROUNDING_400 } from 'gestalt-design-tokens';
+import { TOKEN_ROUNDING_300, TOKEN_ROUNDING_400 } from 'morphe-design-tokens';
 import Box from './Box';
 import Button from './Button';
 import ButtonLink from './ButtonLink';

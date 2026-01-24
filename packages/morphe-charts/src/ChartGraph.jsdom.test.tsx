@@ -1,6 +1,6 @@
 import { ComponentProps, ReactNode, useState } from 'react';
 import { act, render, screen } from '@testing-library/react';
-import { Flex, HelpButton, TileData } from 'gestalt';
+import { Flex, HelpButton, TileData } from 'morphe';
 import ChartGraph from './ChartGraph';
 
 // Mock needed here do to https://stackoverflow.com/questions/73117667/writing-unit-tests-with-react-testing-library-for-recharts

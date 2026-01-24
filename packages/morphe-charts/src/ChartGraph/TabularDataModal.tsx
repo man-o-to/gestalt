@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import { Layer, Modal, useDefaultLabel } from 'gestalt';
+import { Layer, Modal, useDefaultLabel } from 'morphe';
 import TabularDataModalFooter from './TabularDataModalFooter';
 import TabularDataModalHeading from './TabularDataModalHeading';
 import TabularDataModalTable from './TabularDataModalTable';

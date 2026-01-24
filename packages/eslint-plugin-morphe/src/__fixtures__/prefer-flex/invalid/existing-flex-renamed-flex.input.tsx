@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, Flex as GestaltFlex } from 'gestalt';
+import { Box, Flex as GestaltFlex } from 'morphe';
 
 export default function TestElement() {
   return (

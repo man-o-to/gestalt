@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { TOKEN_COLOR_BORDER_ERROR } from 'gestalt-design-tokens';
-import { Box } from 'gestalt';
+import { TOKEN_COLOR_BORDER_ERROR } from 'morphe-design-tokens';
+import { Box } from 'morphe';
 
 export default function TestElement() {
   return (

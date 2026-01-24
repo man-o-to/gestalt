@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Flex } from 'gestalt';
+import { Flex } from 'morphe';
 
 export default function TestElement() {
   return <Flex alignItems="center" justifyContent="start" />;

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { IconButton } from 'gestalt';
+import { IconButton } from 'morphe';
 
 export default function TestElement() {
   return <IconButton role='link' size="md" />;

@@ -1,5 +1,5 @@
 /**
- * @fileoverview Only valid tokens: prevent the consumption of Gestalt tokens via hard-coded strings p.e. var(--color-border-error). Instead import constant from 'gestalt-design-tokens' p.e. import { TOKEN_COLOR_BORDER_ERROR } from 'gestalt-design-tokens'.
+ * @fileoverview Only valid tokens: prevent the consumption of Gestalt tokens via hard-coded strings p.e. var(--color-border-error). Instead import constant from 'morphe-design-tokens' p.e. import { TOKEN_COLOR_BORDER_ERROR } from 'morphe-design-tokens'.
  */
 
 // @ts-expect-error - TS7016
@@ -22,7 +22,7 @@ const rule: ESLintRule = {
     schema: [] as ReadonlyArray<never>,
     fixable: 'code',
     messages: {
-      invalidTokenString: `This string contains Gestalt hard-coded strings tokens: '{{ token }}'. Replace with equivalent constant: import { {{ replacement }} } from 'gestalt-design-tokens'.`,
+      invalidTokenString: `This string contains Gestalt hard-coded strings tokens: '{{ token }}'. Replace with equivalent constant: import { {{ replacement }} } from 'morphe-design-tokens'.`,
     },
   },
 
@@ -67,7 +67,7 @@ const rule: ESLintRule = {
                   `import { ${
                     // @ts-expect-error - TS7005 - Variable 'data' implicitly has an 'any' type. | TS7005 - Variable 'data' implicitly has an 'any' type.
                     typeof data?.[0] === 'string' ? data?.[0] : ''
-                  } } from 'gestalt-design-tokens';\n`,
+                  } } from 'morphe-design-tokens';\n`,
                 );
 
                 const textFixer = fixer.replaceText(

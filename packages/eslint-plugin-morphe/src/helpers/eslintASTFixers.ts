@@ -33,7 +33,7 @@ export const updateGestaltImportFixer: updateGestaltImportFixerType = ({
 }) => {
   // if Gestalt is not imported: add new Gestalt import on top of the file
   if (!gestaltImportNode) {
-    return fixer.insertTextBefore(programNode, `import { ${newComponentName} } from 'gestalt';\n`);
+    return fixer.insertTextBefore(programNode, `import { ${newComponentName} } from 'morphe';\n`);
   }
 
   // if Gestalt is already imported: add new component if missing
@@ -60,7 +60,7 @@ export const updateGestaltImportFixer: updateGestaltImportFixerType = ({
     .sort()
     .join(', ');
 
-  return fixer.replaceText(gestaltImportNode, `import { ${sortedImports} } from 'gestalt';`);
+  return fixer.replaceText(gestaltImportNode, `import { ${sortedImports} } from 'morphe';`);
 };
 
 type RenameTagFixerType = (arg1: {

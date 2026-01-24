@@ -11,7 +11,7 @@ import {
   useDefaultLabel,
   useDeviceType,
   useGlobalEventsHandler,
-} from 'gestalt';
+} from 'morphe';
 import InternalDateField from './DateField/InternalDateField';
 import borderStyles from './DateRange.css';
 import InternalDatePicker from './DateRange/InternalDatePicker';

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Icon } from 'gestalt';
+import { Icon } from 'morphe';
 
 export default function TestElement() {
   return (

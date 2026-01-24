@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'gestalt-design-tokens';
-import { Box } from 'gestalt';
+import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'morphe-design-tokens';
+import { Box } from 'morphe';
 
 export default function TestElement() {
   const colorToken = `${TOKEN_COLOR_WHITE_MOCHIMALIST_0}` + 'var(--color-white-mochimalist-0)';
