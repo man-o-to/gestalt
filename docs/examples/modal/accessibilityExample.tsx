@@ -10,7 +10,7 @@ import {
   Layer,
   Modal,
   RadioGroup,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function AccessibilityExample() {
   const [showComponent, setShowComponent] = useState(true);

@@ -1,4 +1,4 @@
-import { Flex, Indicator } from 'morphe';
+import { Flex, Indicator } from '@swipebox/morphe';
 
 export default function Example() {
   return (

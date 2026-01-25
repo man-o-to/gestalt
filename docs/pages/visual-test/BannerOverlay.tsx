@@ -1,4 +1,4 @@
-import { BannerOverlay, FixedZIndex, Image, Link, Text } from 'morphe';
+import { BannerOverlay, FixedZIndex, Image, Link, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

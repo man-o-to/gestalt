@@ -1,4 +1,4 @@
-import { Box, NumberField } from 'morphe';
+import { Box, NumberField } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

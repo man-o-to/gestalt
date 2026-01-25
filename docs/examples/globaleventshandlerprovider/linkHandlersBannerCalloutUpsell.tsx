@@ -9,7 +9,7 @@ import {
   Icon,
   Link,
   RadioGroup,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [onNavigationMode, setOnNavigationMode] = useState<'default' | 'custom'>('default');

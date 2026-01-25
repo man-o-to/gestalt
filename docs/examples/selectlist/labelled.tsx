@@ -1,4 +1,4 @@
-import { Box, Flex, IconButton, Label, SelectList, Text } from 'morphe';
+import { Box, Flex, IconButton, Label, SelectList, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

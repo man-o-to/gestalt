@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, Toast } from 'morphe';
+import { DefaultLabelProvider, Flex, Toast } from '@swipebox/morphe';
 
 export default function Example() {
   return (

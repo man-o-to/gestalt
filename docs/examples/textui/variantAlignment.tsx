@@ -1,4 +1,4 @@
-import { Divider, Flex, TextUI } from 'morphe';
+import { Divider, Flex, TextUI } from '@swipebox/morphe';
 
 export default function Example() {
   return (

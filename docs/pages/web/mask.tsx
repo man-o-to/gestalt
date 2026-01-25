@@ -1,5 +1,5 @@
-import { Box, Mask } from 'morphe';
-import { TOKEN_COLOR_TEAL_SPABATTICAL_400 } from 'morphe-design-tokens';
+import { Box, Mask } from '@swipebox/morphe';
+import { TOKEN_COLOR_TEAL_SPABATTICAL_400 } from '@swipebox/morphe-design-tokens';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen } from '../../docs-components/docgen';

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Flex } from 'morphe';
+import { Flex } from '@swipebox/morphe';
 
 export default function TestElement() {
   return <Flex alignItems="center" justifyContent="start" />;

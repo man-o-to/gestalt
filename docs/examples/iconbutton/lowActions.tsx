@@ -10,7 +10,7 @@ import {
   Layer,
   Modal,
   TextField,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 function ModalWithHeading({ onDismiss }: { onDismiss: () => void }) {
   return (

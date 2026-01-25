@@ -1,11 +1,11 @@
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 import {
   TOKEN_COLOR_TEXT_DEFAULT,
   TOKEN_COLOR_TRANSPARENT,
   TOKEN_FONT_SIZE_500,
   TOKEN_FONT_SIZE_600,
   TOKEN_SPACE_1600,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import { Token } from '../pages/foundations/design_tokens/overview';
 
 type BaseProps = {

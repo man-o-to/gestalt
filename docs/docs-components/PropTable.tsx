@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Badge, Box, Flex, IconButton, Link, Text, Tooltip } from 'morphe';
+import { Badge, Box, Flex, IconButton, Link, Text, Tooltip } from '@swipebox/morphe';
 import { useAppContext } from './appContext';
 import trackButtonClick from './buttons/trackButtonClick';
 import Card from './Card';

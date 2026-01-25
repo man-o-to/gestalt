@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 import classnames from 'classnames';
-import { TOKEN_COLOR_TEXT_DEFAULT } from 'morphe-design-tokens';
+import { TOKEN_COLOR_TEXT_DEFAULT } from '@swipebox/morphe-design-tokens';
 import avatarStyles from './AvatarFoundation.css';
 import getAvatarColorToken from './getAvatarColorToken';
 import avatarGroupStyles from '../AvatarGroup.css';

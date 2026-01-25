@@ -10,7 +10,7 @@ import {
   Switch,
   TapArea,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

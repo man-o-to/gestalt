@@ -1,4 +1,4 @@
-import { Box, Flex, TagData } from 'morphe';
+import { Box, Flex, TagData } from '@swipebox/morphe';
 
 export default function Example() {
   return (

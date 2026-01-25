@@ -1,5 +1,5 @@
 import React from 'react';
-import { BannerSlim, Box } from 'morphe';
+import { BannerSlim, Box } from '@swipebox/morphe';
 
 export default function ResponsiveExample() {
   return (

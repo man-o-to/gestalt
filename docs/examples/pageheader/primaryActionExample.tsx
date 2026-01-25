@@ -9,7 +9,7 @@ import {
   PageHeader,
   Text,
   Tooltip,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function PrimaryActionExample() {
   const [open, setOpen] = useState(false);

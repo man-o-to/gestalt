@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, Tag } from 'morphe';
+import { DefaultLabelProvider, Flex, Tag } from '@swipebox/morphe';
 
 export default function Example() {
   return (

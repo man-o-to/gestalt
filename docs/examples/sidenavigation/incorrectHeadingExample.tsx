@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Flex, Heading, SideNavigation } from 'morphe';
+import { Box, Flex, Heading, SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { AvatarGroup, Box, Flex } from 'morphe';
+import { AvatarGroup, Box, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Box, Flex, SearchGuideLink, Text } from 'morphe';
+import { Box, Flex, SearchGuideLink, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

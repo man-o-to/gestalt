@@ -14,7 +14,7 @@ import {
   TapArea,
   Text,
   TextArea,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 /* ======= Z-INDEX  ======= */
 const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

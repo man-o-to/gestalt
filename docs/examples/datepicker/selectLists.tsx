@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Box, Flex, SegmentedControl } from 'morphe';
-import { DatePicker } from 'morphe-datepicker';
+import { Box, Flex, SegmentedControl } from '@swipebox/morphe';
+import { DatePicker } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   const mapOptions = { '0': ['month'], '1': ['year'], '2': ['year', 'month'] } as const;

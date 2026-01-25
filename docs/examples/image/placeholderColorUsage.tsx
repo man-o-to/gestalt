@@ -1,5 +1,5 @@
-import { Box, Column, Image } from 'morphe';
-import { TOKEN_COLOR_BACKGROUND_SHOPPING } from 'morphe-design-tokens';
+import { Box, Column, Image } from '@swipebox/morphe';
+import { TOKEN_COLOR_BACKGROUND_SHOPPING } from '@swipebox/morphe-design-tokens';
 
 export default function Example() {
   return (

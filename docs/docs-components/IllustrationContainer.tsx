@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 
 type Props = {
   children?: ReactNode;

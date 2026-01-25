@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { DeviceTypeProvider, Flex } from 'morphe';
-import { DateRange } from 'morphe-datepicker';
+import { DeviceTypeProvider, Flex } from '@swipebox/morphe';
+import { DateRange } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   const year = new Date().getFullYear();

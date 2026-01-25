@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ComboBox, Flex, Text } from 'morphe';
+import { Box, ComboBox, Flex, Text } from '@swipebox/morphe';
 
 const US_STATES = [
   'AK - Alaska',

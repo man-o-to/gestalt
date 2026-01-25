@@ -1,4 +1,4 @@
-import { BannerSlim, Box, DefaultLabelProvider } from 'morphe';
+import { BannerSlim, Box, DefaultLabelProvider } from '@swipebox/morphe';
 
 export default function Example() {
   return (

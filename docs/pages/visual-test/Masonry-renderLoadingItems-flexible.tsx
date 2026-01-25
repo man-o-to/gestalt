@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Image, Masonry } from 'morphe';
-import { TOKEN_COLOR_GRAY_ROBOFLOW_300 } from 'morphe-design-tokens';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Image, Masonry } from '@swipebox/morphe';
+import { TOKEN_COLOR_GRAY_ROBOFLOW_300 } from '@swipebox/morphe-design-tokens';
 
 const styles = {
   backgroundColor: `${TOKEN_COLOR_GRAY_ROBOFLOW_300}`,

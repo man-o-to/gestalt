@@ -1,7 +1,7 @@
-import { Box, Text, useColorScheme } from 'morphe';
-import { TOKEN_COLOR_TRANSPARENT } from 'morphe-design-tokens';
-import darkModeTokens from 'morphe-design-tokens/dist/json/classic/variables-dark.json';
-import tokens from 'morphe-design-tokens/dist/json/classic/variables-light.json';
+import { Box, Text, useColorScheme } from '@swipebox/morphe';
+import { TOKEN_COLOR_TRANSPARENT } from '@swipebox/morphe-design-tokens';
+import darkModeTokens from '@swipebox/morphe-design-tokens/dist/json/classic/variables-dark.json';
+import tokens from '@swipebox/morphe-design-tokens/dist/json/classic/variables-light.json';
 
 type Props = {
   token: string | null | undefined;

@@ -1,4 +1,4 @@
-import { ActivationCard, Box, Flex } from 'morphe';
+import { ActivationCard, Box, Flex } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

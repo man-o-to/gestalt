@@ -1,6 +1,6 @@
 import React from 'react';
-import { Fieldset, Flex, SideNavigation, Text } from 'morphe';
-import { DatePicker } from 'morphe-datepicker';
+import { Fieldset, Flex, SideNavigation, Text } from '@swipebox/morphe';
+import { DatePicker } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   return (

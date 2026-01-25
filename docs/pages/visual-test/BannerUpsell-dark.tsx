@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, ColorSchemeProvider, DesignTokensProvider, Icon } from 'morphe';
+import { BannerUpsell, Box, ColorSchemeProvider, DesignTokensProvider, Icon } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

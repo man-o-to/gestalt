@@ -1,4 +1,4 @@
-import { DeviceTypeProvider, Flex, Image, Toast } from 'morphe';
+import { DeviceTypeProvider, Flex, Image, Toast } from '@swipebox/morphe';
 
 export default function Example() {
   return (

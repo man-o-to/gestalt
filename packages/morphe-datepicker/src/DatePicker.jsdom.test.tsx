@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { act, fireEvent, render, screen } from '@testing-library/react';
-import { DeviceTypeProvider } from 'morphe';
+import { DeviceTypeProvider } from '@swipebox/morphe';
 import DatePicker from './DatePicker';
 
 const initialDate = new Date(2018, 11, 14);

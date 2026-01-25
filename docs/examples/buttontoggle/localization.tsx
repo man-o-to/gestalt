@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ButtonToggle, Flex } from 'morphe';
+import { ButtonToggle, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   const [selected, setSelected] = useState(false);

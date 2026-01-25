@@ -8,7 +8,7 @@ import {
   TOKEN_COLOR_BACKGROUND_TABS_TRANSPARENT_BASE,
   TOKEN_COLOR_BACKGROUND_TABS_TRANSPARENT_HOVER,
   TOKEN_ROUNDING_0,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import Box from '../Box';
 import { useDefaultLabelContext } from '../contexts/DefaultLabelProvider';
 import Flex from '../Flex';

@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Accordion, Box, IconButton, Popover, Text } from 'morphe';
+import { Accordion, Box, IconButton, Popover, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [showPopover, setShowPopover] = useState(false);

@@ -1,4 +1,4 @@
-import { Box, Status } from 'morphe';
+import { Box, Status } from '@swipebox/morphe';
 
 export default function Example() {
   return (

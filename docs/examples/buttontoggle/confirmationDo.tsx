@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ButtonGroup, ButtonToggle, Flex, ModalAlert, Text } from 'morphe';
+import { ButtonGroup, ButtonToggle, Flex, ModalAlert, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [business, setBusiness] = useState(false);

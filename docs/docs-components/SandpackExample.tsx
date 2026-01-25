@@ -6,7 +6,7 @@ import {
   SandpackProvider,
   useSandpack,
 } from '@codesandbox/sandpack-react';
-import { Box, Flex } from 'morphe';
+import { Box, Flex } from '@swipebox/morphe';
 import { useAppContext } from './appContext';
 import CodeExampleDarkModeButton from './buttons/CodeExampleDarkModeButton';
 import CodeExampleTextDirectionButton from './buttons/CodeExampleTextDirectionButton';
@@ -177,9 +177,9 @@ export default function SandpackExample({
           ...(files
             ? { classnames: 'latest' }
             : {
-                gestalt: 'latest',
-                'gestalt-charts': 'latest',
-                'gestalt-datepicker': 'latest',
+                '@swipebox/morphe': 'latest',
+                '@swipebox/morphe-charts': 'latest',
+                '@swipebox/morphe-datepicker': 'latest',
               }),
           react: '18.2.0',
           'react-dom': '18.2.0',
@@ -187,8 +187,8 @@ export default function SandpackExample({
       }}
       files={{
         '/styles.css': {
-          code: `@import "gestalt/dist/gestalt.css";
-          @import "gestalt-datepicker/dist/gestalt-datepicker.css";
+          code: `@import "@swipebox/morphe/dist/morphe.css";
+          @import "@swipebox/morphe-datepicker/dist/morphe-datepicker.css";
           * { margin: 0; padding: 0;}
           body, html, #root { height: 100%; }`,
           hidden: true,
@@ -197,46 +197,46 @@ export default function SandpackExample({
           ? {
               // More info at https://twitter.com/CompuIves/status/1466464916441903116
               // Example: https://codesandbox.io/s/custom-library-in-sandpack-gq12p?file=/src/App.js:407-672
-              '/node_modules/gestalt/package.json': {
+              '/node_modules/@swipebox/morphe/package.json': {
                 code: JSON.stringify({
-                  name: 'gestalt',
-                  main: './dist/gestalt.js',
-                  style: 'dist/gestalt.css',
+                  name: '@swipebox/morphe',
+                  main: './dist/morphe.js',
+                  style: 'dist/morphe.css',
                 }),
                 hidden: true,
               },
-              '/node_modules/gestalt-charts/package.json': {
+              '/node_modules/@swipebox/morphe-charts/package.json': {
                 code: JSON.stringify({
-                  name: 'gestalt-charts',
-                  main: './dist/gestalt-charts.js',
+                  name: '@swipebox/morphe-charts',
+                  main: './dist/morphe-charts.js',
                 }),
                 hidden: true,
               },
-              '/node_modules/gestalt-datepicker/package.json': {
+              '/node_modules/@swipebox/morphe-datepicker/package.json': {
                 code: JSON.stringify({
-                  name: 'gestalt-datepicker',
-                  main: './dist/gestalt-datepicker.js',
-                  style: 'dist/gestalt-datepicker.css',
+                  name: '@swipebox/morphe-datepicker',
+                  main: './dist/morphe-datepicker.js',
+                  style: 'dist/morphe-datepicker.css',
                 }),
                 hidden: true,
               },
-              '/node_modules/gestalt/dist/gestalt.js': {
+              '/node_modules/@swipebox/morphe/dist/morphe.js': {
                 code: files.js,
                 hidden: true,
               },
-              '/node_modules/gestalt-charts/dist/gestalt-charts.js': {
+              '/node_modules/@swipebox/morphe-charts/dist/morphe-charts.js': {
                 code: files.js,
                 hidden: true,
               },
-              '/node_modules/gestalt-datepicker/dist/gestalt-datepicker.js': {
+              '/node_modules/@swipebox/morphe-datepicker/dist/morphe-datepicker.js': {
                 code: files.js,
                 hidden: true,
               },
-              '/node_modules/gestalt/dist/gestalt.css': {
+              '/node_modules/@swipebox/morphe/dist/morphe.css': {
                 code: files.css,
                 hidden: true,
               },
-              '/node_modules/gestalt-datepicker/dist/gestalt-datepicker.css': {
+              '/node_modules/@swipebox/morphe-datepicker/dist/morphe-datepicker.css': {
                 code: files.css,
                 hidden: true,
               },
@@ -250,7 +250,7 @@ export default function SandpackExample({
           code: `import React, { StrictMode } from "react";
           import { createRoot } from "react-dom/client";
           import "./styles.css";
-          import { Box, ColorSchemeProvider, ExperimentProvider, DesignTokensProvider } from 'morphe';
+          import { Box, ColorSchemeProvider, ExperimentProvider, DesignTokensProvider } from '@swipebox/morphe';
           import App from "./App";
 
           const html = document.querySelector('html');

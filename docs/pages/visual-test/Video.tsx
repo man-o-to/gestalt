@@ -1,4 +1,4 @@
-import { Box, Video } from 'morphe';
+import { Box, Video } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

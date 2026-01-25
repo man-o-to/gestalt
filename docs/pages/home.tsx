@@ -1,8 +1,8 @@
-import { Box, Flex, Heading, Text } from 'morphe';
+import { Box, Flex, Heading, Text } from '@swipebox/morphe';
 import {
   TOKEN_COLOR_BLUE_SKYCICLE_450,
   TOKEN_COLOR_TEAL_SPABATTICAL_450,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import IllustrationCard from '../docs-components/IllustrationCard';
 import IllustrationSection from '../docs-components/IllustrationSection';
 import Page from '../docs-components/Page';

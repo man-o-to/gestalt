@@ -11,7 +11,7 @@ import {
   useDefaultLabel,
   useDeviceType,
   useGlobalEventsHandler,
-} from 'morphe';
+} from '@swipebox/morphe';
 import InternalDateField from './DateField/InternalDateField';
 import borderStyles from './DateRange.css';
 import InternalDatePicker from './DateRange/InternalDatePicker';

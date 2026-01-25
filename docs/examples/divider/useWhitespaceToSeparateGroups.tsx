@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Text } from 'morphe';
+import { Box, Flex, Heading, Text } from '@swipebox/morphe';
 
 function Block({ title, text }: { title: string; text: string }) {
   return (

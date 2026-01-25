@@ -9,7 +9,7 @@ import {
 } from 'react';
 import ReactDatePicker, { registerLocale } from 'react-datepicker';
 import { limitShift, shift } from '@floating-ui/react';
-import { Box, Icon, Label, Text, useDefaultLabel, useExperimentalTheme } from 'morphe';
+import { Box, Icon, Label, Text, useDefaultLabel, useExperimentalTheme } from '@swipebox/morphe';
 import DateInput from './DateInput';
 import { Props } from '../DatePicker';
 import styles from '../DatePicker.css';

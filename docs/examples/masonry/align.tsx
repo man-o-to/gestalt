@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react';
-import { Box, Flex, Image, Label, Masonry, RadioGroup, Text } from 'morphe';
+import { Box, Flex, Image, Label, Masonry, RadioGroup, Text } from '@swipebox/morphe';
 
 type Pin = {
   color: string;

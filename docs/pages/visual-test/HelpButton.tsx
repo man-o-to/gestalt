@@ -1,4 +1,4 @@
-import { Box, HelpButton } from 'morphe';
+import { Box, HelpButton } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

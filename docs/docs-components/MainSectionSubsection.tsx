@@ -1,6 +1,6 @@
 import { Children, ReactNode } from 'react';
 import slugify from 'slugify';
-import { Badge, Box, Flex, Heading } from 'morphe';
+import { Badge, Box, Flex, Heading } from '@swipebox/morphe';
 import CopyLinkButton from './buttons/CopyLinkButton';
 import { copyToClipboard } from './Card';
 import { DOCS_COPY_MAX_WIDTH_PX } from './consts';

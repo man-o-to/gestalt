@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, SideNavigation } from 'morphe';
+import { Box, SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   const [expandedElements, setExpandedElements] = useState<ReadonlyArray<string>>([

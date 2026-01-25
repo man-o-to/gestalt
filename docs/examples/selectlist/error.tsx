@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, SelectList } from 'morphe';
+import { Box, Flex, SelectList } from '@swipebox/morphe';
 
 export default function Example() {
   const [country, setCountry] = useState('');

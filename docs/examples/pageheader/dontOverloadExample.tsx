@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Button, Datapoint, Dropdown, OverlayPanel, PageHeader, Text } from 'morphe';
+import { Button, Datapoint, Dropdown, OverlayPanel, PageHeader, Text } from '@swipebox/morphe';
 
 export default function DontOverloadExample() {
   const [open, setOpen] = useState(false);

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
-import { Flex, RadioGroup } from 'morphe';
-import { DateRange } from 'morphe-datepicker';
+import { Flex, RadioGroup } from '@swipebox/morphe';
+import { DateRange } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   const [startDate, setStartDate] = useState<Date | null>(null);

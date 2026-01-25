@@ -1,4 +1,4 @@
-import { Box, DefaultLabelProvider, TableOfContents } from 'morphe';
+import { Box, DefaultLabelProvider, TableOfContents } from '@swipebox/morphe';
 
 export default function Example() {
   const { hash } = window.location;

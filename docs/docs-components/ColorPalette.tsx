@@ -1,4 +1,4 @@
-import { Box, Text } from 'morphe';
+import { Box, Text } from '@swipebox/morphe';
 import ColorTile from './ColorTile';
 
 type Props = {

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Button } from 'morphe';
+import { Button } from '@swipebox/morphe';
 
 export default function TestElement() {
   return <Button color="white" iconEnd="arrow-up" size="lg" text="Menu" />;

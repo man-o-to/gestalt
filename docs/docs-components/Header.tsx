@@ -13,7 +13,7 @@ import {
   Tabs,
   Text,
   useExperimentalTheme,
-} from 'morphe';
+} from '@swipebox/morphe';
 import { useAppContext } from './appContext';
 import trackButtonClick from './buttons/trackButtonClick';
 import { useDocsConfig } from './contexts/DocsConfigProvider';

@@ -25,7 +25,7 @@
     "tinycolor2": "1.6.0"
   },
   "peerDependencies": {
-    "morphe": ">0.0.0"
+    "@swipebox/morphe": ">0.0.0"
   },
   "scripts": {
     "build": "rm -rf dist && node src/build.js",

@@ -1,4 +1,4 @@
-import { Box, SearchField } from 'morphe';
+import { Box, SearchField } from '@swipebox/morphe';
 
 export default function Example() {
   return (

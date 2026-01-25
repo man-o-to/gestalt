@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Checkbox, Fieldset, Flex, Heading, Link, Text } from 'morphe';
+import { Checkbox, Fieldset, Flex, Heading, Link, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [checkedSell, setCheckedSell] = useState(false);

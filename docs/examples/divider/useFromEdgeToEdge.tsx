@@ -1,4 +1,4 @@
-import { AvatarGroup, Box, Divider, Flex, Icon, Mask, Text } from 'morphe';
+import { AvatarGroup, Box, Divider, Flex, Icon, Mask, Text } from '@swipebox/morphe';
 
 function Block({ title, url, locked }: { title: string; url: string; locked?: boolean }) {
   return (

@@ -1,4 +1,4 @@
-import { Box, Image, Mask, Table, Text } from 'morphe';
+import { Box, Image, Mask, Table, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

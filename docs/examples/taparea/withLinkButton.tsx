@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Image, Link, Mask, TapArea, Text } from 'morphe';
+import { Box, Image, Link, Mask, TapArea, Text } from '@swipebox/morphe';
 
 export default function TapAreaExample() {
   const [touches, setTouches] = useState(0);

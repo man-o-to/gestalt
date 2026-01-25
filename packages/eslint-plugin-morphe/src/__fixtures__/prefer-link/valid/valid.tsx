@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Link } from 'morphe';
+import { Link } from '@swipebox/morphe';
 export default function TestElement() {
   const props = { onBlur: () => {} };
   return (

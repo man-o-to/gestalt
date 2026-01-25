@@ -9,7 +9,7 @@ import {
   PageHeader,
   Table,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function OnePrimaryActionExample() {
   const tableID = 'Audience table';

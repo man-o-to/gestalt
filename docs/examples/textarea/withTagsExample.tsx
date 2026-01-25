@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Tag, TextArea } from 'morphe';
+import { Box, Tag, TextArea } from '@swipebox/morphe';
 
 type ChangeTagHandler = (arg1: {
   event: React.ChangeEvent<HTMLTextAreaElement>;

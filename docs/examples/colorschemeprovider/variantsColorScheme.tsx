@@ -8,7 +8,7 @@ import {
   Flex,
   SelectList,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [scheme, setScheme] = useState<'light' | 'dark' | 'userPreference'>('light');

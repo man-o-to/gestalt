@@ -1,6 +1,6 @@
 // eslint-disable-next-line eslint-comments/disable-enable-pair
 /* eslint-disable gestalt/only-valid-tokens */
-import { useExperimentalTheme } from 'morphe';
+import { useExperimentalTheme } from '@swipebox/morphe';
 
 export default function DocsVisualRefreshTypographyStyle() {
   const theme = useExperimentalTheme();

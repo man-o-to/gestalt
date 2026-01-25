@@ -1,4 +1,4 @@
-import { BannerSlim, Box, Flex, Text } from 'morphe';
+import { BannerSlim, Box, Flex, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

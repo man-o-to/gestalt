@@ -1,4 +1,4 @@
-import { Avatar, Flex, IconButton, Link, Text } from 'morphe';
+import { Avatar, Flex, IconButton, Link, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

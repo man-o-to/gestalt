@@ -1,4 +1,4 @@
-import { BannerSlim, Box } from 'morphe';
+import { BannerSlim, Box } from '@swipebox/morphe';
 import {
   TOKEN_COLOR_BACKGROUND_CHARTGRAPH_NEUTRAL,
   TOKEN_COLOR_DATA_VISUALIZATION_01,
@@ -13,7 +13,7 @@ import {
   TOKEN_COLOR_DATA_VISUALIZATION_10,
   TOKEN_COLOR_DATA_VISUALIZATION_11,
   TOKEN_COLOR_DATA_VISUALIZATION_12,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import { multipleDocGen, MultipleDocGenType } from '../../docs-components/docgen';

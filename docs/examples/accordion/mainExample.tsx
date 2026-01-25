@@ -1,4 +1,4 @@
-import { Accordion, Box, Flex, Text } from 'morphe';
+import { Accordion, Box, Flex, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

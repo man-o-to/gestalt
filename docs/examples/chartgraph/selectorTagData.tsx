@@ -1,6 +1,6 @@
 import { ComponentProps, useEffect, useState } from 'react';
-import { TagData } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { TagData } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const [visualPatternSelected, setVisualPatternSelected] = useState('default');

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Label, Link, Switch, Text } from 'morphe';
+import { Box, Flex, Label, Link, Switch, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [showIcon, setShowIcon] = useState(false);

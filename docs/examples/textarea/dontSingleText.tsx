@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, TextArea } from 'morphe';
+import { Box, TextArea } from '@swipebox/morphe';
 
 export default function Example() {
   const [input, setInput] = useState('https://www.pinterest.com/pin/768145280205600341/');

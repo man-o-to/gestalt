@@ -13,7 +13,7 @@ import {
   OverlayPanel,
   RadioGroup,
   TextField,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function ScrollBoundaryContainerExample() {
   const [showComponent, setShowComponent] = useState(false);

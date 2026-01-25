@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { TextField as GestaltTextField } from 'morphe';
+import { TextField as GestaltTextField } from '@swipebox/morphe';
 
 export default function TestElement() {
   return <GestaltTextField size="md" />;

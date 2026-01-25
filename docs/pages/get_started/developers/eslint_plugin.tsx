@@ -17,7 +17,7 @@ export default function EslintPluginPage() {
         <MainSection.Subsection
           // eslint-disable-next-line gestalt/only-valid-tokens
           description={`
-        Prevent the consumption of Gestalt tokens via hard-coded strings p.e. "var(--color-border-error)". Instead import constant from 'morphe-design-tokens' p.e. import { TOKEN_COLOR_BORDER_ERROR } from "gestalt-design-tokens".
+        Prevent the consumption of Gestalt tokens via hard-coded strings p.e. "var(--color-border-error)". Instead import constant from '@swipebox/morphe-design-tokens' p.e. import { TOKEN_COLOR_BORDER_ERROR } from "gestalt-design-tokens".
       `}
           title="gestalt/only-valid-tokens"
         />

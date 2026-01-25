@@ -6,7 +6,7 @@ import {
   Dropdown,
   Flex,
   IconButton,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Snapshot() {
   const [open, setOpen] = useState(false);

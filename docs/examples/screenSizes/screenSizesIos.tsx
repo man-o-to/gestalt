@@ -1,4 +1,4 @@
-import { Box, Table, Text } from 'morphe';
+import { Box, Table, Text } from '@swipebox/morphe';
 
 export default function ScreenSizesIos() {
   return (

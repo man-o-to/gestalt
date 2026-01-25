@@ -1,4 +1,4 @@
-import { Box, Flex, Label, Switch, Text } from 'morphe';
+import { Box, Flex, Label, Switch, Text } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

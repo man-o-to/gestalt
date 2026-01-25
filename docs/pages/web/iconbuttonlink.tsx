@@ -1,5 +1,5 @@
 import focusOnDarkBackground from 'docs/examples/iconbuttonlink/focusOnDarkBackground';
-import { BannerSlim, Icon } from 'morphe';
+import { BannerSlim, Icon } from '@swipebox/morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import docGen, { DocGen, DocType, overrideTypes } from '../../docs-components/docgen';
 import GeneratedPropTable from '../../docs-components/GeneratedPropTable';

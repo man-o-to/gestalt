@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { DeviceTypeProvider } from 'morphe';
-import { DatePicker } from 'morphe-datepicker';
+import { DeviceTypeProvider } from '@swipebox/morphe';
+import { DatePicker } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   const [dateValue, setDateValue] = useState<Date | null>(new Date(1985, 6, 4));

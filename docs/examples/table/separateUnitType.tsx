@@ -1,5 +1,5 @@
 import { ComponentProps } from 'react';
-import { Status, Table, Text } from 'morphe';
+import { Status, Table, Text } from '@swipebox/morphe';
 
 function HeaderRow() {
   return (

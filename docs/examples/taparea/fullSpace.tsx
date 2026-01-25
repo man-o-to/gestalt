@@ -1,4 +1,4 @@
-import { Box, TapArea } from 'morphe';
+import { Box, TapArea } from '@swipebox/morphe';
 
 export default function Example() {
   return (

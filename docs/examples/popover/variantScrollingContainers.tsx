@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, ButtonLink, Flex, Popover, Text } from 'morphe';
+import { Box, ButtonLink, Flex, Popover, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

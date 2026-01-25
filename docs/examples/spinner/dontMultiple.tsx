@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Spinner } from 'morphe';
+import { Box, Flex, Heading, Spinner } from '@swipebox/morphe';
 
 function Card({ text }: { text: string }) {
   return (

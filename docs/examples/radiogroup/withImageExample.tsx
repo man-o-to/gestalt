@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Image, RadioGroup } from 'morphe';
+import { Box, Image, RadioGroup } from '@swipebox/morphe';
 
 export default function RadioButtonExample() {
   const [artPreference, setArtPreference] = useState('');

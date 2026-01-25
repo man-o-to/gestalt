@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Flex, Label, Link, Switch, TextCompact } from 'morphe';
+import { Box, Flex, Label, Link, Switch, TextCompact } from '@swipebox/morphe';
 
 export default function Example() {
   const [showLongText, setShowLongText] = useState(false);

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Box, Flex, Heading, SideNavigation } from 'morphe';
-import { TOKEN_COLOR_BORDER_CONTAINER } from 'morphe-design-tokens';
+import { Box, Flex, Heading, SideNavigation } from '@swipebox/morphe';
+import { TOKEN_COLOR_BORDER_CONTAINER } from '@swipebox/morphe-design-tokens';
 
 export default function Example() {
   return (

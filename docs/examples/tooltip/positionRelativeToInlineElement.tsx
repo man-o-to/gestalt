@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Dropdown, Heading, IconButton, Tooltip } from 'morphe';
+import { Box, Dropdown, Heading, IconButton, Tooltip } from '@swipebox/morphe';
 
 export default function SectionsIconButtonDropdownExample() {
   const [open, setOpen] = useState(false);

@@ -8,7 +8,7 @@ import {
   Flex,
   IconButton,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function CustomIconButtonPopoverExample() {
   const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

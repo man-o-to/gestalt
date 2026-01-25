@@ -1,4 +1,4 @@
-import { Box, Flex, Icon, Link, Text } from 'morphe';
+import { Box, Flex, Icon, Link, Text } from '@swipebox/morphe';
 import trackButtonClick from './buttons/trackButtonClick';
 
 const links: ReadonlyArray<{

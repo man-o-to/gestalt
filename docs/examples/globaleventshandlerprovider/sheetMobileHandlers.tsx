@@ -9,7 +9,7 @@ import {
   GlobalEventsHandlerProvider,
   Layer,
   SheetMobile,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState<null | boolean>(true);

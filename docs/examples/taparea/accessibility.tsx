@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Box, Flex, Image, Layer, Mask, Popover, TapArea, Text } from 'morphe';
+import { Box, Flex, Image, Layer, Mask, Popover, TapArea, Text } from '@swipebox/morphe';
 
 export default function MenuButtonExample() {
   const [selected, setSelected] = useState(false);

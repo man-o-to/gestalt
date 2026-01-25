@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Flex, Text } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { Flex, Text } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const [visualPatternSelected, setVisualPatternSelected] = useState('default');

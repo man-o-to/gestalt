@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ComboBox, DefaultLabelProvider } from 'morphe';
+import { Box, ComboBox, DefaultLabelProvider } from '@swipebox/morphe';
 
 export default function Example() {
   const PRONOUNS = [

@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Text } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, Text } from '@swipebox/morphe';
 import {
   TOKEN_COLOR_BLACK_COSMICORE_900,
   TOKEN_COLOR_BLUE_SKYCICLE_300,
@@ -17,8 +17,8 @@ import {
   TOKEN_COLOR_TRANSPARENT,
   TOKEN_COLOR_WHITE_MOCHIMALIST_0,
   TOKEN_COLOR_YELLOW_CARAMELLOW_450,
-} from 'morphe-design-tokens';
-import tokens from 'morphe-design-tokens/dist/json/classic/variables-light.json';
+} from '@swipebox/morphe-design-tokens';
+import tokens from '@swipebox/morphe-design-tokens/dist/json/classic/variables-light.json';
 import ColorPalette from '../../../docs-components/ColorPalette';
 import ColorTile from '../../../docs-components/ColorTile';
 import MainSection from '../../../docs-components/MainSection';

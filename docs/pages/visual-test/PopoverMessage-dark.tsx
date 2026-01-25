@@ -6,7 +6,7 @@ import {
   Flex,
   IconButton,
   PopoverMessage,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Snapshot() {
   const anchorRef = useRef<null | HTMLButtonElement>(null);

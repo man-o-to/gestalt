@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Button, Divider, Dropdown, Flex, IconButton, PageHeader, Tooltip } from 'morphe';
+import { Button, Divider, Dropdown, Flex, IconButton, PageHeader, Tooltip } from '@swipebox/morphe';
 
 export default function SecondaryActionsExample() {
   const [open, setOpen] = useState(false);

@@ -1,5 +1,5 @@
 import React from 'react';
-import { DefaultLabelProvider, SideNavigation } from 'morphe';
+import { DefaultLabelProvider, SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   return (

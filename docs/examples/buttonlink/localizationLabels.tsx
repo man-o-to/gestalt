@@ -1,4 +1,4 @@
-import { ButtonLink, DefaultLabelProvider, Flex } from 'morphe';
+import { ButtonLink, DefaultLabelProvider, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   return (

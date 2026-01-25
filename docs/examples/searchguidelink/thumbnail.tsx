@@ -1,4 +1,4 @@
-import { Avatar, AvatarGroup, Flex, Icon, Image, SearchGuideLink } from 'morphe';
+import { Avatar, AvatarGroup, Flex, Icon, Image, SearchGuideLink } from '@swipebox/morphe';
 
 export default function Example() {
   return (

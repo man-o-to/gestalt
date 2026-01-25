@@ -1,4 +1,4 @@
-import { Box, Flex, Table, Text } from 'morphe';
+import { Box, Flex, Table, Text } from '@swipebox/morphe';
 
 export default function ScreenSizesWeb() {
   return (

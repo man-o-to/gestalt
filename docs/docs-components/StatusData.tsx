@@ -1,4 +1,4 @@
-import { Flex, Icon, Link, Status, Text } from 'morphe';
+import { Flex, Icon, Link, Status, Text } from '@swipebox/morphe';
 import { STATUS_DESCRIPTION, STATUS_EQUIVALENCY_MAP } from './data/componentStatusMessaging';
 import { StatusType } from './data/types';
 

@@ -1,4 +1,4 @@
-import { Button, ButtonGroup, Flex, useDefaultLabel } from 'morphe';
+import { Button, ButtonGroup, Flex, useDefaultLabel } from '@swipebox/morphe';
 import { TransformedTabularDataType, useBuildCsvData } from './useTabularData';
 
 type Props = {

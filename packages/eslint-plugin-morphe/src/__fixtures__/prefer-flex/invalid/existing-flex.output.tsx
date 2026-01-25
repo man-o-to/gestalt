@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, Flex } from 'morphe';
+import { Box, Flex } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

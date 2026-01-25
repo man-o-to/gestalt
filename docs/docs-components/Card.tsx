@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 import slugify from 'slugify';
-import { Badge, Box, Flex, Heading, Tooltip } from 'morphe';
+import { Badge, Box, Flex, Heading, Tooltip } from '@swipebox/morphe';
 import CopyLinkButton from './buttons/CopyLinkButton';
 import { DOCS_COPY_MAX_WIDTH_PX } from './consts';
 import Markdown from './Markdown';

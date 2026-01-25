@@ -1,4 +1,4 @@
-import { Box, CompositeZIndex, Link as GestaltLink, Text, Tooltip } from 'morphe';
+import { Box, CompositeZIndex, Link as GestaltLink, Text, Tooltip } from '@swipebox/morphe';
 import trackButtonClick from './buttons/trackButtonClick';
 
 export default function HeaderMenu({

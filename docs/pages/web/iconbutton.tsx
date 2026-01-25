@@ -2,7 +2,7 @@ import disabledStateExample from 'docs/examples/iconbutton/disabled';
 import defaultStateExample from 'docs/examples/iconbutton/enabled';
 import focusOnDarkBackground from 'docs/examples/iconbutton/focusOnDarkBackground';
 import selectedStateExample from 'docs/examples/iconbutton/selectedStateExample';
-import { IconButton, Pog } from 'morphe';
+import { IconButton, Pog } from '@swipebox/morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen } from '../../docs-components/docgen';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, NumberField } from 'morphe';
+import { Flex, NumberField } from '@swipebox/morphe';
 
 export default function Example() {
   const [value1, setValue1] = useState<undefined | number>();

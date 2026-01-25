@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, Spinner, useReducedMotion } from 'morphe';
+import { DefaultLabelProvider, Flex, Spinner, useReducedMotion } from '@swipebox/morphe';
 
 export default function Example() {
   const reduced = useReducedMotion();

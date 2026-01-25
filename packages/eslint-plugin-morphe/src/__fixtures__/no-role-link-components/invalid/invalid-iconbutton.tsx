@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { IconButton } from 'morphe';
+import { IconButton } from '@swipebox/morphe';
 
 export default function TestElement() {
   return <IconButton role='link' size="md" />;

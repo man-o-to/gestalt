@@ -9,7 +9,7 @@ import {
   Layer,
   Modal,
   TextField,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function HeadingExample() {
   const [showComponent, setShowComponent] = useState(true);

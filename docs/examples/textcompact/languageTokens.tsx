@@ -6,7 +6,7 @@ import {
   Flex,
   SelectList,
   TextCompact,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [language, setLanguage] = useState<'default' | 'tall' | 'ck' | 'ja' | 'th' | 'vi'>(

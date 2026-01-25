@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Dropdown, Flex, IconButtonFloating, Image, Text } from 'morphe';
+import { Box, Dropdown, Flex, IconButtonFloating, Image, Text } from '@swipebox/morphe';
 
 const cards = [
   {

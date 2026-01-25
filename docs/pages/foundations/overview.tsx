@@ -1,5 +1,5 @@
-import { Flex } from 'morphe';
-import { TOKEN_COLOR_TEAL_SPABATTICAL_50 } from 'morphe-design-tokens';
+import { Flex } from '@swipebox/morphe';
+import { TOKEN_COLOR_TEAL_SPABATTICAL_50 } from '@swipebox/morphe-design-tokens';
 import foundationsTiles from '../../docs-components/data/foundations';
 import IllustrationCard from '../../docs-components/IllustrationCard';
 import IllustrationContainer from '../../docs-components/IllustrationContainer';

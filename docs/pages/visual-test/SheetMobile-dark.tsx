@@ -3,7 +3,7 @@ import {
   DesignTokensProvider,
   DeviceTypeProvider,
   SheetMobile,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box as GestaltBox, Flex as RenamedFlex } from 'morphe';
+import { Box as GestaltBox, Flex as RenamedFlex } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

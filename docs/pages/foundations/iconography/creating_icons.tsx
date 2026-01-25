@@ -1,4 +1,4 @@
-import { Link, List, Text } from 'morphe';
+import { Link, List, Text } from '@swipebox/morphe';
 import InternalOnlyIconButton from '../../../docs-components/InternalOnlyIconButton';
 import MainSection from '../../../docs-components/MainSection';
 import Page from '../../../docs-components/Page';

@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { TOKEN_COLOR_BACKGROUND_DEFAULT } from 'morphe-design-tokens';
-import { Box } from 'morphe';
+import { TOKEN_COLOR_BACKGROUND_DEFAULT } from '@swipebox/morphe-design-tokens';
+import { Box } from '@swipebox/morphe';
 
 export default function TestElement() {
   const getTableInlineStyle = () => `${TOKEN_COLOR_BACKGROUND_DEFAULT}` + `

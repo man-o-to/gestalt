@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { DefaultLabelProvider } from 'morphe';
+import { DefaultLabelProvider } from '@swipebox/morphe';
 
 type Props = {
   children: ReactNode;

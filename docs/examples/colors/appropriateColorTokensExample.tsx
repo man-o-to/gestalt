@@ -1,4 +1,4 @@
-import { Button, Flex, IconButton, SearchField, Text } from 'morphe';
+import { Button, Flex, IconButton, SearchField, Text } from '@swipebox/morphe';
 
 export default function AppropriateColorTokensExample() {
   return (

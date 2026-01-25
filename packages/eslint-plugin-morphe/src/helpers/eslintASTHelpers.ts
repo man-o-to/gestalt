@@ -271,7 +271,7 @@ const getComponentNameFromAttribute: GetComponentNameFromAttributeType = ({ node
 type HasImportType = (arg1: { importNode: GenericNode; path: string }) => boolean;
 /** This function checks if a given node (importNode) contains a given import path (path), and returns true if so.
 Example 1:
-import { Box } from 'morphe'; path="gestalt"
+import { Box } from '@swipebox/morphe'; path="gestalt"
 Example 2:
 import { Box } from 'app/box'; path="app/box"
 */

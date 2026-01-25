@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import { Button, Text } from 'morphe';
+import { Button, Text } from '@swipebox/morphe';
 
 class ErrorBoundary extends React.Component<
   {

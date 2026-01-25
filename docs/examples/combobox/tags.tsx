@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, ComboBox, Flex, Tag } from 'morphe';
+import { Box, ComboBox, Flex, Tag } from '@swipebox/morphe';
 
 export default function Example() {
   const ref = useRef<null | HTMLInputElement>(null);

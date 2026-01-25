@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Text } from 'morphe';
+import { Box, Button, Flex, Text } from '@swipebox/morphe';
 
 type Margin =
   | -12

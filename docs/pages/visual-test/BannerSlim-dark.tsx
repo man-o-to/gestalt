@@ -1,4 +1,4 @@
-import { BannerSlim, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'morphe';
+import { BannerSlim, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, Flex, Spinner } from 'morphe';
+import { Box, Button, Flex, Spinner } from '@swipebox/morphe';
 
 export default function Example() {
   const [show, setShow] = useState(true);

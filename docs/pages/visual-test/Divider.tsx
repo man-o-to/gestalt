@@ -1,4 +1,4 @@
-import { Box, Divider, Flex } from 'morphe';
+import { Box, Divider, Flex } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

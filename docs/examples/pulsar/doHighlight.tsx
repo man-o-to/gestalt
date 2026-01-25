@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Button, Flex, PopoverMessage, Pulsar } from 'morphe';
+import { Box, Button, Flex, PopoverMessage, Pulsar } from '@swipebox/morphe';
 
 export default function Example() {
   const [showEducation, setShowEducation] = useState(false);

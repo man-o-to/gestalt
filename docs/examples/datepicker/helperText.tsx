@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Box, Flex } from 'morphe';
-import { DatePicker } from 'morphe-datepicker';
+import { Box, Flex } from '@swipebox/morphe';
+import { DatePicker } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   const [dateValueMd, setDateValueMd] = useState<Date | null>(null);

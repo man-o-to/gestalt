@@ -37,8 +37,8 @@ import {
   zhCN,
   zhTW,
 } from 'date-fns/locale';
-import { BannerSlim, Flex, SelectList } from 'morphe';
-import { DateRange } from 'morphe-datepicker';
+import { BannerSlim, Flex, SelectList } from '@swipebox/morphe';
+import { DateRange } from '@swipebox/morphe-datepicker';
 import docGen, { DocGen } from '../../docs-components/docgen';
 import GeneratedPropTable from '../../docs-components/GeneratedPropTable';
 import InternalDocumentationSection from '../../docs-components/InternalDocumentationSection';
@@ -180,7 +180,7 @@ export default function DatePickerPage({ generatedDocGen }: { generatedDocGen: D
 Note that locale data from date-fns is external to gestalt-datepicker, it's not an internal dependency. Add date-fns to your app's dependencies.
 
 ~~~jsx
-import { DateRange } from 'morphe-datepicker';
+import { DateRange } from '@swipebox/morphe-datepicker';
 import { it } from 'date-fns/locale';
 <DateRange localeData={it}/>
 ~~~

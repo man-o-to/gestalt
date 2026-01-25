@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Flex, SegmentedControl } from 'morphe';
+import { Box, Flex, SegmentedControl } from '@swipebox/morphe';
 import componentData from './data/components';
 import { ComponentCategory, Platform, PlatformData } from './data/types';
 import getByCategory from './data/utils/getByCategory';

@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, Masonry, Text } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Masonry, Text } from '@swipebox/morphe';
 
 const dataObject = [
   { height: 100, name: 'Pin 1' },

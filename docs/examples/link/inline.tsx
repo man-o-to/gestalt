@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Link, NumberField, Text } from 'morphe';
+import { Box, Flex, Link, NumberField, Text } from '@swipebox/morphe';
 
 function TextExample({
   linkDisplay,

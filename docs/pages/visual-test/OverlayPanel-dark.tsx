@@ -6,7 +6,7 @@ import {
   Flex,
   OverlayPanel,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

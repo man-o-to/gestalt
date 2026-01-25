@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, DefaultLabelProvider, Video } from 'morphe';
+import { Box, DefaultLabelProvider, Video } from '@swipebox/morphe';
 
 export default function Example() {
   const [playing, setPlaying] = useState(false);

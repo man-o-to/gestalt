@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, DeviceTypeProvider, Layer, ModalAlert, Text } from 'morphe';
+import { Box, Button, DeviceTypeProvider, Layer, ModalAlert, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

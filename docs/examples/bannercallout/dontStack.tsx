@@ -7,7 +7,7 @@ import {
   Divider,
   Flex,
   Icon,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   return (

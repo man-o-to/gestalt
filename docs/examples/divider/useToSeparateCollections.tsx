@@ -1,4 +1,4 @@
-import { Avatar, Box, Divider, Flex, Heading, Tabs, TextField } from 'morphe';
+import { Avatar, Box, Divider, Flex, Heading, Tabs, TextField } from '@swipebox/morphe';
 
 export default function Example() {
   return (

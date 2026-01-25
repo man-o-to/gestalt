@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, IconButton, Layer, Text } from 'morphe';
+import { Box, Button, IconButton, Layer, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [showLayer, setShowLayer] = useState(false);

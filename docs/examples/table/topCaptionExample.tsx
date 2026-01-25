@@ -1,5 +1,5 @@
 import { ComponentProps } from 'react';
-import { Box, Checkbox, Flex, Label, Status, Table, Text } from 'morphe';
+import { Box, Checkbox, Flex, Label, Status, Table, Text } from '@swipebox/morphe';
 
 function HeaderRow({ id }: { id: string }) {
   return (

@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Locale } from 'date-fns/locale';
-import { useExperimentalTheme, useGlobalEventsHandler } from 'morphe';
+import { useExperimentalTheme, useGlobalEventsHandler } from '@swipebox/morphe';
 import InternalDateField from './DateField/InternalDateField';
 import VRInternalDateField from './DateField/VRInternalDateField';
 

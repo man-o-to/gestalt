@@ -1,4 +1,4 @@
-import { Box, DefaultLabelProvider, Flex, Image, Mask, TapAreaLink, Text } from 'morphe';
+import { Box, DefaultLabelProvider, Flex, Image, Mask, TapAreaLink, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

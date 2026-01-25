@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Link, Text } from 'morphe';
+import { Box, Flex, Heading, Link, Text } from '@swipebox/morphe';
 
 function Block({ title, text }: { title: string; text: ReadonlyArray<string> }) {
   return (

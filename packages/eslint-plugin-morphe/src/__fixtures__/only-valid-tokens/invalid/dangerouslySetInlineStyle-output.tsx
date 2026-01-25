@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { TOKEN_COLOR_BORDER_CONTAINER } from 'morphe-design-tokens';
-import { Box } from 'morphe';
+import { TOKEN_COLOR_BORDER_CONTAINER } from '@swipebox/morphe-design-tokens';
+import { Box } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

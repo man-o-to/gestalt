@@ -1,5 +1,5 @@
 import { Children, ComponentProps, Fragment, ReactElement } from 'react';
-import { TOKEN_SPACE_800 } from 'morphe-design-tokens';
+import { TOKEN_SPACE_800 } from '@swipebox/morphe-design-tokens';
 import styles from './BannerOverlay.css';
 import CallToAction from './BannerOverlay/CalltoAction';
 import Box from './Box';

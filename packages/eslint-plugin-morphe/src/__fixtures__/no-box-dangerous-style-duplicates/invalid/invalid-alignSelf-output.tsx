@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 
 export default function TestElement() {
   return <Box alignSelf="start" />;

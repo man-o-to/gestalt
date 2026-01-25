@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Icon, IconButton, RadioGroup, Text, Tooltip } from 'morphe';
+import { Box, Flex, Icon, IconButton, RadioGroup, Text, Tooltip } from '@swipebox/morphe';
 
 export default function Example() {
   const [content, setContent] = useState<string | null>(null);

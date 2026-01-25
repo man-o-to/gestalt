@@ -1,6 +1,6 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import { Box,ScrollableContainer as CustomContainer } from 'morphe';
+import { Box,ScrollableContainer as CustomContainer } from '@swipebox/morphe';
 
 export default function TestComp() {
   return (

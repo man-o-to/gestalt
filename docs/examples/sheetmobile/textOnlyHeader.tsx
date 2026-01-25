@@ -10,7 +10,7 @@ import {
   Layer,
   SheetMobile,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

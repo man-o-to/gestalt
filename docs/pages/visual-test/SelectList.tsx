@@ -1,4 +1,4 @@
-import { Box, SelectList } from 'morphe';
+import { Box, SelectList } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

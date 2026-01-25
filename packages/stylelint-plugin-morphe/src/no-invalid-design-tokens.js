@@ -1,4 +1,4 @@
-const tokens = require('morphe-design-tokens/dist/js/classic/constants');
+const tokens = require('@swipebox/morphe-design-tokens/dist/js/classic/constants');
 const stylelint = require('stylelint');
 
 const {

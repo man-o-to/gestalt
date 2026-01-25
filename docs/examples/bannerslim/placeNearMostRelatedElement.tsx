@@ -9,7 +9,7 @@ import {
   SelectList,
   Text,
   TextField,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 
 function OutlinedPincode() {
   return (

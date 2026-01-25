@@ -1,4 +1,4 @@
-import { IconCompact } from 'morphe';
+import { IconCompact } from '@swipebox/morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen, overrideTypes } from '../../docs-components/docgen';

@@ -1,5 +1,5 @@
 import { useReducer } from 'react';
-import { Box, Button, CompositeZIndex, FixedZIndex, Heading, Layer, Modal } from 'morphe';
+import { Box, Button, CompositeZIndex, FixedZIndex, Heading, Layer, Modal } from '@swipebox/morphe';
 
 type Size = 'small' | 'medium' | 'large' | 'none';
 

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, CompositeZIndex, FixedZIndex, Flex, Layer, Modal, Text } from 'morphe';
+import { Box, Button, CompositeZIndex, FixedZIndex, Flex, Layer, Modal, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

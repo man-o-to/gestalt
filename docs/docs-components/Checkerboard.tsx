@@ -1,5 +1,5 @@
-import { Box, useColorScheme } from 'morphe';
-import { TOKEN_COLOR_BACKGROUND_DARK } from 'morphe-design-tokens';
+import { Box, useColorScheme } from '@swipebox/morphe';
+import { TOKEN_COLOR_BACKGROUND_DARK } from '@swipebox/morphe-design-tokens';
 
 export default function Checkerboard() {
   const { colorSchemeName } = useColorScheme();

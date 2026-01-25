@@ -1,4 +1,4 @@
-import { Box, RadioGroup } from 'morphe';
+import { Box, RadioGroup } from '@swipebox/morphe';
 
 const noop = () => {};
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { SideNavigation } from 'morphe';
+import { SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   return (

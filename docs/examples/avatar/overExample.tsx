@@ -1,4 +1,4 @@
-import { Avatar, Box, Flex, Mask, Text } from 'morphe';
+import { Avatar, Box, Flex, Mask, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const src = 'https://i.pinimg.com/564x/8e/fb/f7/8efbf75008c34394104ef9568c038d2d.jpg';

@@ -1,4 +1,4 @@
-import { BannerSlim, Link, Text } from 'morphe';
+import { BannerSlim, Link, Text } from '@swipebox/morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import { multipleDocGen, MultipleDocGenType } from '../../docs-components/docgen';
 import GeneratedPropTable from '../../docs-components/GeneratedPropTable';

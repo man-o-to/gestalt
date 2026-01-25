@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Flex, TextField } from 'morphe';
+import { Flex, TextField } from '@swipebox/morphe';
 
 export default function Example() {
   const ref = useRef<null | HTMLInputElement>(null);

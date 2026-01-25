@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, IconButton, RadioGroup, Tooltip } from 'morphe';
+import { Box, Flex, IconButton, RadioGroup, Tooltip } from '@swipebox/morphe';
 
 export default function ExampleTooltip() {
   const [idealDirection, setIdealDirection] = useState<

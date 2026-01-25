@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { Fragment } from 'react';
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

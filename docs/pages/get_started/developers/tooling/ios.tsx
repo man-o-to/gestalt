@@ -1,4 +1,4 @@
-import { Text } from 'morphe';
+import { Text } from '@swipebox/morphe';
 import Page from '../../../../docs-components/Page';
 import PageHeader from '../../../../docs-components/PageHeader';
 

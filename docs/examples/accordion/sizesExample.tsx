@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Accordion, Box, Flex, IconButton, SegmentedControl, Text } from 'morphe';
+import { Accordion, Box, Flex, IconButton, SegmentedControl, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const sizes = ['sm', 'md', 'lg'];

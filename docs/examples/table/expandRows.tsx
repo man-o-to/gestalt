@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Avatar, Box, Link, Table, Text, WashAnimated } from 'morphe';
+import { Avatar, Box, Link, Table, Text, WashAnimated } from '@swipebox/morphe';
 
 function HeaderRow() {
   return (

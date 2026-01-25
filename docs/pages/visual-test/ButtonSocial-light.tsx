@@ -1,4 +1,4 @@
-import { ButtonSocial, ColorSchemeProvider } from 'morphe';
+import { ButtonSocial, ColorSchemeProvider } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

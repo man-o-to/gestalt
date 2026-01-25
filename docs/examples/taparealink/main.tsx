@@ -1,4 +1,4 @@
-import { Box, Flex, Image, Mask, TapAreaLink, Text } from 'morphe';
+import { Box, Flex, Image, Mask, TapAreaLink, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Image, Mask } from 'morphe';
+import { Box, Image, Mask } from '@swipebox/morphe';
 import { DOCS_COPY_MAX_WIDTH_PX } from '../../../../docs-components/consts';
 import MainSection from '../../../../docs-components/MainSection';
 import Markdown from '../../../../docs-components/Markdown';

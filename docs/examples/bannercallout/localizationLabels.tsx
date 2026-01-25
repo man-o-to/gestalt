@@ -1,4 +1,4 @@
-import { BannerCallout, Box, DefaultLabelProvider, Flex } from 'morphe';
+import { BannerCallout, Box, DefaultLabelProvider, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -22,7 +22,7 @@ export default function DocsPage() {
             description={`
 FixedZIndex is used for setting fixed z-index values. Use this class when you want to create an initial z-index to stack others on top of. FixedZIndex must be instantiated with a number.
 ~~~jsx
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 const fixedZindex = new FixedZIndex(1);
 ~~~
@@ -40,7 +40,7 @@ CompositeZIndex is used for dynamically composing z-index values. Use this class
 CompositeZIndex must be instantiated with an array of FixedZIndex or CompositeZIndex instances. CompositeZIndex returns the highest z-index value in the array +1.
 
 ~~~jsx
-import { CompositeZIndex, FixedZIndex } from 'morphe';
+import { CompositeZIndex, FixedZIndex } from '@swipebox/morphe';
 
 const fixedZIndex = new FixedZIndex(1); //z-index value: 1
 
@@ -60,7 +60,7 @@ const highestCompositeZIndex = new CompositeZIndex([fixedZIndex, compositeZIndex
 Export FixedZIndex and CompositeZIndex rather than the z-index values itself.
 ~~~jsx
 // exporting file
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 export const BaseZIndex = = new FixedZIndex(1);
 
@@ -82,7 +82,7 @@ export const BaseZIndex = 1;
 
 // importing file
 import { BaseZIndex } from './path/to/your/zindex/file';
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 const BoxZIndex = new FixedZIndex(BaseZIndex);
 
@@ -99,12 +99,12 @@ const BoxWithZIndex = <Box zIndex={BoxZIndex}/>
 Use CompositeZIndex to compose z-indices.
 ~~~jsx
 // exporting file
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 export const BaseZIndex = = new FixedZIndex(1);
 
 // importing file
-import { CompositeZIndex } from 'morphe';
+import { CompositeZIndex } from '@swipebox/morphe';
 
 import { BaseZIndex } from './path/to/your/zindex/file';
 
@@ -124,7 +124,7 @@ Use FixedZIndex to manually compose z-indices.
 export const BaseZIndex = 1;
 
 // importing file
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 import { BaseZIndex } from './path/to/your/zindex/file';
 
 const composedZIndex = new FixedZIndex(BaseZIndex + 1);
@@ -141,7 +141,7 @@ const BoxWithZIndex = <Box zIndex={composedZIndex}/>
             description={`
 Use the lowest possible z-index values and compose them.
 ~~~jsx
-import { CompositeZIndex, FixedZIndex } from 'morphe';
+import { CompositeZIndex, FixedZIndex } from '@swipebox/morphe';
 
 const PageHeaderZindex = new FixedZIndex(1);
 
@@ -163,7 +163,7 @@ const ModalWithZIndex = <Layer zIndex={modalZindex}><Modal/></Layer>
             description={`
 Use unnecessarily high fixed z-index values.
 ~~~jsx
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 const HeaderZindex = new FixedZIndex(1);
 
@@ -185,7 +185,7 @@ const ModalWithZIndex = <Layer zIndex={modalZindex}><Modal/></Layer>
             description={`
 Wrap non-Gestaltifiable HTML tags in Box and pass z-index classes.
 ~~~jsx
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 const fixedZindex = new FixedZIndex(1);
 
@@ -207,7 +207,7 @@ const canvas = (
             description={`
 Extract z-index values from either z-index classes to use in non-Gestaltifiable HTML Tags. See [z-index in non-Gestalt components](#z-index-in-non-Gestalt-components) to learn more.
 ~~~jsx
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 const fixedZindex = new FixedZIndex(1);
 
@@ -246,7 +246,7 @@ const modal = (
             description={`
 Use Box with high fixed z-index values to position your components at the top of the stacking context or use them redundantly with [Layer](/web/layer). See [z-Index in foundational components](#zIndex-in-foundational-components) and [ZIndex in Layer](#zIndex-in-Layer) to learn more.
 ~~~jsx
-import { FixedZIndex } from 'morphe';
+import { FixedZIndex } from '@swipebox/morphe';
 
 const MODAL_ZINDEX = new FixedZIndex(1000000);
 
@@ -327,7 +327,7 @@ The following example sets a z-index in the Layer wrapping [Modal](/web/modal) t
           description={`FixedZIndex and CompositeZIndex work with Gestalt components. To stay consistent across the codebase using Gestalt’s zIndex classes, you can extract z-index values from both FixedZIndex and CompositeZIndex in cases where the component doesn’t accept Gestalt’s z-index classes.
 
 ~~~jsx
-import { FixedZIndex, CompositeZIndex } from 'morphe';
+import { FixedZIndex, CompositeZIndex } from '@swipebox/morphe';
 
 const fixedZindex = new FixedZIndex(1);
 const fixedZindexValue = fixedZindex.index(); // 1

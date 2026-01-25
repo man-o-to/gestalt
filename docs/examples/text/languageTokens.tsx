@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, SelectList, Text } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, SelectList, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [language, setLanguage] = useState<'default' | 'tall' | 'ck' | 'ja' | 'th' | 'vi'>(

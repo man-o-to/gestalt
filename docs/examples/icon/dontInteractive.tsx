@@ -1,4 +1,4 @@
-import { Flex, Icon, TapArea, Tooltip } from 'morphe';
+import { Flex, Icon, TapArea, Tooltip } from '@swipebox/morphe';
 
 export default function Example() {
   return (

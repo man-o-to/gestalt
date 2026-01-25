@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, Flex, Layer, Modal, Text } from 'morphe';
+import { Box, Button, Flex, Layer, Modal, Text } from '@swipebox/morphe';
 
 export default function PreventCloseExample() {
   const [showComponent, setShowComponent] = useState(true);

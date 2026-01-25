@@ -19,7 +19,7 @@ import {
   Text,
   TextArea,
   TextField,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 function ExpandedContents() {
   const [tabItem, setTabItem] = useState('campaign');

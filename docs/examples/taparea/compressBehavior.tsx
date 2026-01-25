@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Image, Label, Mask, Switch, TapArea, Text } from 'morphe';
+import { Box, Flex, Image, Label, Mask, Switch, TapArea, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [disabled, setDisabled] = useState(false);

@@ -1,14 +1,14 @@
 import { ReactNode, useCallback } from 'react';
 import { LiveError, LivePreview, LiveProvider } from 'react-live';
-import { Box, Text } from 'morphe';
-import * as gestalt from 'morphe'; // eslint-disable-line import/no-namespace
-import * as gestaltChart from 'morphe-charts'; // eslint-disable-line import/no-namespace
-import * as gestaltDatepicker from 'morphe-datepicker'; // eslint-disable-line import/no-namespace
+import { Box, Text } from '@swipebox/morphe';
+import * as gestalt from '@swipebox/morphe'; // eslint-disable-line import/no-namespace
+import * as gestaltChart from '@swipebox/morphe-charts'; // eslint-disable-line import/no-namespace
+import * as gestaltDatepicker from '@swipebox/morphe-datepicker'; // eslint-disable-line import/no-namespace
 import {
   TOKEN_COLOR_BACKGROUND_DEFAULT,
   TOKEN_COLOR_BACKGROUND_ERROR_BASE,
   TOKEN_COLOR_BACKGROUND_SUCCESS_BASE,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import theme from './atomDark';
 import OpenSandboxButton from './buttons/OpenSandboxButton';
 import { DOCS_COPY_MAX_WIDTH_PX } from './consts';

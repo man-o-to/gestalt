@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, Flex, Link, Text } from 'morphe';
+import { BannerUpsell, Box, Flex, Link, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

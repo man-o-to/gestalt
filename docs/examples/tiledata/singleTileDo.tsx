@@ -1,4 +1,4 @@
-import { Flex, TileData } from 'morphe';
+import { Flex, TileData } from '@swipebox/morphe';
 
 export default function Example() {
   return (

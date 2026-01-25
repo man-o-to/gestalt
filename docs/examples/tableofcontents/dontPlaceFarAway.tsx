@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, TableOfContents, Text } from 'morphe';
+import { Box, Flex, Heading, TableOfContents, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const { hash } = window.location;

@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Text, Flex } from 'morphe';
+import { Text, Flex } from '@swipebox/morphe';
 export default function TestElement() {
   return (
     <div onBlur={() => {}}>

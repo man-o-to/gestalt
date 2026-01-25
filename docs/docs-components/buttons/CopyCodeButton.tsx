@@ -1,4 +1,4 @@
-import { IconButton } from 'morphe';
+import { IconButton } from '@swipebox/morphe';
 import trackButtonClick from './trackButtonClick';
 
 type Props = {

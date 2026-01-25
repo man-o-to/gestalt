@@ -20,11 +20,11 @@ const docsPath = path.join(root, '/docs');
 
 // Files/components that doesn't have data to parse
 const excludedPaths = [
-  '/packages/gestalt/src/contexts/ExperimentProvider.ts',
-  '/packages/gestalt/src/useReducedMotion.ts',
-  '/packages/gestalt/src/useInExperiment.ts',
-  '/packages/gestalt/src/useFocusVisible.ts',
-  '/packages/gestalt/src/zIndex.ts',
+  '/packages/morphe/src/contexts/ExperimentProvider.ts',
+  '/packages/morphe/src/useReducedMotion.ts',
+  '/packages/morphe/src/useInExperiment.ts',
+  '/packages/morphe/src/useFocusVisible.ts',
+  '/packages/morphe/src/zIndex.ts',
 ].map((filePath) => path.join(root, filePath));
 
 function logError(message) {
@@ -128,9 +128,9 @@ function getExposedFilesFromDirectory(directoryPath) {
 
 (async function generateComponentsMetadata() {
   const files = [
-    ...getExposedFilesFromDirectory('/packages/gestalt/src/'),
-    ...getExposedFilesFromDirectory('/packages/gestalt-charts/src/'),
-    ...getExposedFilesFromDirectory('/packages/gestalt-datepicker/src/'),
+    ...getExposedFilesFromDirectory('/packages/morphe/src/'),
+    ...getExposedFilesFromDirectory('/packages/morphe-charts/src/'),
+    ...getExposedFilesFromDirectory('/packages/morphe-datepicker/src/'),
   ];
 
   const parsedDataArray = await Promise.all(

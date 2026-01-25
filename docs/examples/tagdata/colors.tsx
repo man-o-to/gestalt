@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, TagData } from 'morphe';
+import { Box, Flex, TagData } from '@swipebox/morphe';
 
 type DataVisualizationColors =
   | '01'

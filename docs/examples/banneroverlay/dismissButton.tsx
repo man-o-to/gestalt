@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BannerOverlay, Button, FixedZIndex, Icon } from 'morphe';
+import { BannerOverlay, Button, FixedZIndex, Icon } from '@swipebox/morphe';
 
 export default function Example() {
   const [showComponent, setShowComponent] = useState(true);

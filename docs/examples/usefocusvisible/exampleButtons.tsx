@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Flex, Text, useFocusVisible } from 'morphe';
-import { TOKEN_COLOR_BORDER_FOCUS } from 'morphe-design-tokens';
+import { Flex, Text, useFocusVisible } from '@swipebox/morphe';
+import { TOKEN_COLOR_BORDER_FOCUS } from '@swipebox/morphe-design-tokens';
 
 export default function Example() {
   const { isFocusVisible } = useFocusVisible();

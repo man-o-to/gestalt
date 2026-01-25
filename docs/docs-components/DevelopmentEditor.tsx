@@ -1,9 +1,9 @@
 import { ReactNode } from 'react';
 import { LiveError, LivePreview, LiveProvider } from 'react-live';
-import { Box, Flex, HelpButton, Link, Text } from 'morphe';
-import * as gestalt from 'morphe'; // eslint-disable-line import/no-namespace
-import * as gestaltChart from 'morphe-charts'; // eslint-disable-line import/no-namespace
-import * as gestaltDatepicker from 'morphe-datepicker'; // eslint-disable-line import/no-namespace
+import { Box, Flex, HelpButton, Link, Text } from '@swipebox/morphe';
+import * as gestalt from '@swipebox/morphe'; // eslint-disable-line import/no-namespace
+import * as gestaltChart from '@swipebox/morphe-charts'; // eslint-disable-line import/no-namespace
+import * as gestaltDatepicker from '@swipebox/morphe-datepicker'; // eslint-disable-line import/no-namespace
 import { useAppContext } from './appContext';
 import theme from './atomDark';
 import ExampleCode from './ExampleCode';

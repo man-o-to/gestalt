@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { LiveEditor } from 'react-live';
-import { Box, Flex, Text } from 'morphe';
+import { Box, Flex, Text } from '@swipebox/morphe';
 import { useAppContext } from './appContext';
 import CollapseExpandCodeButton from './buttons/CollapseExpandCodeButton';
 import CopyCodeButton from './buttons/CopyCodeButton';

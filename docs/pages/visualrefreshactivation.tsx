@@ -1,4 +1,4 @@
-import { SelectList } from 'morphe';
+import { SelectList } from '@swipebox/morphe';
 import { useAppContext } from '../docs-components/appContext';
 import Page from '../docs-components/Page';
 

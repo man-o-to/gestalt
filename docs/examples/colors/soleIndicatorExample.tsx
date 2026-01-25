@@ -1,4 +1,4 @@
-import { Box, Flex, Label, SelectList, Text } from 'morphe';
+import { Box, Flex, Label, SelectList, Text } from '@swipebox/morphe';
 
 export default function SoleIndicatorExample() {
   return (

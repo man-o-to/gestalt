@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, SearchField } from 'morphe';
+import { Box, Flex, SearchField } from '@swipebox/morphe';
 
 export default function SearchFieldExample() {
   const [searchValue, setSearchValue] = useState('pepper#$%');

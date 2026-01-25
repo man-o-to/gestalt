@@ -1,5 +1,5 @@
 import { ComponentProps, useCallback, useMemo, useRef, useState } from 'react';
-import { Button, Dropdown, Flex, GlobalEventsHandlerProvider, Link, Text } from 'morphe';
+import { Button, Dropdown, Flex, GlobalEventsHandlerProvider, Link, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

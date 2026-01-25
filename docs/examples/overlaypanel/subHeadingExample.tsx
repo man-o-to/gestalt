@@ -10,7 +10,7 @@ import {
   OverlayPanel,
   Tabs,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function SubheadingExample() {
   const [showComponent, setShowComponent] = useState(true);

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { TileData } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { TileData } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const dataA = [

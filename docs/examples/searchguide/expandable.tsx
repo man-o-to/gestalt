@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Box, Flex, Popover, SearchGuide } from 'morphe';
+import { Box, Flex, Popover, SearchGuide } from '@swipebox/morphe';
 
 export default function Example() {
   const [showOutfits, setShowOutfits] = useState(false);

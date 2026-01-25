@@ -1,4 +1,4 @@
-import { ActivationCard, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'morphe';
+import { ActivationCard, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

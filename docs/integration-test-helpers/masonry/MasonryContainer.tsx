@@ -3,7 +3,7 @@ import {
   ColumnSpanConfig,
   ResponsiveModuleConfig,
 } from 'packages/morphe/src/Masonry/multiColumnLayout';
-import { Masonry, MasonryV2 } from 'morphe';
+import { Masonry, MasonryV2 } from '@swipebox/morphe';
 import ExampleGridItem from './ExampleGridItem';
 import getClassicGridServerStyles from './getClassicGridServerStyles';
 import getFlexibleGridServerStyles from './getFlexibleGridServerStyles';

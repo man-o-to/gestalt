@@ -1,6 +1,6 @@
 import { useEffect, useId, useState } from 'react';
 import classnames from 'classnames';
-import vrLightDesignTokens from 'morphe-design-tokens/dist/json/vr-theme/variables-light.json';
+import vrLightDesignTokens from '@swipebox/morphe-design-tokens/dist/json/vr-theme/variables-light.json';
 import styles from './VRSpinner.css';
 import Box from '../Box';
 import { useDefaultLabelContext } from '../contexts/DefaultLabelProvider';

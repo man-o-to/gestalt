@@ -1,4 +1,4 @@
-import { Avatar, Box, Flex } from 'morphe';
+import { Avatar, Box, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   const name = 'Sora';

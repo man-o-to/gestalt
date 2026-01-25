@@ -1,4 +1,4 @@
-import 'morphe-design-tokens/dist/css/classic/variables.css';
+import '@swipebox/morphe-design-tokens/dist/css/classic/variables.css';
 import Accordion from './Accordion';
 import ActivationCard from './ActivationCard';
 import Avatar from './Avatar';

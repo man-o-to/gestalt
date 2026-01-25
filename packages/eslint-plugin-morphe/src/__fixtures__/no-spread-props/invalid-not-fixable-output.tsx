@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, Box as RenamedBox } from 'morphe';
+import { Box, Box as RenamedBox } from '@swipebox/morphe';
 
 export default function TestElement(props) {
   const selectedWrapperProps = {

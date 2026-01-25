@@ -1,5 +1,5 @@
 import { useRouter } from 'next/router';
-import { SideNavigation } from 'morphe';
+import { SideNavigation } from '@swipebox/morphe';
 import { useNavigationContext } from './navigationContext';
 import { siteIndexType } from './siteIndex';
 

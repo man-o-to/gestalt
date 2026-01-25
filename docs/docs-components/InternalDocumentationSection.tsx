@@ -1,4 +1,4 @@
-import { Accordion, Link, List, Text } from 'morphe';
+import { Accordion, Link, List, Text } from '@swipebox/morphe';
 import Card from './Card';
 
 type Props = {

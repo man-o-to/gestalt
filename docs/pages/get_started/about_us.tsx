@@ -1,4 +1,4 @@
-import { Box, Flex, Heading } from 'morphe';
+import { Box, Flex, Heading } from '@swipebox/morphe';
 import MainSection from '../../docs-components/MainSection';
 import Markdown from '../../docs-components/Markdown';
 import Page from '../../docs-components/Page';

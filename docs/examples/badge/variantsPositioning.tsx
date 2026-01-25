@@ -1,4 +1,4 @@
-import { Badge, Flex, Text } from 'morphe';
+import { Badge, Flex, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

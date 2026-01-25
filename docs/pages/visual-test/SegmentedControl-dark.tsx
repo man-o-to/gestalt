@@ -1,4 +1,4 @@
-import { ColorSchemeProvider, DesignTokensProvider } from 'morphe';
+import { ColorSchemeProvider, DesignTokensProvider } from '@swipebox/morphe';
 import SegmentedControlSnapshot from './SegmentedControl';
 
 export default function Snapshot() {

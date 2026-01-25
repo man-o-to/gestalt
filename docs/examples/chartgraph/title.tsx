@@ -1,5 +1,5 @@
-import { Flex, HelpButton } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { Flex, HelpButton } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const data = [

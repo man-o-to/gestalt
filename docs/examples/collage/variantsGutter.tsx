@@ -1,4 +1,4 @@
-import { Box, Collage, Flex, Image, Mask } from 'morphe';
+import { Box, Collage, Flex, Image, Mask } from '@swipebox/morphe';
 
 const images = [
   {

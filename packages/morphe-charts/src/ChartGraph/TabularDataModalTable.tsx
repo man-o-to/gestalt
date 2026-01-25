@@ -1,4 +1,4 @@
-import { Table, Text, useDefaultLabel } from 'morphe';
+import { Table, Text, useDefaultLabel } from '@swipebox/morphe';
 import {
   FilterIdType,
   FilterOrderType,

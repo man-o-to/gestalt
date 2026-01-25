@@ -1,4 +1,4 @@
-import { Flex, Image, Mask } from 'morphe';
+import { Flex, Image, Mask } from '@swipebox/morphe';
 
 export default function Example() {
   const alt = 'Ayesha Avatar';

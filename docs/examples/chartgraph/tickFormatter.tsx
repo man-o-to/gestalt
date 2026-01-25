@@ -1,4 +1,4 @@
-import { ChartGraph } from 'morphe-charts';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const data = [

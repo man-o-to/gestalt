@@ -1,4 +1,4 @@
-import { Accordion, Box, DefaultLabelProvider, Text } from 'morphe';
+import { Accordion, Box, DefaultLabelProvider, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

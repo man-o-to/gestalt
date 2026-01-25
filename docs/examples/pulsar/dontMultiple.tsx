@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Pulsar } from 'morphe';
+import { Box, Button, Flex, Pulsar } from '@swipebox/morphe';
 
 export default function Example() {
   return (

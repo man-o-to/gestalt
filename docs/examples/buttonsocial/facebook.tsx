@@ -1,4 +1,4 @@
-import { ButtonSocial, Flex } from 'morphe';
+import { ButtonSocial, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   return (

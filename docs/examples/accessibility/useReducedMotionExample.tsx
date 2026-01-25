@@ -1,4 +1,4 @@
-import { Box, Text, useReducedMotion } from 'morphe';
+import { Box, Text, useReducedMotion } from '@swipebox/morphe';
 
 export default function UseReducedMotionExample() {
   const shouldReduceMotion = useReducedMotion();

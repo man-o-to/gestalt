@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Button, Dropdown, Flex, IconButton, Tooltip } from 'morphe';
+import { Box, Button, Dropdown, Flex, IconButton, Tooltip } from '@swipebox/morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

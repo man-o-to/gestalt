@@ -1,4 +1,4 @@
-import { Flex, Status } from 'morphe';
+import { Flex, Status } from '@swipebox/morphe';
 
 export default function EstablishedExample() {
   return (

@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Heading, SelectList, TextField } from 'morphe';
+import { Box, Button, Flex, Heading, SelectList, TextField } from '@swipebox/morphe';
 
 export default function LayoutsExample() {
   return (

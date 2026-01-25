@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Flex, Icon, Popover, SearchGuide } from 'morphe';
+import { Box, Flex, Icon, Popover, SearchGuide } from '@swipebox/morphe';
 
 export default function Example() {
   const ideasRef = useRef(null);

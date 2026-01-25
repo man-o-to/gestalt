@@ -1,4 +1,4 @@
-import { Box, TextArea } from 'morphe';
+import { Box, TextArea } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

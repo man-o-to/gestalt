@@ -1,4 +1,4 @@
-import { Box, ButtonLink, Flex, Image, Link, List, Table, Text } from 'morphe';
+import { Box, ButtonLink, Flex, Image, Link, List, Table, Text } from '@swipebox/morphe';
 import trackButtonClick from '../../../../docs-components/buttons/trackButtonClick';
 import { DOCS_COPY_MAX_WIDTH_PX } from '../../../../docs-components/consts';
 import InternalOnlyIconButton from '../../../../docs-components/InternalOnlyIconButton';

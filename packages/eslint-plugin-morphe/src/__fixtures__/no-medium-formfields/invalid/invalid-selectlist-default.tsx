@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { SelectList } from 'morphe';
+import { SelectList } from '@swipebox/morphe';
 
 export default function TestElement() {
   return <SelectList />;

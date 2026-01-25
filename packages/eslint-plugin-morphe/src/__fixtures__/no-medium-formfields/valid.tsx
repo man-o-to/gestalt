@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box, ComboBox, TextField, SelectList, SearchField } from 'morphe';
+import { Box, ComboBox, TextField, SelectList, SearchField } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

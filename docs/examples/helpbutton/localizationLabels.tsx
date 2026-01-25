@@ -1,4 +1,4 @@
-import { DefaultLabelProvider, Flex, HelpButton } from 'morphe';
+import { DefaultLabelProvider, Flex, HelpButton } from '@swipebox/morphe';
 
 export default function Example() {
   return (

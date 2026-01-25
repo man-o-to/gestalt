@@ -8,7 +8,7 @@ import {
   SelectList,
   TextField,
   Tooltip,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function PageHeaderMaxWidthExample() {
   return (

@@ -1,6 +1,6 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import { Box as RenamedBox, Flex } from 'morphe';
+import { Box as RenamedBox, Flex } from '@swipebox/morphe';
 
 export default function TestComp() {
   return (

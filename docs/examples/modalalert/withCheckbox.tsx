@@ -9,7 +9,7 @@ import {
   Layer,
   ModalAlert,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 const HEADER_ZINDEX = new FixedZIndex(10);
 const zIndex = new CompositeZIndex([HEADER_ZINDEX]);

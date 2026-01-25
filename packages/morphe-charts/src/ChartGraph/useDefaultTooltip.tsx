@@ -1,5 +1,5 @@
 import { ReactNode, useCallback } from 'react';
-import { Box, Flex, Text } from 'morphe';
+import { Box, Flex, Text } from '@swipebox/morphe';
 import LegendIcon from './LegendIcon';
 
 export default function useDefaultTooltip({

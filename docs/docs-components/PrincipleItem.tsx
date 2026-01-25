@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, Flex, Heading, Text } from 'morphe';
+import { Box, Flex, Heading, Text } from '@swipebox/morphe';
 
 type Props = {
   heading: string;

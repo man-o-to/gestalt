@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, DefaultLabelProvider, TextField } from 'morphe';
+import { Box, DefaultLabelProvider, TextField } from '@swipebox/morphe';
 
 export default function Example() {
   const [password, setPassword] = useState<string>('');

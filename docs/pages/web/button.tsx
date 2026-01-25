@@ -1,4 +1,4 @@
-import { BannerSlim, Button } from 'morphe';
+import { BannerSlim, Button } from '@swipebox/morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen, DocType } from '../../docs-components/docgen';

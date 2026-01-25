@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Heading, Icon, SegmentedControl, Switch, Text } from 'morphe';
+import { Box, Flex, Heading, Icon, SegmentedControl, Switch, Text } from '@swipebox/morphe';
 
 export default function SegmentedControlExample() {
   const [showIcons, setShowIcons] = useState(false);

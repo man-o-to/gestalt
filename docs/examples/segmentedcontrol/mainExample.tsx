@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Icon, SegmentedControl, Text } from 'morphe';
+import { Box, Icon, SegmentedControl, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [itemIndex, setItemIndex] = useState(0);

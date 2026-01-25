@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, Link, Table, Text } from 'morphe';
+import { Box, Flex, Heading, Link, Table, Text } from '@swipebox/morphe';
 import { DOCS_COPY_MAX_WIDTH_PX } from '../../docs-components/consts';
 import MainSection from '../../docs-components/MainSection';
 import Markdown from '../../docs-components/Markdown';

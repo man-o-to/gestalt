@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, RadioGroup, TextField } from 'morphe';
+import { Flex, RadioGroup, TextField } from '@swipebox/morphe';
 
 export default function Example() {
   const [favorite, setFavorite] = useState('');

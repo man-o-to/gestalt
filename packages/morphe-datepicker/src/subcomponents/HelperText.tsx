@@ -1,5 +1,5 @@
 import classnames from 'classnames';
-import { Flex, Text } from 'morphe';
+import { Flex, Text } from '@swipebox/morphe';
 import styles from './HelperText.css';
 
 type SizeType = 'sm' | 'md' | 'lg';

@@ -1,5 +1,5 @@
 import { Fragment, ReactElement, useState } from 'react';
-import { Box, Button, Flex, Tag } from 'morphe';
+import { Box, Button, Flex, Tag } from '@swipebox/morphe';
 
 export default function Example() {
   // eslint-disable-next-line no-use-before-define

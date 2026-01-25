@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, SelectList } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, SelectList } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

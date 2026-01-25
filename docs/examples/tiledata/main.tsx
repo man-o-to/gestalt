@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, TileData } from 'morphe';
+import { Flex, TileData } from '@swipebox/morphe';
 
 export default function Example() {
   const [selectedId, setSelectedId] = useState<string | undefined>('01');

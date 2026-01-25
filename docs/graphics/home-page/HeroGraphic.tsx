@@ -1,4 +1,4 @@
-import { TOKEN_COLOR_BACKGROUND_EDUCATION, TOKEN_COLOR_TEXT_INVERSE } from 'morphe-design-tokens';
+import { TOKEN_COLOR_BACKGROUND_EDUCATION, TOKEN_COLOR_TEXT_INVERSE } from '@swipebox/morphe-design-tokens';
 
 export default function HeroGraphic({ animate = true }: { animate?: boolean }) {
   return (

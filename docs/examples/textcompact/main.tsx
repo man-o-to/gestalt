@@ -1,4 +1,4 @@
-import { Flex, TextCompact } from 'morphe';
+import { Flex, TextCompact } from '@swipebox/morphe';
 
 export default function Example() {
   return (

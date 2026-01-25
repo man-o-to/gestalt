@@ -1,9 +1,9 @@
 /**
- * @fileoverview Only valid tokens: prevent the consumption of Gestalt tokens via hard-coded strings p.e. var(--color-border-error). Instead import constant from 'morphe-design-tokens' p.e. import { TOKEN_COLOR_BORDER_ERROR } from 'morphe-design-tokens'.
+ * @fileoverview Only valid tokens: prevent the consumption of Gestalt tokens via hard-coded strings p.e. var(--color-border-error). Instead import constant from '@swipebox/morphe-design-tokens' p.e. import { TOKEN_COLOR_BORDER_ERROR } from '@swipebox/morphe-design-tokens'.
  */
 
 // @ts-expect-error - TS7016
-import tokens from 'morphe-design-tokens/dist/js/classic/constants';
+import tokens from '@swipebox/morphe-design-tokens/dist/js/classic/constants';
 import { getTextNodeFromSourceCode } from './helpers/eslintASTHelpers';
 import { ESLintRule } from './helpers/eslintFlowTypes';
 
@@ -22,7 +22,7 @@ const rule: ESLintRule = {
     schema: [] as ReadonlyArray<never>,
     fixable: 'code',
     messages: {
-      invalidTokenString: `This string contains Gestalt hard-coded strings tokens: '{{ token }}'. Replace with equivalent constant: import { {{ replacement }} } from 'morphe-design-tokens'.`,
+      invalidTokenString: `This string contains Gestalt hard-coded strings tokens: '{{ token }}'. Replace with equivalent constant: import { {{ replacement }} } from '@swipebox/morphe-design-tokens'.`,
     },
   },
 
@@ -67,7 +67,7 @@ const rule: ESLintRule = {
                   `import { ${
                     // @ts-expect-error - TS7005 - Variable 'data' implicitly has an 'any' type. | TS7005 - Variable 'data' implicitly has an 'any' type.
                     typeof data?.[0] === 'string' ? data?.[0] : ''
-                  } } from 'morphe-design-tokens';\n`,
+                  } } from '@swipebox/morphe-design-tokens';\n`,
                 );
 
                 const textFixer = fixer.replaceText(

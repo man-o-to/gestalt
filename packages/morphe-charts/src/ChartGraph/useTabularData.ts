@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { useDefaultLabel } from 'morphe';
+import { useDefaultLabel } from '@swipebox/morphe';
 
 export type SortChangeType = 'series' | 'x' | 'y';
 export type FilterIdType = null | SortChangeType;

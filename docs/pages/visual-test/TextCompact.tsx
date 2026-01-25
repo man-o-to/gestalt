@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import { Box, TextCompact } from 'morphe';
+import { Box, TextCompact } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

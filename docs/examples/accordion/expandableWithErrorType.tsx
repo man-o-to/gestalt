@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Accordion, Box, Text, TextField } from 'morphe';
+import { Accordion, Box, Text, TextField } from '@swipebox/morphe';
 
 export default function Example() {
   const [value, setValue] = useState('');

@@ -1,5 +1,5 @@
-import { Box } from 'morphe';
-import { DatePicker } from 'morphe-datepicker';
+import { Box } from '@swipebox/morphe';
+import { DatePicker } from '@swipebox/morphe-datepicker';
 
 export default function Example() {
   return (

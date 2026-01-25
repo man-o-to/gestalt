@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, List } from 'morphe';
+import { Box, Flex, Heading, List } from '@swipebox/morphe';
 
 export default function Example() {
   return (

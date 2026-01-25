@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Flex, RadioGroup, SideNavigation } from 'morphe';
+import { Flex, RadioGroup, SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   const [organisedBy, setOrganisedBy] = useState('categorized');

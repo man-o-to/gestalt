@@ -1,4 +1,4 @@
-import { Flex, Tag } from 'morphe';
+import { Flex, Tag } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

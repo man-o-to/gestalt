@@ -1,4 +1,4 @@
-import { Box, Flex, Image, Toast } from 'morphe';
+import { Box, Flex, Image, Toast } from '@swipebox/morphe';
 
 export default function Example() {
   return (

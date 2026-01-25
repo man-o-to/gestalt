@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 import { useRef } from 'react';
 export default function TestElement() {
   const ref = useRef(null);

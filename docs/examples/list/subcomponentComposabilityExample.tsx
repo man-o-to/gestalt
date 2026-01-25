@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import { Box, List } from 'morphe';
+import { Box, List } from '@swipebox/morphe';
 
 export default function Example() {
   const someCondition = true;

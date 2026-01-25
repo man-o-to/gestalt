@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Box, Heading, SideNavigation } from 'morphe';
+import { Box, Heading, SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   const [page, setPage] = useState('');

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Button, DeviceTypeProvider, SideNavigation } from 'morphe';
+import { Box, Button, DeviceTypeProvider, SideNavigation } from '@swipebox/morphe';
 
 export default function Example() {
   const [showNav, setShowNav] = useState(false);

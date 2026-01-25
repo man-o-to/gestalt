@@ -1,4 +1,4 @@
-import { BannerSlim, Flex, Link, Status, Table, Text } from 'morphe';
+import { BannerSlim, Flex, Link, Status, Table, Text } from '@swipebox/morphe';
 import componentData from './data/components';
 import { COMPONENT_STATUS_MESSAGING, STATUS_DESCRIPTION } from './data/componentStatusMessaging';
 import getByPlatform from './data/utils/getByPlatform';

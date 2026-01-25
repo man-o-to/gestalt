@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, RadioGroup } from 'morphe';
+import { Box, Flex, RadioGroup } from '@swipebox/morphe';
 
 export default function RadioButtonExample() {
   const [favorite, setFavorite] = useState('');

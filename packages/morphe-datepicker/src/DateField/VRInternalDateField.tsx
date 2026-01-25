@@ -11,7 +11,7 @@ import * as locales from '@mui/x-date-pickers/locales';
 import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider';
 import classnames from 'classnames';
 import { Locale } from 'date-fns/locale';
-import { Box, Pog, TapArea, TextUI } from 'morphe';
+import { Box, Pog, TapArea, TextUI } from '@swipebox/morphe';
 import stylesTextfield from './VRInternalDateField.css';
 import ErrorMessage from '../subcomponents/ErrorMessage';
 import HelperText from '../subcomponents/HelperText';

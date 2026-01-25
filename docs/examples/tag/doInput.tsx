@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Tag, TextField } from 'morphe';
+import { Box, Flex, Tag, TextField } from '@swipebox/morphe';
 
 export default function Example() {
   const [tags, setTags] = useState<ReadonlyArray<string>>(['Design systems', 'Color', 'Tokens']);

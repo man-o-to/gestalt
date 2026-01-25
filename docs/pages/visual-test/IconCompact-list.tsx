@@ -1,5 +1,5 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, IconCompact, Text } from 'morphe';
-import icons from 'morphe/src/icons/compact';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, IconCompact, Text } from '@swipebox/morphe';
+import icons from '@swipebox/morphe/src/icons/compact';
 
 export default function Snapshot() {
   return (

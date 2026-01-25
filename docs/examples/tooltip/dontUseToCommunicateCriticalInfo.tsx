@@ -1,4 +1,4 @@
-import { Box, Button, Tooltip } from 'morphe';
+import { Box, Button, Tooltip } from '@swipebox/morphe';
 
 export default function Example() {
   return (

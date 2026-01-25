@@ -5,7 +5,7 @@ import {
   TOKEN_SPACE_800,
   TOKEN_SPACE_1000,
   TOKEN_SPACE_1300,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import styles from '../BannerUpsell.css';
 import BannerUpsellForm from '../BannerUpsellForm';
 import Box from '../Box';

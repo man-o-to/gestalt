@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Heading, Link, RadioGroup, Text } from 'morphe';
+import { Box, Flex, Heading, Link, RadioGroup, Text } from '@swipebox/morphe';
 
 export default function RadioButtonExample() {
   const [goal, setGoal] = useState('');

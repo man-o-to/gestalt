@@ -1,4 +1,4 @@
-import { IconButton } from 'morphe';
+import { IconButton } from '@swipebox/morphe';
 
 type Props = {
   size?: 'xs' | 'sm';

@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { Box, Flex } from 'morphe';
+import { Box, Flex } from '@swipebox/morphe';
 import { useAppContext } from './appContext';
 import Checkerboard from './Checkerboard';
 import MainSectionCard from './MainSectionCard';

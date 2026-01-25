@@ -1,4 +1,4 @@
-import { Box, TapAreaLink } from 'morphe';
+import { Box, TapAreaLink } from '@swipebox/morphe';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen, DocType } from '../../docs-components/docgen';
 import GeneratedPropTable from '../../docs-components/GeneratedPropTable';

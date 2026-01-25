@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, Image, SearchGuide } from 'morphe';
+import { Flex, Image, SearchGuide } from '@swipebox/morphe';
 
 export default function Example() {
   const [design, setDesign] = useState(false);

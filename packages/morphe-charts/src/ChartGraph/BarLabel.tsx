@@ -1,5 +1,5 @@
-import { useExperimentalTheme } from 'morphe';
-import { TOKEN_COLOR_ICON_INFO, TOKEN_COLOR_TEXT_DEFAULT } from 'morphe-design-tokens';
+import { useExperimentalTheme } from '@swipebox/morphe';
+import { TOKEN_COLOR_ICON_INFO, TOKEN_COLOR_TEXT_DEFAULT } from '@swipebox/morphe-design-tokens';
 import InlineStyle from './InlineStyle';
 
 function BarLabel({

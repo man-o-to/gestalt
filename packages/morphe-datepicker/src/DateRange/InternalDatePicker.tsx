@@ -8,7 +8,7 @@ import {
   useState,
 } from 'react';
 import ReactDatePicker, { registerLocale } from 'react-datepicker';
-import { Icon, useDeviceType } from 'morphe';
+import { Icon, useDeviceType } from '@swipebox/morphe';
 import { Props } from '../DatePicker';
 import styles from '../DatePicker.css';
 

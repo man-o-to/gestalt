@@ -1,4 +1,4 @@
-import { Box, Dropdown, Link, PageHeader, Text } from 'morphe';
+import { Box, Dropdown, Link, PageHeader, Text } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

@@ -1,6 +1,6 @@
 import { useId, useRef, useState } from 'react';
-import { Box, Flex, Label, RadioGroup, Text } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { Box, Flex, Label, RadioGroup, Text } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const labelId = useId();

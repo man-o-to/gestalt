@@ -1,4 +1,4 @@
-import { Box, SearchGuide } from 'morphe';
+import { Box, SearchGuide } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

@@ -1,4 +1,4 @@
-import { AvatarGroup, Box } from 'morphe';
+import { AvatarGroup, Box } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

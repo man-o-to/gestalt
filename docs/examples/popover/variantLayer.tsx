@@ -13,7 +13,7 @@ import {
   TapArea,
   Text,
   TextArea,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 const images = [
   {

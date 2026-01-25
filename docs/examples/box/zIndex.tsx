@@ -1,4 +1,4 @@
-import { Box, CompositeZIndex, FixedZIndex, Sticky, Text } from 'morphe';
+import { Box, CompositeZIndex, FixedZIndex, Sticky, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const HEADER_ZINDEX = new FixedZIndex(100);

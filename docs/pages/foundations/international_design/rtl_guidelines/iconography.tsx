@@ -1,6 +1,6 @@
 import React from 'react';
 import cx from 'classnames';
-import { Box, Flex, Heading, Icon, Image, Mask, Table, Text } from 'morphe';
+import { Box, Flex, Heading, Icon, Image, Mask, Table, Text } from '@swipebox/morphe';
 import { DOCS_COPY_MAX_WIDTH_PX } from '../../../../docs-components/consts';
 import MainSection from '../../../../docs-components/MainSection';
 import Markdown from '../../../../docs-components/Markdown';

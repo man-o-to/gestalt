@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, Table, Text } from 'morphe';
+import { Box, Flex, Table, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [expandedRows, setExpandedRows] = useState(['row1']);

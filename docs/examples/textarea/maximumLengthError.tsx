@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, TextArea } from 'morphe';
+import { Box, Flex, TextArea } from '@swipebox/morphe';
 
 export default function TextAreaExample() {
   const [inputA, setInputA] = useState(

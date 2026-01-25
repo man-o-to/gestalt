@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Box, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
-import { DateRange } from 'morphe-datepicker';
+import { Box, ColorSchemeProvider, DesignTokensProvider } from '@swipebox/morphe';
+import { DateRange } from '@swipebox/morphe-datepicker';
 
 export default function Snapshot() {
   const [startDate, setStartDate] = useState<Date | null>(new Date('December 16, 2024 03:24:00'));

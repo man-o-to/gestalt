@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, CompositeZIndex, FixedZIndex, IconButton, Layer, Text } from 'morphe';
+import { Box, Button, CompositeZIndex, FixedZIndex, IconButton, Layer, Text } from '@swipebox/morphe';
 
 const HEADER_ZINDEX = new FixedZIndex(100);
 

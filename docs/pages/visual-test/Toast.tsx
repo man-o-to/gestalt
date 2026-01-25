@@ -1,4 +1,4 @@
-import { Image, Toast } from 'morphe';
+import { Image, Toast } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

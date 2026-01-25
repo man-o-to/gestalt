@@ -1,4 +1,4 @@
-import { Badge, Box, Column, Flex, Link, Table, Text } from 'morphe';
+import { Badge, Box, Column, Flex, Link, Table, Text } from '@swipebox/morphe';
 import componentData from '../../docs-components/data/components';
 import {
   COMPONENT_STATUS_MESSAGING,

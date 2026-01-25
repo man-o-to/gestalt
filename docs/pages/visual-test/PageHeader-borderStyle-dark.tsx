@@ -5,7 +5,7 @@ import {
   DesignTokensProvider,
   Dropdown,
   PageHeader,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

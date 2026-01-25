@@ -1,4 +1,4 @@
-import { Box, Checkbox, Label, Table, Text } from 'morphe';
+import { Box, Checkbox, Label, Table, Text } from '@swipebox/morphe';
 
 function HeaderRow({ id }: { id: string }) {
   return (

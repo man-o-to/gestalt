@@ -1,5 +1,5 @@
-import { FixedZIndex } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { FixedZIndex } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Example() {
   const data = [

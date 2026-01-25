@@ -1,5 +1,5 @@
 import { ReactNode } from 'react';
-import { ExperimentProvider } from 'morphe';
+import { ExperimentProvider } from '@swipebox/morphe';
 import { useAppContext } from '../appContext';
 
 /**

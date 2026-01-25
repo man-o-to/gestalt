@@ -1,5 +1,5 @@
 import { Fragment, useState } from 'react';
-import { Box, Button, CompositeZIndex, FixedZIndex, Layer, ModalAlert, Text } from 'morphe';
+import { Box, Button, CompositeZIndex, FixedZIndex, Layer, ModalAlert, Text } from '@swipebox/morphe';
 
 export default function AlertDialogAccessibilityExample() {
   const [showComponent, setShowComponent] = useState(true);

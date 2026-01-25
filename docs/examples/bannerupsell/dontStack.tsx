@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, Button, ButtonGroup, Divider, Flex, Icon } from 'morphe';
+import { BannerUpsell, Box, Button, ButtonGroup, Divider, Flex, Icon } from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -1,5 +1,5 @@
 import React from 'react';
-import { BannerCallout, Box, Flex } from 'morphe';
+import { BannerCallout, Box, Flex } from '@swipebox/morphe';
 
 export default function ResponsiveExample() {
   return (

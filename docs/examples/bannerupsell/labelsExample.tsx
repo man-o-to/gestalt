@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, Icon } from 'morphe';
+import { BannerUpsell, Box, Icon } from '@swipebox/morphe';
 
 export default function Example() {
   return (

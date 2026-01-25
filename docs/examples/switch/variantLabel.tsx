@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, Heading, Label, Switch, Text } from 'morphe';
+import { Flex, Heading, Label, Switch, Text } from '@swipebox/morphe';
 
 export default function SwitchExample() {
   const [switched1, setSwitched1] = useState(false);

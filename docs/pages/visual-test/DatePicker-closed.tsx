@@ -1,5 +1,5 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
-import { DatePicker } from 'morphe-datepicker';
+import { Box, ColorSchemeProvider, DesignTokensProvider } from '@swipebox/morphe';
+import { DatePicker } from '@swipebox/morphe-datepicker';
 
 export default function Snapshot() {
   return (

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { DefaultLabelProvider, Flex, TagData } from 'morphe';
+import { DefaultLabelProvider, Flex, TagData } from '@swipebox/morphe';
 
 export default function Example() {
   const [isSelected, setSelected] = useState(false);

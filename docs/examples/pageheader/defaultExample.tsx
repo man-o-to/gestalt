@@ -1,4 +1,4 @@
-import { Button, Datapoint, Dropdown, PageHeader } from 'morphe';
+import { Button, Datapoint, Dropdown, PageHeader } from '@swipebox/morphe';
 
 export default function PageHeaderExample() {
   return (

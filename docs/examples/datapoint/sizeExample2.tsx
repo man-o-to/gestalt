@@ -1,4 +1,4 @@
-import { Box, Datapoint } from 'morphe';
+import { Box, Datapoint } from '@swipebox/morphe';
 
 export default function Example() {
   return (

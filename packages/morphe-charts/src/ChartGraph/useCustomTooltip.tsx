@@ -1,5 +1,5 @@
 import { ReactNode, useCallback } from 'react';
-import { Box } from 'morphe';
+import { Box } from '@swipebox/morphe';
 
 export default function useCustomTooltip({
   isDarkMode,

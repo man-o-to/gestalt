@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, Flex, NumberField, Pulsar } from 'morphe';
+import { Box, Flex, NumberField, Pulsar } from '@swipebox/morphe';
 
 export default function Example() {
   const [sizePX, setSizePx] = useState<undefined | number>();

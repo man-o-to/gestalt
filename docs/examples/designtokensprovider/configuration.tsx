@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, SelectList, Text } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, Flex, SelectList, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [scheme, setScheme] = useState<'light' | 'dark' | 'userPreference'>('light');

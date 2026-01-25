@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, NumberField } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, NumberField } from '@swipebox/morphe';
 
 export default function Screenshot() {
   return (

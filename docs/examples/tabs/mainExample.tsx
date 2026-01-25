@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, Tabs } from 'morphe';
+import { Flex, Tabs } from '@swipebox/morphe';
 
 export default function Example() {
   const [activeIndex, setActiveIndex] = useState(0);

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ComboBox, Flex, Heading, Link, Text } from 'morphe';
+import { Box, ComboBox, Flex, Heading, Link, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const CATEGORIES = [

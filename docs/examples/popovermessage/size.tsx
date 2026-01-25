@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Flex, IconButton, PopoverMessage } from 'morphe';
+import { Box, Flex, IconButton, PopoverMessage } from '@swipebox/morphe';
 
 export default function Example() {
   const [openA, setOpenA] = useState(false);

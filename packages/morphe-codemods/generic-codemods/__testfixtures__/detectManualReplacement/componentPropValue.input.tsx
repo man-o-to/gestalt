@@ -1,6 +1,6 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import { Dropdown, Flex } from 'morphe';
+import { Dropdown, Flex } from '@swipebox/morphe';
 
 export default function TestComp() {
   return (

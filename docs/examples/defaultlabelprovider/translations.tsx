@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, ComboBox, DefaultLabelProvider, Flex, Heading } from 'morphe';
+import { Box, ComboBox, DefaultLabelProvider, Flex, Heading } from '@swipebox/morphe';
 
 const myI18nTranslator = (val: string) => val.toUpperCase();
 

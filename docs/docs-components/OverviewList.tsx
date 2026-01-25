@@ -3,7 +3,7 @@ import {
   TOKEN_COLOR_GRAY_ROBOFLOW_600,
   TOKEN_COLOR_GREEN_MATCHACADO_50,
   TOKEN_COLOR_TEAL_SPABATTICAL_700,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import { ComponentCategory, Platform, PlatformData } from './data/types';
 import IllustrationCard from './IllustrationCard';
 import IllustrationSection from './IllustrationSection';

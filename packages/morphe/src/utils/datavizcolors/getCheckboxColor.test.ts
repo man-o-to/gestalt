@@ -3,7 +3,7 @@ import {
   TOKEN_COLOR_BORDER_DEFAULT,
   TOKEN_COLOR_GRAY_ROBOFLOW_300,
   TOKEN_COLOR_TRANSPARENT,
-} from 'morphe-design-tokens';
+} from '@swipebox/morphe-design-tokens';
 import getCheckboxColor from './getCheckboxColor';
 import getDataVisualizationColor from './getDataVisualizationColor';
 

@@ -1,4 +1,4 @@
-import { AvatarGroupCluster, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from 'morphe';
+import { AvatarGroupCluster, Box, ColorSchemeProvider, DesignTokensProvider, Flex } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

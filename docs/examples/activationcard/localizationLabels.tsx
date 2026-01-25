@@ -1,4 +1,4 @@
-import { ActivationCard, Box, DefaultLabelProvider } from 'morphe';
+import { ActivationCard, Box, DefaultLabelProvider } from '@swipebox/morphe';
 
 export default function Example() {
   return (

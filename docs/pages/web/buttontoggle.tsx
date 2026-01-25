@@ -1,6 +1,6 @@
 import colorpicker from 'docs/examples/buttontoggle/colorpicker';
 import thumbnail from 'docs/examples/buttontoggle/thumbnail';
-import { ButtonToggle } from 'morphe';
+import { ButtonToggle } from '@swipebox/morphe';
 import AccessibilitySection from '../../docs-components/AccessibilitySection';
 import CombinationNew from '../../docs-components/CombinationNew';
 import docGen, { DocGen, DocType } from '../../docs-components/docgen';

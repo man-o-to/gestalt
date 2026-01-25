@@ -1,4 +1,4 @@
-import { AvatarGroupCluster, Flex } from 'morphe';
+import { AvatarGroupCluster, Flex } from '@swipebox/morphe';
 
 export default function Example() {
   return (

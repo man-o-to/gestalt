@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from 'morphe-design-tokens';
-import { Box } from 'morphe';
+import { TOKEN_COLOR_WHITE_MOCHIMALIST_0 } from '@swipebox/morphe-design-tokens';
+import { Box } from '@swipebox/morphe';
 
 export default function TestElement() {
   const colorToken = `${TOKEN_COLOR_WHITE_MOCHIMALIST_0}` + 'var(--color-white-mochimalist-0)';

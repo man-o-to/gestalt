@@ -1,4 +1,4 @@
-import { Box, IconButton } from 'morphe';
+import { Box, IconButton } from '@swipebox/morphe';
 
 export default function Example() {
   return (

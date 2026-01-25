@@ -1,4 +1,4 @@
-import { Flex, Heading, IconButton, Text, useDefaultLabel, useDeviceType } from 'morphe';
+import { Flex, Heading, IconButton, Text, useDefaultLabel, useDeviceType } from '@swipebox/morphe';
 
 type Props = {
   title: string;

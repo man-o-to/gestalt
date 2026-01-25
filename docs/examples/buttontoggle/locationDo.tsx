@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button, ButtonGroup, ButtonToggle, Flex, Toast } from 'morphe';
+import { Button, ButtonGroup, ButtonToggle, Flex, Toast } from '@swipebox/morphe';
 
 export default function Example() {
   const [filterPuppies, setFilterPuppies] = useState(true);

@@ -1,7 +1,7 @@
 import '../docs.css';
 // import css in the order rollut build them in the dist/
-import 'morphe/dist/morphe.css';
-import 'morphe-datepicker/dist/morphe-datepicker.css';
+import '@swipebox/morphe/dist/morphe.css';
+import '@swipebox/morphe-datepicker/dist/morphe-datepicker.css';
 import { promises as fs } from 'fs';
 import path from 'path';
 import { ReactNode, useState } from 'react';
@@ -10,7 +10,7 @@ import NextApp, { AppInitialProps } from 'next/app';
 import { useRouter } from 'next/router';
 import parser from 'ua-parser-js';
 import Cookies from 'universal-cookie';
-import { Box, DeviceTypeProvider } from 'morphe';
+import { Box, DeviceTypeProvider } from '@swipebox/morphe';
 import App from '../docs-components/App';
 import { DocsConfigProvider } from '../docs-components/contexts/DocsConfigProvider';
 import DocsDefaultLabelProvider from '../docs-components/contexts/DocsDefaultLabelProvider';

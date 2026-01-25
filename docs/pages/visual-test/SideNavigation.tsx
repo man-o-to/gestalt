@@ -1,4 +1,4 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider, SideNavigation } from 'morphe';
+import { Box, ColorSchemeProvider, DesignTokensProvider, SideNavigation } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

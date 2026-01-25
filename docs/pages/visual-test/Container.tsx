@@ -1,4 +1,4 @@
-import { Box, Container, Text } from 'morphe';
+import { Box, Container, Text } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

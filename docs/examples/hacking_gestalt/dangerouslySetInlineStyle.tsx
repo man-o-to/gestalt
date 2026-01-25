@@ -1,5 +1,5 @@
-import { Box, Flex } from 'morphe';
-import { TOKEN_COLOR_PINK_FLAMINGLOW_400 } from 'morphe-design-tokens';
+import { Box, Flex } from '@swipebox/morphe';
+import { TOKEN_COLOR_PINK_FLAMINGLOW_400 } from '@swipebox/morphe-design-tokens';
 
 export default function Example() {
   return (

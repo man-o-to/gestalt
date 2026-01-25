@@ -1,5 +1,5 @@
 import { Fragment, useRef, useState } from 'react';
-import { Box, Button, Flex, Popover, Text } from 'morphe';
+import { Box, Button, Flex, Popover, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [open, setOpen] = useState(false);

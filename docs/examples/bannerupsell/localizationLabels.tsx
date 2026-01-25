@@ -1,4 +1,4 @@
-import { BannerUpsell, Box, DefaultLabelProvider, Icon } from 'morphe';
+import { BannerUpsell, Box, DefaultLabelProvider, Icon } from '@swipebox/morphe';
 
 export default function Example() {
   return (

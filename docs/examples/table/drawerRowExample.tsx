@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BannerSlim, Box, Table, Text } from 'morphe';
+import { BannerSlim, Box, Table, Text } from '@swipebox/morphe';
 
 export default function Example() {
   const [showdrawer, setShowDrawer] = useState(true);

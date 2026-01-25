@@ -1,7 +1,7 @@
 import LZString from 'lz-string';
-import * as gestalt from 'morphe'; // eslint-disable-line import/no-namespace
-import * as gestaltChart from 'morphe-charts'; // eslint-disable-line import/no-namespace
-import * as gestaltDatepicker from 'morphe-datepicker'; // eslint-disable-line import/no-namespace
+import * as gestalt from '@swipebox/morphe'; // eslint-disable-line import/no-namespace
+import * as gestaltChart from '@swipebox/morphe-charts'; // eslint-disable-line import/no-namespace
+import * as gestaltDatepicker from '@swipebox/morphe-datepicker'; // eslint-disable-line import/no-namespace
 
 const compress = (object: {
   files: {
@@ -17,9 +17,9 @@ const compress = (object: {
     ['package.json']: {
       content: {
         dependencies: {
-          gestalt: string;
-          ['gestalt-charts']: string;
-          ['gestalt-datepicker']: string;
+          ['@swipebox/morphe']: string;
+          ['@swipebox/morphe-charts']: string;
+          ['@swipebox/morphe-datepicker']: string;
           react: string;
           ['react-dom']: string;
         };
@@ -75,16 +75,16 @@ const handleCodeSandbox = async ({ code, title }: { code: string; title: string 
   );
 
   const getPackagedComponents = () => {
-    const imports = [`import "../node_modules/gestalt/dist/gestalt.css"`];
+    const imports = [`import "../node_modules/@swipebox/morphe/dist/morphe.css"`];
     if (baseGestaltDatePickerComponents.length > 0) {
-      imports.push('import "../node_modules/gestalt-datepicker/dist/gestalt-datepicker.css";');
-      imports.push(`import { ${baseGestaltChartComponents.join(', ')} } from "gestalt-charts";`);
+      imports.push('import "../node_modules/@swipebox/morphe-datepicker/dist/morphe-datepicker.css";');
+      imports.push(`import { ${baseGestaltChartComponents.join(', ')} } from "@swipebox/morphe-charts";`);
       imports.push(
-        `import { ${baseGestaltDatePickerComponents.join(', ')} } from "gestalt-datepicker";`,
+        `import { ${baseGestaltDatePickerComponents.join(', ')} } from "@swipebox/morphe-datepicker";`,
       );
     }
     if (baseGestaltComponents.length > 0) {
-      imports.push(`import { ${baseGestaltComponents.join(', ')} } from "gestalt";`);
+      imports.push(`import { ${baseGestaltComponents.join(', ')} } from "@swipebox/morphe";`);
     }
 
     return imports.join('\n');
@@ -100,9 +100,9 @@ const handleCodeSandbox = async ({ code, title }: { code: string; title: string 
           dependencies: {
             react: 'latest',
             'react-dom': 'latest',
-            gestalt: 'latest',
-            'gestalt-charts': 'latest',
-            'gestalt-datepicker': 'latest',
+            '@swipebox/morphe': 'latest',
+            '@swipebox/morphe-charts': 'latest',
+            '@swipebox/morphe-datepicker': 'latest',
           },
           devDependencies: {
             'react-scripts': 'latest',

@@ -1,4 +1,4 @@
-import { Dropdown, IconButton, Image, PageHeader } from 'morphe';
+import { Dropdown, IconButton, Image, PageHeader } from '@swipebox/morphe';
 
 export default function IncludeProfilePictureExample() {
   return (

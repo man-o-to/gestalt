@@ -1,4 +1,4 @@
-import { Box, Flex, TapArea, Text } from 'morphe';
+import { Box, Flex, TapArea, Text } from '@swipebox/morphe';
 
 const descriptions = {
   'copy': 'Use the copy cursor to indicate an element is to be copied.',

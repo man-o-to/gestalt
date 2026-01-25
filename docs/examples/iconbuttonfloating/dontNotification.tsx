@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { Box, Flex, IconButtonFloating } from 'morphe';
+import { Box, Flex, IconButtonFloating } from '@swipebox/morphe';
 
 export default function Example() {
   const anchorRef = useRef<null | HTMLElement>(null);

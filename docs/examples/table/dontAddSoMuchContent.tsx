@@ -1,4 +1,4 @@
-import { Table, Text } from 'morphe';
+import { Table, Text } from '@swipebox/morphe';
 
 function HeaderRow() {
   return (

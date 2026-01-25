@@ -1,4 +1,4 @@
-import { Checkbox, Flex, HelpButton, Text } from 'morphe';
+import { Checkbox, Flex, HelpButton, Text } from '@swipebox/morphe';
 
 export default function Example() {
   return (

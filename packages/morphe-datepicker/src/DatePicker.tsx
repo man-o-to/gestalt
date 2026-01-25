@@ -16,7 +16,7 @@ import {
   useDefaultLabel,
   useDeviceType,
   useGlobalEventsHandler,
-} from 'morphe';
+} from '@swipebox/morphe';
 import InternalDatePicker from './DatePicker/InternalDatePicker';
 
 interface Indexable {

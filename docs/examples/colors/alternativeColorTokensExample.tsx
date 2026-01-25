@@ -8,7 +8,7 @@ import {
   SearchField,
   TapArea,
   Text,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function AlternativeColorTokensExample() {
   return (

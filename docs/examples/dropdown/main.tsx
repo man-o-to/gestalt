@@ -1,5 +1,5 @@
 import { ComponentProps, Fragment, useRef, useState } from 'react';
-import { Box, Button, CompositeZIndex, Dropdown, FixedZIndex } from 'morphe';
+import { Box, Button, CompositeZIndex, Dropdown, FixedZIndex } from '@swipebox/morphe';
 
 export default function CustomIconButtonPopoverExample() {
   const PAGE_HEADER_ZINDEX = new FixedZIndex(10);

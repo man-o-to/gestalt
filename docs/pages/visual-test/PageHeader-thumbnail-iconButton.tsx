@@ -1,4 +1,4 @@
-import { Box, Image, PageHeader } from 'morphe';
+import { Box, Image, PageHeader } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

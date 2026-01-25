@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Flex, Tag, TextField } from 'morphe';
+import { Box, Flex, Tag, TextField } from '@swipebox/morphe';
 
 type ChangeTagHandler = (arg1: {
   event: React.ChangeEvent<HTMLInputElement>;

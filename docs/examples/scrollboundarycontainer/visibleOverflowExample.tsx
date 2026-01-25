@@ -8,7 +8,7 @@ import {
   TapArea,
   Text,
   Tooltip,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Example() {
   const [content, setContent] = useState<string | null | undefined>(null);

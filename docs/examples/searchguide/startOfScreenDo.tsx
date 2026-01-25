@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Flex, SearchField, SearchGuide } from 'morphe';
+import { Flex, SearchField, SearchGuide } from '@swipebox/morphe';
 
 export default function Example() {
   const [searchValue, setSearchValue] = useState('');

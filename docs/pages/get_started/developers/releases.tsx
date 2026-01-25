@@ -92,12 +92,12 @@ Codemod to **RENAME** Gestalt **components**
 
 Example: transforms first code (top) into second code (bottom)
 ~~~js
-import { Flyout } from 'morphe'
+import { Flyout } from '@swipebox/morphe'
 
 <Flyout />
 ~~~
  ~~~js
-import { Popover } from 'morphe'
+import { Popover } from '@swipebox/morphe'
 
 <Popover />
 ~~~
@@ -132,24 +132,24 @@ Codemod to **MODIFY (REPLACE or REMOVE)** Gestalt component **props**.
 
 Example (REPLACE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box size="" />
 ~~~
  ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box renamedSize="" />
 ~~~
 
 Example (REMOVE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box size="" />
 ~~~
  ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box />
 ~~~
@@ -204,36 +204,36 @@ Codemod to **MODIFY (REPLACE, ADD, or REMOVE)** **prop-value combinations** in G
 
 Example (REPLACE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box color="red" />
 ~~~
  ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box variant="error" />
 ~~~
 
 Example (ADD): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box />
 ~~~
  ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box variant="error"/>
 ~~~
 
 Example (REMOVE): transforms first code (top) into second code (bottom)
 ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box color="red"   />
 ~~~
  ~~~js
-import { Box } from 'morphe'
+import { Box } from '@swipebox/morphe'
 
 <Box />
 ~~~
@@ -314,12 +314,12 @@ Codemod to **DETECT COMPLEX MANUAL CHANGES** of components, props, and prop-valu
 Example: throws an error when detects that the arguments matching in code (top) so that engingeers can manually refactor the code.
 
 ~~~js
-import { Icon } from 'morphe'
+import { Icon } from '@swipebox/morphe'
 
 <Icon icon="warning" />
 ~~~
  ~~~js
-import { Status } from 'morphe'
+import { Status } from '@swipebox/morphe'
 
 <Status icon="warning" size="sm" />
 ~~~

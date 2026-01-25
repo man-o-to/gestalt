@@ -1,4 +1,4 @@
-import { Accordion, Box, Table, Text } from 'morphe';
+import { Accordion, Box, Table, Text } from '@swipebox/morphe';
 import componentData from './data/components';
 import {
   COMPONENT_A11Y_STATUS_MESSAGING,

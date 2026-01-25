@@ -1,4 +1,4 @@
-import { Avatar, Box, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
+import { Avatar, Box, ColorSchemeProvider, DesignTokensProvider } from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

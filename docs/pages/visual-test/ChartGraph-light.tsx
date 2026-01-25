@@ -1,5 +1,5 @@
-import { Box, ColorSchemeProvider, DesignTokensProvider } from 'morphe';
-import { ChartGraph } from 'morphe-charts';
+import { Box, ColorSchemeProvider, DesignTokensProvider } from '@swipebox/morphe';
+import { ChartGraph } from '@swipebox/morphe-charts';
 
 export default function Snapshot() {
   return (

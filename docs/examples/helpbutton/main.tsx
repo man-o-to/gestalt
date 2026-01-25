@@ -1,4 +1,4 @@
-import { Flex, HelpButton } from 'morphe';
+import { Flex, HelpButton } from '@swipebox/morphe';
 
 export default function Example() {
   return (

@@ -8,7 +8,7 @@ import {
   Link,
   Text,
   WashAnimated,
-} from 'morphe';
+} from '@swipebox/morphe';
 
 export default function Snapshot() {
   return (

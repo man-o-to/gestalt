@@ -11,7 +11,7 @@ import {
   useState,
 } from 'react';
 import classnames from 'classnames';
-import { TOKEN_SPACE_100 } from 'morphe-design-tokens';
+import { TOKEN_SPACE_100 } from '@swipebox/morphe-design-tokens';
 import styles from './TagArea.css';
 import Box from '../Box';
 import boxStyles from '../Box.css';

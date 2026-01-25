@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { Icon as RenamedIcon } from 'morphe';
+import { Icon as RenamedIcon } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

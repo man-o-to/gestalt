@@ -1,4 +1,4 @@
-import { Box, Flex, Image } from 'morphe';
+import { Box, Flex, Image } from '@swipebox/morphe';
 
 export default function InvalidElevationExample() {
   return (

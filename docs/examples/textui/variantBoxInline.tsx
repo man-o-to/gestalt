@@ -1,4 +1,4 @@
-import { Box, Flex, TextUI } from 'morphe';
+import { Box, Flex, TextUI } from '@swipebox/morphe';
 
 export default function Example() {
   return (

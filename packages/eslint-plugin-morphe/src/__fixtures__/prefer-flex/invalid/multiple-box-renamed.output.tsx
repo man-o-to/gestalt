@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { Fragment } from 'react';
-import { Box as GestaltBox, Flex as GestaltFlex } from 'morphe';
+import { Box as GestaltBox, Flex as GestaltFlex } from '@swipebox/morphe';
 
 export default function TestElement() {
   return (

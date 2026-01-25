@@ -37,8 +37,8 @@ import {
   zhCN,
   zhTW,
 } from 'date-fns/locale';
-import { BannerSlim, Flex, SelectList } from 'morphe';
-import { DateField } from 'morphe-datepicker';
+import { BannerSlim, Flex, SelectList } from '@swipebox/morphe';
+import { DateField } from '@swipebox/morphe-datepicker';
 import docGen, { DocGen } from '../../docs-components/docgen';
 import GeneratedPropTable from '../../docs-components/GeneratedPropTable';
 import InternalDocumentationSection from '../../docs-components/InternalDocumentationSection';
@@ -136,7 +136,7 @@ The following locale examples show the different locale format variants.
 Note that locale data from date-fns is external to gestalt-datepicker, it's not an internal dependency. Add date-fns to your app's dependencies.
 
 ~~~jsx
-import { DateField } from 'morphe-datepicker';
+import { DateField } from '@swipebox/morphe-datepicker';
 import { it } from 'date-fns/locale';
 <DateField localeData={it}/>
 ~~~

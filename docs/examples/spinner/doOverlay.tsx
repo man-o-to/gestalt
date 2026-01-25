@@ -1,5 +1,5 @@
 import { Fragment, ReactNode } from 'react';
-import { Box, Flex, Spinner, Table, Text } from 'morphe';
+import { Box, Flex, Spinner, Table, Text } from '@swipebox/morphe';
 
 function DataTable() {
   return (

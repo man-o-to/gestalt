@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Box, RadioGroup } from 'morphe';
+import { Box, RadioGroup } from '@swipebox/morphe';
 
 export default function RadioButtonBadgeExample() {
   const [option, setOption] = useState('');

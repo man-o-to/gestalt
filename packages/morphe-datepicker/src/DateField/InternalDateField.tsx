@@ -11,7 +11,7 @@ import * as locales from '@mui/x-date-pickers/locales';
 import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider';
 import classnames from 'classnames';
 import { Locale } from 'date-fns/locale';
-import { Box, Flex, Pog, Status, TapArea, Text } from 'morphe';
+import { Box, Flex, Pog, Status, TapArea, Text } from '@swipebox/morphe';
 import styles from './DateField.css';
 
 // We need this map to provide full locale coverage because @mui/x-date-pickers/locales doesn't have all supported locales

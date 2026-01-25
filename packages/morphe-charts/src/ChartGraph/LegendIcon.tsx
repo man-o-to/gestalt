@@ -1,6 +1,6 @@
-import { useColorScheme } from 'morphe';
-import darkColorDesignTokens from 'morphe-design-tokens/dist/json/classic/variables-dark.json';
-import lightColorDesignTokens from 'morphe-design-tokens/dist/json/classic/variables-light.json';
+import { useColorScheme } from '@swipebox/morphe';
+import darkColorDesignTokens from '@swipebox/morphe-design-tokens/dist/json/classic/variables-dark.json';
+import lightColorDesignTokens from '@swipebox/morphe-design-tokens/dist/json/classic/variables-light.json';
 import { useChartContext } from './ChartGraphContext';
 import { GraphPoint } from './renderGraphPoint';
 import { DataVisualizationColors } from './types';

@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Box, Flex, Image, Popover, SearchGuide } from 'morphe';
+import { Box, Flex, Image, Popover, SearchGuide } from '@swipebox/morphe';
 
 export default function Example() {
   const vintageRef = useRef(null);

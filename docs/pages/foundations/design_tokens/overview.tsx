@@ -1,5 +1,5 @@
-import dataVizTokens from 'morphe-design-tokens/dist/js/classic/data-viz-tokens';
-import classicTokens from 'morphe-design-tokens/dist/js/classic/tokens';
+import dataVizTokens from '@swipebox/morphe-design-tokens/dist/js/classic/data-viz-tokens';
+import classicTokens from '@swipebox/morphe-design-tokens/dist/js/classic/tokens';
 import MainSection from '../../../docs-components/MainSection';
 import Page from '../../../docs-components/Page';
 import PageHeader from '../../../docs-components/PageHeader';
