@@ -2,8 +2,8 @@
   "name": "morphe-charts",
   "version": "177.0.13",
   "license": "Apache-2.0",
-  "homepage": "https://gestalt.pinterest.systems/",
-  "description": "A React UI chart component which enforces Pinterest's design language",
+  "homepage": "https://github.com/man-o-to/morphe",
+  "description": "A React UI chart component for Swipebox (forked from Pinterest's Gestalt)",
   "main": "dist/morphe-charts.js",
   "types": "dist/index.d.ts",
   "jsnext:main": "dist/morphe-charts.es.js",
@@ -33,12 +33,13 @@
   "keywords": [
     "chart",
     "design system",
-    "pinterest",
+    "morphe",
+    "swipebox",
     "react",
     "ui library"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/pinterest/gestalt"
+    "url": "https://github.com/man-o-to/morphe"
   }
 }

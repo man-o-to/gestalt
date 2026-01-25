@@ -2,8 +2,8 @@
   "name": "morphe-design-tokens",
   "version": "177.0.13",
   "license": "Apache-2.0",
-  "homepage": "https://gestalt.pinterest.systems/",
-  "description": "Design tokens style dictionary for Gestalt",
+  "homepage": "https://github.com/man-o-to/morphe",
+  "description": "Design tokens style dictionary for Morphe (forked from Pinterest's Gestalt)",
   "main": "dist/js/classic/constants.js",
   "jsnext:main": "dist/js/classic/constants.es.js",
   "types": "dist/js/classic/constants.es.d.ts",
@@ -43,11 +43,11 @@
     "design system",
     "design tokens",
     "morphe",
-    "pinterest",
+    "swipebox",
     "ui library"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/pinterest/gestalt"
+    "url": "https://github.com/man-o-to/morphe"
   }
 }

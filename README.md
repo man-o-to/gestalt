@@ -1,8 +1,17 @@
-# [Gestalt](https://gestalt.pinterest.systems/) &middot; [![NPM Version](https://img.shields.io/npm/v/gestalt.svg)](https://www.npmjs.com/package/gestalt) [![License](https://img.shields.io/npm/l/gestalt?style=flat)](https://github.com/pinterest/gestalt/blob/master/LICENSE)
+# Morphe &middot; [![NPM Version](https://img.shields.io/npm/v/morphe.svg)](https://www.npmjs.com/package/morphe) [![License](https://img.shields.io/npm/l/morphe?style=flat)](https://github.com/man-o-to/morphe/blob/master/LICENSE)
 
-Gestalt is Pinterest’s design system. Our system includes a React component library with comprehensive guidelines, best practices, tools, and resources to support designers and engineers delivering a high-quality product.
+Morphe is a React component library design system built for [Swipebox](https://github.com/man-o-to). This project is a fork of [Pinterest's Gestalt](https://github.com/pinterest/gestalt) design system, customized and maintained for Swipebox's specific needs.
 
-[Visit the official Gestalt Documentation](https://gestalt.pinterest.systems/)
+## About This Fork
+
+Morphe is based on Pinterest's excellent Gestalt design system but has been renamed and customized for use in Swipebox. We maintain this fork to:
+
+- Customize design tokens and branding for Swipebox
+- Add Swipebox-specific components and features
+- Control our dependency versioning independently
+- Iterate quickly on our product needs
+
+**Credit**: This design system is built on the foundation of [Gestalt](https://gestalt.pinterest.systems/), Pinterest's open-source design system. We're grateful to the Gestalt team for their excellent work.
 
 ## Installation
 
@@ -24,7 +33,7 @@ yarn add morphe-datepicker
 
 ## Usage
 
-Gestalt exports each component as ES6 modules and a single, precompiled CSS file:
+Morphe exports each component as ES6 modules and a single, precompiled CSS file:
 
 ```js
 import { Text } from 'morphe';
@@ -32,11 +41,11 @@ import 'morphe/dist/morphe.css';
 import 'morphe/dist/morphe-datepicker.css';
 ```
 
-That syntax is Webpack specific (and will work with Create React App), but you can use Gestalt anywhere that supports ES6 module bundling and global CSS.
+That syntax is Webpack specific (and will work with Create React App), but you can use Morphe anywhere that supports ES6 module bundling and global CSS.
 
 ## Development
 
-Gestalt is a [multi-project monorepo](https://yarnpkg.com/lang/en/docs/workspaces/). The docs and components are all organized as separate packages that share similar tooling.
+Morphe is a [multi-project monorepo](https://yarnpkg.com/lang/en/docs/workspaces/). The docs and components are all organized as separate packages that share similar tooling.
 
 Install project dependencies and run tests:
 
@@ -45,21 +54,21 @@ yarn
 yarn test
 ```
 
-Build and watch Gestalt & run the docs server:
+Build and watch Morphe & run the docs server:
 
 ```bash
 yarn start
 ```
 
-Visit [http://localhost:8888/](http://localhost:8888) and click on a component to view the docs.
+Visit [http://localhost:3000/](http://localhost:3000) and click on a component to view the docs.
 
 ## Codemods
 
-When a release will cause breaking changes — in usage or in typing — we provide a codemod to ease the upgrade process. Codemods are organized by release in `/packages/gestalt-codemods`.
+When a release will cause breaking changes — in usage or in typing — we provide a codemod to ease the upgrade process. Codemods are organized by release in `/packages/morphe-codemods`.
 
 ### Codemod Usage
 
-Clone the Gestalt repo locally if you haven't already. Run the relevant codemod(s) in the relevant directory of your repo (not the Gestalt repo): anywhere the component to be updated is used. Example usage for a codebase using TypeScript:
+Clone the Morphe repo locally if you haven't already. Run the relevant codemod(s) in the relevant directory of your repo (not the Morphe repo): anywhere the component to be updated is used. Example usage for a codebase using TypeScript:
 
 ```bash
 yarn codemod --parser=tsx -t={relative/path/to/codemod} relative/path/to/your/code.tsx
@@ -69,7 +78,7 @@ For a dry run to see what the changes will be, add the `-d` (dry run) and `-p` (
 
 ## Releasing
 
-Every commit to master performs a release. As a reviewer, ensure the correct label is attached to every PR. Please follow [semantic versioning](https://semver.org/).
+Every commit to master performs a release. Please follow [semantic versioning](https://semver.org/).
 
 - `patch release`: documentation updates / spelling mistakes in code / internal scripts
 - `minor release`: add component / add component props / API change with codemod
@@ -77,18 +86,16 @@ Every commit to master performs a release. As a reviewer, ensure the correct lab
 
 Example PR title: `Avatar: Add outline prop`
 
-## Typescript Support
+## TypeScript Support
 
-Gestalt officiallty supports and maintains Typescript declarations files.
+Morphe officially supports and maintains TypeScript declaration files.
 
-### Issues
+## License
 
-Gestalt is Pinterest's open-sourced design system. However, Gestalt's web component library is almost exclusively developed by a 5 engineer team within Pinterest, and our primary customers are Pinterest engineers who use Gestalt. The team’s priority is the needs of our internal Pinterest customers.
+This project maintains the same Apache 2.0 license as the original Gestalt project.
 
-We do not have resources to work on features or issues requested only by external developers. We also handle a very large amount of internal support requests, so we do not have the resources to respond to external Github issues.
+## Contributing
 
-Pinterest is staying open source, as it's a great resource for the design and engineering community, but we don't provide support to external developers. If you need to get in touch, send us an [email](mailto:designsystems@pinterest.com?subject=Github%20Request%3A).
+This is a private design system for Swipebox. We don't currently accept external contributions, but we appreciate your interest!
 
-### Troubleshooting
-
-Take a look at our [FAQ](https://gestalt.pinterest.systems/get_started/faq) section if you run into any development problems.
+For questions or issues, please open a GitHub issue.

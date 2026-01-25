@@ -2,8 +2,8 @@
   "name": "eslint-plugin-morphe",
   "version": "177.0.13",
   "license": "Apache-2.0",
-  "homepage": "https://gestalt.pinterest.systems/",
-  "description": "ESLint rules for Pinterest's design language Gestalt",
+  "homepage": "https://github.com/man-o-to/morphe",
+  "description": "ESLint rules for Morphe design system (forked from Pinterest's Gestalt)",
   "main": "dist/eslint-plugin-morphe.js",
   "jsnext:main": "dist/eslint-plugin-morphe.es.js",
   "module": "dist/eslint-plugin-morphe.es.js",
@@ -14,8 +14,12 @@
     "eslint",
     "eslint plugin",
     "morphe",
-    "pinterest"
+    "swipebox"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/man-o-to/morphe"
+  },
   "dependencies": {},
   "scripts": {
     "build": "rollup -c rollup.config.js",
