@@ -1,5 +1,5 @@
 {
-  "name": "morphe-charts",
+  "name": "@swipebox/morphe-charts",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://github.com/man-o-to/morphe",
@@ -16,7 +16,7 @@
     "recharts": "2.13.0"
   },
   "peerDependencies": {
-    "morphe": ">0.0.0",
+    "@swipebox/morphe": ">0.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0"
   },

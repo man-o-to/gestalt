@@ -1,5 +1,5 @@
 {
-  "name": "morphe",
+  "name": "@swipebox/morphe",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://github.com/man-o-to/morphe",
@@ -16,7 +16,7 @@
   "dependencies": {
     "@floating-ui/react": "^0.25.4",
     "classnames": "^2.2.6",
-    "morphe-design-tokens": ">0.0.0"
+    "@swipebox/morphe-design-tokens": ">0.0.0"
   },
   "peerDependencies": {
     "react": "^19.0.0",

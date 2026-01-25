@@ -1,5 +1,5 @@
 {
-  "name": "eslint-plugin-morphe",
+  "name": "@swipebox/eslint-plugin-morphe",
   "version": "177.0.13",
   "license": "Apache-2.0",
   "homepage": "https://github.com/man-o-to/morphe",
