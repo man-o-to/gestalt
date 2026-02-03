@@ -16,7 +16,7 @@ type Props = {
     /**
      * Forces a theme. It allows applying a theme on delimited sections. It should be accompanied of a root selector.
      */
-    forceTheme?: 'classic' | 'visualrefresh' | 'calico01';
+    forceTheme?: 'classic' | 'visualrefresh' | 'calico01' | 'hybrid';
     /**
      * Forces a theme. It allows applying a theme on delimited sections. It should be accompanied of forceTheme.
      */

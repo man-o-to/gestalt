@@ -54,7 +54,7 @@ type Props = {
  */
 declare function IconCompact({ accessibilityLabel, color, dangerouslySetSvgPath, dataTestId, icon, inline, size, }: Props): import("react/jsx-runtime").JSX.Element;
 declare namespace IconCompact {
-    var icons: readonly ("compact-add" | "compact-angled-pin" | "compact-arrow-up-right" | "compact-cancel" | "compact-check" | "compact-check-circle-fill" | "compact-chevron-down" | "compact-chevron-left" | "compact-chevron-right" | "compact-chevron-up" | "compact-dash" | "compact-ellipsis" | "compact-info-circle-fill" | "compact-lock" | "compact-maximize" | "compact-mute" | "compact-sound" | "compact-sound-slash" | "compact-sparkle" | "compact-workflow-status-canceled" | "compact-workflow-status-halted" | "compact-workflow-status-in-progress" | "compact-workflow-status-problem" | "compact-workflow-status-unstarted" | "compact-workflow-status-warning")[];
+    var icons: readonly ("compact-workflow-status-problem" | "compact-add" | "compact-angled-pin" | "compact-arrow-up-right" | "compact-cancel" | "compact-check" | "compact-check-circle-fill" | "compact-chevron-down" | "compact-chevron-left" | "compact-chevron-right" | "compact-chevron-up" | "compact-dash" | "compact-ellipsis" | "compact-info-circle-fill" | "compact-lock" | "compact-maximize" | "compact-mute" | "compact-sound" | "compact-sound-slash" | "compact-sparkle" | "compact-workflow-status-canceled" | "compact-workflow-status-halted" | "compact-workflow-status-in-progress" | "compact-workflow-status-unstarted" | "compact-workflow-status-warning")[];
     var displayName: string;
 }
 export default IconCompact;

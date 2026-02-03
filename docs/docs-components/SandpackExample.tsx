@@ -261,7 +261,7 @@ export default function SandpackExample({
             <StrictMode>
               <ExperimentProvider value={${JSON.stringify(experimentsObj)}}>
                 <ColorSchemeProvider colorScheme="${exampleColorScheme}">
-                  <DesignTokensProvider>
+                  <DesignTokensProvider forceTheme="hybrid">
                     <Box color="default" height="100%" width="100%">
                       <App />
                     </Box>

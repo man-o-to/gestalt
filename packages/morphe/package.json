@@ -1,6 +1,6 @@
 {
   "name": "@swipebox/morphe",
-  "version": "177.0.13",
+  "version": "177.0.14",
   "license": "Apache-2.0",
   "homepage": "https://github.com/man-o-to/morphe",
   "description": "A set of React UI components for Swipebox (forked from Pinterest's Gestalt)",

@@ -4,4 +4,4 @@ export default function wrapWithComponent<P>({ element, Component, props, index,
     Component: ComponentType<P>;
     props: P;
     index: number;
-}): string | number | boolean | Iterable<ReactNode> | import("react/jsx-runtime").JSX.Element | null;
+}): string | number | boolean | import("react/jsx-runtime").JSX.Element | Iterable<ReactNode> | null;

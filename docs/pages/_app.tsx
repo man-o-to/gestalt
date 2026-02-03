@@ -60,10 +60,10 @@ function GestaltApp(
 }
 
 async function localFiles() {
-  const gestaltBuildDirectory = path.join(process.cwd(), '..', 'packages', 'gestalt', 'dist');
+  const morpheBuildDirectory = path.join(process.cwd(), '..', 'packages', 'morphe', 'dist');
   const [css, js] = await Promise.all([
-    fs.readFile(path.join(gestaltBuildDirectory, 'gestalt.css'), 'utf8'),
-    fs.readFile(path.join(gestaltBuildDirectory, 'gestalt.js'), 'utf8'),
+    fs.readFile(path.join(morpheBuildDirectory, 'morphe.css'), 'utf8'),
+    fs.readFile(path.join(morpheBuildDirectory, 'morphe.js'), 'utf8'),
   ]);
   return { css, js };
 }

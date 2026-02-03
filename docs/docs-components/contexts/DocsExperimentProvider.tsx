@@ -33,9 +33,8 @@ function buildExperimentsObj(experiments: ReadonlyArray<string>) {
 export function useDocsExperiments(): Record<string, Experiment> {
   const { experiments } = useAppContext();
 
-  return buildExperimentsObj(
-    !experiments ? [] : enabledExperiments[experiments as ExperimentKey] ?? [],
-  );
+  // Always enable VR01 experiment for size-aware roundness
+  return buildExperimentsObj(enabledExperiments.VR01Tokens);
 }
 
 type Props = {

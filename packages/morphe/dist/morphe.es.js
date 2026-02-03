@@ -2408,8 +2408,8 @@ function useInExperiment({ webExperimentName, mwebExperimentName, }) {
     return inExperiment;
 }
 
-function useTapScaleAnimation$1() {
-    const isInVR01Experiment = useInExperiment({
+function useExperimentalTheme() {
+    useInExperiment({
         webExperimentName: 'web_gestalt_visualrefresh',
         mwebExperimentName: 'web_gestalt_visualrefresh',
     });
@@ -2417,9 +2417,12 @@ function useTapScaleAnimation$1() {
         webExperimentName: 'web_gestalt_calico01',
         mwebExperimentName: 'web_gestalt_calico01',
     });
+    // VR01 (hybrid theme with size-aware roundness) is now the default
+    // Only disable it if CA01 is explicitly enabled
+    const vr01Enabled = isInCA1Experiment ? false : true;
     return {
-        MAIN: isInVR01Experiment || isInCA1Experiment,
-        VR01: isInVR01Experiment,
+        MAIN: vr01Enabled || isInCA1Experiment,
+        VR01: vr01Enabled,
         CA01: isInCA1Experiment,
     };
 }
@@ -2436,7 +2439,7 @@ const TapAreaWithForwardRef = forwardRef(function TapArea({ accessibilityLabel, 
     // that renders <TapArea ref={inputRef} /> to call inputRef.current.focus()
     // @ts-expect-error - TS2322 - Type 'HTMLDivElement | null' is not assignable to type 'HTMLDivElement'.
     useImperativeHandle(ref, () => innerRef.current);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { isFocusVisible } = useFocusVisible();
     const { compressStyle, isTapping, handleBlur, handleMouseDown, handleMouseUp, handleTouchStart, handleTouchMove, handleTouchCancel, handleTouchEnd, } = useTapFeedback({
         height: (_a = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _a === void 0 ? void 0 : _a.clientHeight,
@@ -2537,7 +2540,7 @@ function isNotNullish$3(val) {
  */
 const TextUIWithForwardRef = forwardRef(function Text({ align = 'start', children, color = 'default', dataTestId, inline = false, italic = false, lineClamp, overflow = 'breakWord', size = 'md', title, id, }, ref) {
     const colorClass = semanticColors.includes(color) && stylesText[color];
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const getWordBreakStyle = () => {
         if (overflow === 'breakAll') {
             return typographyStyle.breakAll;
@@ -6146,7 +6149,7 @@ function isNotNullish$2(val) {
  */
 const TextWithForwardRef = forwardRef(function Text({ align = 'start', children, color = 'default', dataTestId, id, inline = false, italic = false, lineClamp, overflow = 'breakWord', size = '300', title, underline = false, weight = 'normal', }, ref) {
     const colorClass = semanticColors.includes(color) && stylesText[color];
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const getWordBreakStyle = () => {
         if (overflow === 'breakAll') {
             return typographyStyle.breakAll;
@@ -6231,7 +6234,7 @@ function InternalTooltip({ accessibilityLabel, children, dataTestId, disabled, l
     const childRef = useRef(null);
     const { current: anchor } = childRef;
     const mouseLeaveDelay = link ? TIMEOUT : 0;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     useEffect(() => {
         if (disabled === true) {
             dispatch({ type: 'hoverOutIcon', disabled });
@@ -6328,7 +6331,7 @@ const useInteractiveStates = () => {
  *
  */
 function Badge({ dataTestId, position = 'middle', text, type = 'info', tooltip, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const dataTestIdIcon = dataTestId && `${dataTestId}-icon`;
     const dataTestIdText = dataTestId && `${dataTestId}-text`;
     const dataTestIdTooltip = dataTestId && `${dataTestId}-tooltip`;
@@ -6642,7 +6645,7 @@ var styles$W = {"divider":"DJ9 kVc uNu Pw5 e43","borderColor":"Gmk LJB","VRborde
  */
 // eslint-disable-next-line no-empty-pattern
 function Divider({}) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx("hr", { className: classnames(styles$W.divider, theme.MAIN ? styles$W.VRborderColor : styles$W.borderColor) }));
 }
 Divider.displayName = 'Divider';
@@ -6746,7 +6749,7 @@ const InternalLinkWithForwardRef = forwardRef(function Link({ accessibilityCurre
         height: (_a = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _a === void 0 ? void 0 : _a.clientHeight,
         width: (_b = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _b === void 0 ? void 0 : _b.clientWidth,
     });
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { isFocusVisible } = useFocusVisible();
     const isTapArea = wrappedComponent === 'tapArea';
     const isButton = wrappedComponent === 'button';
@@ -6920,7 +6923,7 @@ const ButtonLinkWithForwardRef = forwardRef(function ButtonLink({ accessibilityL
     // that renders <ButtonLink ref={inputRef} /> to call inputRef.current.focus()
     // @ts-expect-error - TS2322 - Type 'HTMLAnchorElement | null' is not assignable to type 'HTMLAnchorElement'.
     useImperativeHandle(ref, () => innerRef.current);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { accessibilityNewTabLabel } = useDefaultLabelContext('Link');
     const { colorSchemeName } = useColorScheme();
     // We need to make a few exceptions for accessibility reasons in darkMode for red buttons
@@ -6952,7 +6955,7 @@ ButtonLinkWithForwardRef.displayName = 'ButtonLink';
 var styles$R = {"pog":"SPw _O1 KS5 mQ8","rounding0":"Tti","rounding100":"qdx","rounding200":"hrh","rounding300":"ufJ","rounding400":"AAn","rounding500":"smj","roundingCircle":"K1k","disabledSelected":"G4l","selected":"cLA","focused":"JEu i__imported_accessibilityOutlineFocus_3","vrFocused":"bP7","lightOuterFocus":"Lmt","inverseOuterFocus":"Fqo","transparentInnerFocus":"t4x","darkInnerFocus":"Dp5","semitransparent":"wXM","red":"WqF","hovered":"jEe","active":"goL","disabled":"Owy","lightGray":"Wqj","transparent":"uPZ","transparentDarkBackground":"M5w","washLight":"eBH","white":"U7n","transparentDarkGray":"fT7","gray":"iHp","elevation":"sZj"};
 
 function InternalPog({ accessibilityLabel = '', active = false, bgColor = 'transparent', focusColor = 'lightBackground', dangerouslySetSvgPath, disabled, focused = false, hovered = false, icon, iconColor, padding, rounding, selected = false, size = 'md', }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const SIZE_NAME_TO_PADDING_PIXEL = theme.MAIN
         ? {
             xs: 6,
@@ -7074,7 +7077,7 @@ const InternalIconButtonWithForwardRef$1 = forwardRef(function IconButton({ acce
     // that renders <IconButton ref={inputRef} /> to call inputRef.current.focus()
     // @ts-expect-error - TS2322 - Type 'HTMLButtonElement | null' is not assignable to type 'HTMLButtonElement'.
     useImperativeHandle(ref, () => innerRef.current);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { compressStyle, isTapping, handleBlur, handleMouseDown, handleMouseUp, handleTouchStart, handleTouchMove, handleTouchCancel, handleTouchEnd, } = useTapFeedback({
         height: (_a = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _a === void 0 ? void 0 : _a.clientHeight,
         width: (_b = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _b === void 0 ? void 0 : _b.clientWidth,
@@ -7377,7 +7380,7 @@ var styles$Q = {"overlay":"G9U","translateX10":"CKy"};
 
 const ICON_SIZE_RATIO = (20 / 48) * 100; // For pixel perfect icon button, we use the icon (20px) to parent container (48px) size ratio
 function ResponsiveFitSizeBox({ color, content, children, isCollaboratorCount, isHovered, isPressed, outline, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { colorSchemeName } = useColorScheme();
     const isDarkMode = colorSchemeName === 'darkMode';
     const avatarBackgroundColor = content === 'icon' || isCollaboratorCount
@@ -7400,7 +7403,7 @@ function ResponsiveFitSizeBox({ color, content, children, isCollaboratorCount, i
             display: "flex", justifyContent: "center", left: true, position: "absolute", right: true, top: true, children: children }) }));
 }
 function AvatarFoundation({ color, children, fontSize, isCollaboratorCount, isHovered, isPressed, outline = false, textAnchor = 'middle', title, translate, content = 'text', }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { colorSchemeName } = useColorScheme();
     const isDarkMode = colorSchemeName === 'darkMode';
     return (jsxs(ResponsiveFitSizeBox, { color: color, content: content, isCollaboratorCount: isCollaboratorCount, isHovered: isHovered, isPressed: isPressed, outline: outline, children: [content === 'text' ? (jsxs("svg", { preserveAspectRatio: "xMidYMid meet", version: "1.1", viewBox: theme.MAIN ? '-25 -25 50 50' : '-50 -50 100 100', width: "100%", xmlns: "http://www.w3.org/2000/svg", children: [title ? jsx("title", { children: title }) : null, jsx("text", { className: classnames(translate && styles$Q[translate], // if addCollaborator button is present, translateX moves numbers closer to the edge
@@ -7541,7 +7544,7 @@ const verifiedIconSizes = {
     fit: 14,
 };
 function InternalAvatar(props) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { accessibilityLabel, color, isHovered, isPressed, name, outline, size = 'fit', src, verified, } = props;
     const [isImageLoaded, setIsImageLoaded] = useState(true);
     const handleImageError = () => setIsImageLoaded(false);
@@ -7736,7 +7739,7 @@ const MAX_COLLABORATOR_AVATARS = 3;
  */
 const AvatarGroupWithForwardRef = forwardRef(function AvatarGroup(props, ref) {
     var _a;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { accessibilityLabel, accessibilityControls, accessibilityExpanded, accessibilityHaspopup, addCollaborators, collaborators, href, onClick, role, size = 'fit', } = props;
     const isDisplayOnly = !role;
     const isXS = size === 'xs';
@@ -7937,7 +7940,7 @@ const InternalIconButtonWithForwardRef = forwardRef(function IconButton({ access
     // that renders <IconButton ref={inputRef} /> to call inputRef.current.focus()
     // @ts-expect-error - TS2322 - Type 'HTMLButtonElement | null' is not assignable to type 'HTMLButtonElement'.
     useImperativeHandle(ref, () => innerRef.current);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { compressStyle, isTapping, handleBlur, handleMouseDown, handleMouseUp, handleTouchStart, handleTouchMove, handleTouchCancel, handleTouchEnd, } = useTapFeedback({
         height: (_a = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _a === void 0 ? void 0 : _a.clientHeight,
         width: (_b = innerRef === null || innerRef === void 0 ? void 0 : innerRef.current) === null || _b === void 0 ? void 0 : _b.clientWidth,
@@ -8034,7 +8037,7 @@ function InternalButtonContent({ iconStart, iconEnd, size = 'md', target, text, 
  */
 const ButtonWithForwardRef = forwardRef(function Button({ accessibilityControls, accessibilityExpanded, accessibilityHaspopup, accessibilityLabel, backgroundContext = 'light', color = 'gray', dataTestId, disabled = false, fullWidth = false, iconEnd, iconStart, name, lineClamp, onClick, selected = false, size = 'md', tabIndex = 0, text, type, }, ref) {
     var _a, _b;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const textSizes = {
         sm: '200',
         md: '300',
@@ -8170,7 +8173,7 @@ const defaultHeadingLevelsVR = {
  *
  */
 function Heading({ accessibilityLevel, align = 'start', children, color = 'default', lineClamp, id, overflow = 'breakWord', size = '700', }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const getWordBreakStyle = () => {
         if (overflow === 'breakAll') {
             return styles$L.breakAll;
@@ -8375,7 +8378,7 @@ function BannerCallout({ dismissButton, iconAccessibilityLabel, message, primary
     var _a, _b, _c, _d;
     const responsiveMinWidth = useResponsiveMinWidth();
     const { accessibilityDismissButtonLabel, iconAccessibilityLabelError, iconAccessibilityLabelInfo, iconAccessibilityLabelRecommendation, iconAccessibilityLabelSuccess, iconAccessibilityLabelWarning, } = useDefaultLabelContext('BannerCallout');
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const getDefaultIconAccessibilityLabel = () => {
         switch (type) {
             case 'success':
@@ -11826,6 +11829,10 @@ var vrLight = {
 	"space-negative-1600": "-64px"
 };
 
+// Helper to filter color tokens from a token object
+const filterColorTokens = (tokens) => {
+    return Object.fromEntries(Object.entries(tokens).filter(([key]) => key.startsWith('color-')));
+};
 const themes = {
     classic: { name: 'classic', light: lightColorDesignTokens, dark: darkColorDesignTokens },
     visualrefresh: {
@@ -11850,10 +11857,22 @@ const themes = {
         th: vrTh,
         vi: vrVi,
     },
+    // Hybrid theme: VR roundness/structure + Classic colors
+    hybrid: {
+        name: 'visualrefresh',
+        light: Object.assign(Object.assign({}, vrLight), filterColorTokens(lightColorDesignTokens)),
+        dark: Object.assign(Object.assign({}, vrDark), filterColorTokens(darkColorDesignTokens)),
+        default: vrDefault,
+        tall: vrTall,
+        ck: vrCk,
+        ja: vrJa,
+        th: vrTh,
+        vi: vrVi,
+    },
 };
 const useDesignTokens = ({ forceTheme, }) => {
-    const theme = useTapScaleAnimation$1();
-    let selectedTheme = forceTheme !== null && forceTheme !== void 0 ? forceTheme : 'classic';
+    const theme = useExperimentalTheme();
+    let selectedTheme = forceTheme !== null && forceTheme !== void 0 ? forceTheme : 'hybrid';
     if (!forceTheme && theme.VR01) {
         selectedTheme = 'visualrefresh';
     }
@@ -11875,8 +11894,8 @@ const useThemeToStyles = ({ forceTheme, languageMode = 'default', }) => {
     // GET DEFAULT DESIGN SYSTEM TOKEN SET OR APPLICABLE FROM EXPERIMENT
     const tokens = useDesignTokens({ forceTheme });
     // DEFINE THEME UNDER EXPERIMENT
-    const theme = useTapScaleAnimation$1();
-    const isVR = theme.VR01 || forceTheme === VISUALREFRESH;
+    const theme = useExperimentalTheme();
+    const isVR = theme.VR01 || forceTheme === VISUALREFRESH || forceTheme === 'hybrid';
     const isCalico01 = theme.CA01 || forceTheme === CALICO01;
     const isClassic = forceTheme === CLASSIC || !(isVR || isCalico01);
     // BUILD STYLE SHEET FROM TOKENS FILES
@@ -11950,7 +11969,7 @@ const externalLinkIconMap = {
 const LinkWithForwardRef = forwardRef(function Link({ accessibilityLabel, children, dataTestId, download, display = 'block', externalLinkIcon = 'none', href, id, onBlur, _onMouseEnter, _onMouseLeave, onClick, onFocus, rel = 'none', rounding = 0, underline = 'auto', tapStyle = 'none', target = null, }, ref) {
     var _a, _b, _c, _d;
     const innerRef = useRef(null);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     // @ts-expect-error - TS2322 - Type 'HTMLAnchorElement | null' is not assignable to type 'HTMLAnchorElement'.
     useImperativeHandle(ref, () => innerRef.current);
     const { compressStyle, isTapping, handleBlur, handleMouseDown, handleMouseUp, handleTouchStart, handleTouchMove, handleTouchCancel, handleTouchEnd, } = useTapFeedback({
@@ -12667,7 +12686,7 @@ function Spinner({ accessibilityLabel, color = 'subtle', delay = true, label, sh
     var _a;
     const { accessibilityLabel: accessibilityLabelDefault } = useDefaultLabelContext('Spinner');
     const id = useId$1();
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (theme.MAIN) {
         return (jsx(Spinner$1, { accessibilityLabel: accessibilityLabel, color: color === 'subtle' ? 'default' : color, delay: delay, label: label, show: show, size: size === 'md' ? 'lg' : size }));
     }
@@ -12686,7 +12705,7 @@ const SIZE_ICON = 24;
 const SIZE_ICON_VR = 20;
 function Message({ text, textElement, helperLink, textColor, type, }) {
     var _a, _b;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const isError = type === 'error';
     const textRef = useRef(null);
     const [ellipsisActive, setEllipsisActive] = useState(false);
@@ -12716,11 +12735,11 @@ function Message({ text, textElement, helperLink, textColor, type, }) {
                 title: isTruncated && typeof text === 'string' ? text : undefined, weight: isError && !theme.MAIN ? 'bold' : undefined, children: [text, helperLink ? (jsxs(Fragment, { children: [' ', jsx(TextWithForwardRef, { color: textColor, inline: true, weight: isError && !theme.MAIN ? 'bold' : undefined, children: jsx(LinkWithForwardRef, { accessibilityLabel: helperLink.accessibilityLabel, display: "inlineBlock", href: helperLink.href, onClick: helperLink.onClick, target: "blank", children: helperLink.text }) })] })) : null] })) : null, isTruncatedWithHelperLink ? (jsx(TextWithForwardRef, { color: textColor, weight: isError ? 'bold' : undefined, children: jsx(LinkWithForwardRef, { accessibilityLabel: (_a = helperLink === null || helperLink === void 0 ? void 0 : helperLink.accessibilityLabel) !== null && _a !== void 0 ? _a : '', display: "inlineBlock", href: (_b = helperLink === null || helperLink === void 0 ? void 0 : helperLink.href) !== null && _b !== void 0 ? _b : '', onClick: helperLink === null || helperLink === void 0 ? void 0 : helperLink.onClick, target: "blank", children: helperLink === null || helperLink === void 0 ? void 0 : helperLink.text }) })) : null] }));
 }
 function ImageThumbnail({ thumbnail }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx(BoxWithForwardRef, { "aria-hidden": true, children: jsx(Mask, { height: theme.MAIN ? 40 : SIZE_THUMBNAIL, rounding: 2, width: theme.MAIN ? 40 : SIZE_THUMBNAIL, children: thumbnail }) }));
 }
 function IconThumbnail({ thumbnail, overrideColor, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx(BoxWithForwardRef, { "aria-hidden": true, children: cloneElement(thumbnail, {
             size: theme.MAIN ? 32 : SIZE_ICON,
             color: overrideColor !== null && overrideColor !== void 0 ? overrideColor : thumbnail.props.color,
@@ -12732,7 +12751,7 @@ function AvatarThumbnail({ thumbnail }) {
 function TypeThumbnail({ type }) {
     const { colorSchemeName } = useColorScheme();
     const { accessibilityIconSuccessLabel, accessibilityIconErrorLabel, accessibilityProcessingLabel, } = useDefaultLabelContext('Toast');
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const errorIcon = theme.MAIN ? (jsx(IconCompact, { accessibilityLabel: accessibilityIconErrorLabel, color: "inverse", icon: "compact-workflow-status-problem", size: SIZE_ICON_VR })) : (jsx(Icon, { accessibilityLabel: accessibilityIconErrorLabel, color: "inverse", icon: "workflow-status-problem", size: SIZE_ICON }));
     const successIcon = theme.MAIN ? (jsx(IconCompact, { accessibilityLabel: accessibilityIconSuccessLabel, color: "default", icon: "compact-check-circle-fill", size: SIZE_ICON_VR })) : (jsx(Icon, { accessibilityLabel: accessibilityIconSuccessLabel, color: "success", icon: "workflow-status-ok", size: SIZE_ICON }));
     return (jsxs(Fragment, { children: [type === 'error' ? errorIcon : null, type === 'success' ? (jsx(ColorSchemeProvider, { colorScheme: colorSchemeName === 'darkMode' ? 'light' : 'dark', children: jsx(DesignTokensProvider, { id: "icon-toast-success", children: successIcon }) })) : null, type === 'progress' ? (jsx(Spinner, { accessibilityLabel: accessibilityProcessingLabel, color: "default", show: true, size: "sm" })) : null] }));
@@ -12754,7 +12773,7 @@ function BannerOverlay({ message, title, onDismiss, primaryAction, secondaryActi
     const { colorSchemeName } = useColorScheme();
     const isDarkMode = colorSchemeName === 'darkMode';
     const isMobileDevice = useDeviceType() === 'mobile';
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { accessibilityDismissButtonLabel: accessibilityDismissButtonLabelDefault } = useDefaultLabelContext('BannerOverlay');
     let messageTextElement;
     if (typeof message === 'string') {
@@ -12844,7 +12863,7 @@ function PrimaryAction$3(_a) {
  */
 function BannerSlim({ helperLink, iconAccessibilityLabel, message, onDismiss, primaryAction, type = 'neutral', }) {
     var _a, _b, _c;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const isBare = type.endsWith('Bare');
     const isDefault = type === 'neutral';
     const status = Object.freeze({
@@ -12990,7 +13009,7 @@ function BannerUpsell({ children, dismissButton, imageData, message, primaryActi
     const hasActions = Boolean(primaryAction || secondaryAction);
     const { colorSchemeName } = useColorScheme();
     const isDarkMode = colorSchemeName === 'darkMode';
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     let messageElement;
     if (typeof message === 'string') {
         messageElement = (jsx(TextWithForwardRef, { align: responsiveMinWidth === 'xs' ? 'center' : undefined, children: message }));
@@ -13023,7 +13042,7 @@ BannerUpsell.displayName = 'BannerUpsell';
  *
  */
 function ButtonGroup({ children }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (Children.count(children) === 0) {
         return null;
     }
@@ -13166,7 +13185,7 @@ const ButtonSocialWithForwardRef = forwardRef(function ButtonSocial({ dataTestId
             iconService = jsx(Icon, { accessibilityLabel: "", color: "default", icon: "gmail", size: 20 });
             break;
     }
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { textLoginEmail, textLoginFacebook, textLoginGoogle, textLoginApple, textLoginLine, textContinueEmail, textContinueFacebook, textContinueGoogle, textContinueApple, textContinueLine, textSignupEmail, textSignupFacebook, textSignupGoogle, textSignupApple, textSignupLine, } = useDefaultLabelContext('ButtonSocial');
     const message = {
         apple: {
@@ -13269,7 +13288,7 @@ function getOutlineColor(hovered, selected, focused) {
     return 'transparent';
 }
 function ColorPicker({ colors, selected, isHovered, isFocused, size }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const vrFocus = isFocused && theme.MAIN;
     const hasBorder = isHovered || selected || vrFocus || isFocused;
     const filtersContainerHeightPx = heights[size] - (hasBorder ? outlineWidth : 0);
@@ -13382,7 +13401,7 @@ const ButtonToggleWithForwardRef = forwardRef(function ButtonToggle({ accessibil
     var _a, _b, _c;
     if (text.length === 0 && accessibilityLabel === undefined)
         throw new Error('ButtonToggle: When text is empty, accessibilityLabel is required.');
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const innerRef = useRef(null);
     // When using both forwardRef and innerRef, React.useimperativehandle() allows a parent component
     // that renders <ButtonToggle ref={inputRef} /> to call inputRef.current.focus()
@@ -13561,7 +13580,7 @@ var styles$z = {"formErrorMessage":"MFi"};
 var styles$y = {"noStartPadding":"_g0","marginTop":"_Bv","sm_topPadding":"DYw","sm_startPadding":"eSk","vr_sm_topPadding":"GY6","vr_sm_startPadding":"PN4","md_topPadding":"VgP","md_startPadding":"LP6","vr_md_topPadding":"G0M","vr_md_startPadding":"cOA","lg_topPadding":"lh1","lg_startPadding":"soS","vr_lg_topPadding":"xen","vr_lg_startPadding":"Jb0"};
 
 function FormErrorMessage({ id, size, text = '', noPadding: noStartPadding, marginTop, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx("div", { className: classnames({
             [styles$y.marginTop]: marginTop,
             // none
@@ -13590,7 +13609,7 @@ function FormHelperTextCounter({ disabled, currentLength, maxLength }) {
     var _a, _b, _c;
     const ref = useRef(null);
     const [width, setWidth] = useState(undefined);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     useEffect(() => {
         var _a;
         const containerWidth = (_a = ref === null || ref === void 0 ? void 0 : ref.current) === null || _a === void 0 ? void 0 : _a.getBoundingClientRect().width;
@@ -13615,7 +13634,7 @@ function FormHelperTextCounter({ disabled, currentLength, maxLength }) {
 }
 
 function FormHelperText({ disabled, id, currentLength, text, maxLength, size, noPadding: noStartPadding, marginTop, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (
     // id is required for all helper texts accompanying an individual form element, not for groups of form elements such as RadioGroup.
     jsx("div", { className: classnames({
@@ -13812,7 +13831,7 @@ InternalCheckboxWithForwardRef.displayName = 'InternalCheckbox';
  *
  */
 const CheckboxWithForwardRef = forwardRef(function Checkbox({ checked = false, disabled = false, errorMessage, helperText, id, image, indeterminate = false, label, labelDisplay = 'visible', name, onChange, onClick, size = 'md', }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (theme.MAIN) {
         return (jsx(InternalCheckboxWithForwardRef, { ref: ref, checked: checked, disabled: disabled, errorMessage: errorMessage, helperText: helperText, id: id, image: image, indeterminate: indeterminate, label: label, labelDisplay: labelDisplay, name: name, onChange: onChange, onClick: onClick, size: size }));
     }
@@ -14022,7 +14041,7 @@ ComboBoxItemWithForwardRef.displayName = 'ComboBoxItem';
 
 function InternalPopover({ accessibilityLabel, accessibilityDismissButtonLabel, anchor, children, showDismissButton, onKeyDown, id, idealDirection, forceDirection, onDismiss, color = 'white', role, shouldFocus, showCaret, size = 'sm', disablePortal, scrollBoundary, hideWhenReferenceHidden, onPositioned, disableFocusTrap = false, overflow = 'auto', }) {
     const { accessibilityDismissButtonLabel: accessibilityDismissButtonLabelDefault } = useDefaultLabelContext('Popover');
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (!anchor) {
         return null;
     }
@@ -14392,7 +14411,7 @@ const handleContainerScrolling = ({ direction, containerRef, currentHoveredOptio
 const ComboBoxWithForwardRef = forwardRef(function ComboBox({ accessibilityClearButtonLabel, disabled = false, errorMessage, helperText, id, inputValue: controlledInputValue = null, label, labelDisplay = 'visible', noResultText, onBlur, onChange, onClear, onFocus, onKeyDown, onSelect, options, placeholder, readOnly, size = 'md', selectedOption, tags, zIndex, }, ref) {
     var _a;
     const { accessibilityClearButtonLabel: accessibilityClearButtonLabelDefault, noResultText: noResultTextDefault, } = useDefaultLabelContext('ComboBox');
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     // ==== REFS ====
     const innerRef = useRef(null);
     const optionRef = useRef(null);
@@ -14853,7 +14872,7 @@ const OptionItemWithForwardRef = forwardRef(function OptionItem({ avatar, badge,
     // Determine if the option is a current selected item
     const isSelectedItem = matches.length > 0 || JSON.stringify(option) === JSON.stringify(selected);
     const { isFocusVisible } = useFocusVisible();
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const className = classnames(getRoundingClassName(2), focusStyles.hideOutlineWithin, {
         [styles$r.hovered]: theme.MAIN && index === hoveredItemIndex,
         [focusStyles.hideOutline]: index !== focusedItemIndex || index === hoveredItemIndex,
@@ -14921,7 +14940,7 @@ DropdownLink.displayName = 'Dropdown.Link';
  * Use [Dropdown.Section](https://gestalt.pinterest.systems/web/dropdown#Dropdown.Section) to create hierarchy within a single Dropdown.
  */
 function DropdownSection({ label, children }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsxs("div", { "aria-label": label, className: theme.MAIN ? styles$r.VRDropdownSection : styles$r.DropdownSection, children: [jsx(BoxWithForwardRef, { display: "flex", paddingX: theme.MAIN ? 3 : 2, paddingY: theme.MAIN ? 2 : 2, role: "presentation", children: theme.MAIN ? (jsx(TextUIWithForwardRef, { color: "subtle", size: "xs", children: label })) : (jsxs(TextWithForwardRef, { size: "100", children: [label, " "] })) }), children] }));
 }
 // displayName is necessary for children identification in Dropdown
@@ -15283,7 +15302,7 @@ function Dropdown({ anchor, children, isWithinFixedContainer = false, headerCont
     const [isPopoverPositioned, setIsPopoverPositioned] = useState(false);
     const deviceType = useDeviceType();
     const isMobile = deviceType === 'mobile';
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const [hoveredItemIndex, setHoveredItemIndex] = useState(isMobile ? undefined : 0);
     const [focusedItemIndex, setFocusedItemIndex] = useState(isMobile ? undefined : 0);
     // @ts-expect-error - TS2558 - Expected 0 type arguments, but got 1.
@@ -15427,7 +15446,7 @@ function HelpButton({ accessibilityLabel, accessibilityPopoverLabel, idealDirect
     const { isFocusVisible } = useFocusVisible();
     // Define where the focused content stays
     const [innerModalFocus, setInnerModalFocus] = useState(false);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { colorSchemeName } = useColorScheme();
     const popoverId = useId$1();
     const { tooltipMessage } = useDefaultLabelContext('HelpButton');
@@ -15516,7 +15535,7 @@ HelpButton.displayName = 'HelpButton';
  *
  */
 const IconButtonFloatingWithForwardRef = forwardRef(function IconButtonFloating({ accessibilityControls, accessibilityExpanded, accessibilityPopupRole, accessibilityLabel, dangerouslySetSvgPath, disabled, icon, onClick, selected, tooltip, }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx(BoxWithForwardRef, { borderStyle: "shadow", color: "default", rounding: theme.MAIN ? 4 : 'circle', children: jsx(InternalIconButtonWithForwardRef$1, { ref: ref, accessibilityControls: accessibilityControls, accessibilityExpanded: accessibilityExpanded, accessibilityLabel: accessibilityLabel, accessibilityPopupRole: accessibilityPopupRole, bgColor: theme.MAIN ? 'elevation' : 'transparent', dangerouslySetSvgPath: dangerouslySetSvgPath, disabled: disabled, icon: icon, onClick: onClick, selected: selected, size: theme.MAIN ? 56 : 'xl', tooltip: tooltip }) }));
 });
 IconButtonFloatingWithForwardRef.displayName = 'IconButtonFloating';
@@ -15529,7 +15548,7 @@ IconButtonFloatingWithForwardRef.displayName = 'IconButtonFloating';
  *
  */
 const IconButtonLinkWithForwardRef = forwardRef(function IconButtonLink({ active, href, rel, target, accessibilityLabel, bgColor, dangerouslySetSvgPath, dataTestId, disabled, focusColor, icon, iconColor, onClick, padding, tabIndex = 0, tooltip, size = 'lg', }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const innerRef = useRef(null);
     const { isFocusVisible } = useFocusVisible();
     // When using both forwardRef and innerRef, React.useimperativehandle() allows a parent component
@@ -15562,7 +15581,7 @@ var styles$o = {"notification":"NDa Hsu","counter":"jf4 Hsu","marginTop":"vJV","
  *
  */
 function Indicator({ accessibilityLabel, count, dataTestId, position = 'middle', }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (count === undefined) {
         return (jsx("div", { "aria-label": accessibilityLabel, className: classnames(styles$o.notification, position === 'middle' ? styles$o.placementMiddle : styles$o.placementTop), "data-test-id": dataTestId, role: "status" }));
     }
@@ -18140,7 +18159,7 @@ const parseHandlerValue = (handler) => ({ event, value, }) => {
  *
  */
 const NumberFieldWithForwardRef = forwardRef(function NumberField({ autoComplete, dataTestId, disabled = false, mobileEnterKeyHint, errorMessage, helperText, id, label, labelDisplay = 'visible', max, min, name, onBlur, onChange, onFocus, onKeyDown, placeholder, readOnly = false, size = 'md', step, value, }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (theme.MAIN) {
         return (jsx(InternalTextFieldWithForwardRef, { ref: ref, autoComplete: autoComplete, dataTestId: dataTestId, disabled: disabled, errorMessage: errorMessage, helperText: helperText, id: id, label: label, labelDisplay: labelDisplay, max: max, min: min, mobileEnterKeyHint: mobileEnterKeyHint, name: name, onBlur: parseHandlerValue(onBlur), onChange: parseHandlerValue(onChange), onFocus: parseHandlerValue(onFocus), onKeyDown: parseHandlerValue(onKeyDown), placeholder: placeholder, readOnly: readOnly, size: size, step: step, type: "number", 
             // See comment above — we need to stringify what we give InternalTextField
@@ -18398,7 +18417,7 @@ function PrimaryAction$1(props) {
  * ![PopoverMessage dark mode](https://raw.githubusercontent.com/pinterest/gestalt/master/playwright/visual-test/PopoverMessage-dark.spec.ts-snapshots/PopoverMessage-dark-chromium-darwin.png)
  */
 function PopoverMessage({ accessibilityLabel = 'Popover', anchor, children, id, idealDirection, forceDirection = false, message, onDismiss, primaryAction, role = 'tooltip', shouldFocus = false, type = 'education', size = 'sm', zIndex, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (!anchor) {
         return null;
     }
@@ -18504,7 +18523,7 @@ var styles$j = {"input":"wOU MIw e43","InputEnabled":"YL_ BG7","sizeSm":"XbG","s
  *
  */
 const RadioGroupButtonWithForwardRef = forwardRef(function RadioGroupButton({ checked = false, disabled = false, id, image, label, name, onChange, helperText, value, badge, size = 'md', }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { parentName } = useRadioGroupContext();
     const tapScaleAnimation = useTapScaleAnimation();
     const { isFocusVisible } = useFocusVisible();
@@ -18575,7 +18594,7 @@ function RadioGroup({ children, direction = 'column', errorMessage, id, legend, 
         if (radioGroupHandlers === null || radioGroupHandlers === void 0 ? void 0 : radioGroupHandlers.onRender)
             radioGroupHandlers === null || radioGroupHandlers === void 0 ? void 0 : radioGroupHandlers.onRender();
     }, [radioGroupHandlers]);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx(RadioGroupContextProvider, { value: { parentName: 'RadioGroup' }, children: jsx(InternalFieldset, { errorMessage: errorMessage, helperText: helperText, id: id, legend: legend, legendDisplay: legendDisplay, marginTop: true, children: jsx(FlexWithForwardRef, { direction: direction, gap: direction === 'row' ? { column: 0, row: 4 } : { column: 2, row: 0 }, children: theme.MAIN && direction === 'column' ? (jsx("div", { className: style$1.wrapper, children: children })) : (children) }) }) }));
 }
 RadioGroup.displayName = 'RadioGroup';
@@ -18785,7 +18804,7 @@ SearchFieldWithForwardRef$1.displayName = 'SearchField';
  *
  */
 const SearchFieldWithForwardRef = forwardRef(function SearchField({ accessibilityLabel, accessibilityClearButtonLabel, autoComplete, dataTestId, id, label, labelDisplay = 'visible', onBlur, onChange, onClear, onFocus, onKeyDown, placeholder, size = 'md', value, errorMessage, readOnly, tabIndex, }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { accessibilityClearButtonLabel: accessibilityDefaultClearButtonLabel } = useDefaultLabelContext('SearchField');
     const [hovered, setHovered] = useState(false);
     const [focused, setFocused] = useState(false);
@@ -18857,7 +18876,7 @@ SearchFieldWithForwardRef.displayName = 'SearchField';
  */
 const SearchGuideWithForwardRef = forwardRef(function SearchGuide({ accessibilityControls, accessibilityExpanded, accessibilityHaspopup, accessibilityLabel, color = '01', dataTestId, expandable = false, onClick, selected = false, text, thumbnail, }, ref) {
     var _a, _b;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const innerRef = useRef(null);
     // When using both forwardRef and innerRef, React.useimperativehandle() allows a parent component
     // that renders <SearchGuide ref={inputRef} /> to call inputRef.current.focus()
@@ -18932,7 +18951,7 @@ SearchGuideWithForwardRef.displayName = 'SearchGuide';
  *
  */
 const SearchGuideLinkWithForwardRef = forwardRef(function SearchGuide({ accessibilityLabel, color = '01', dataTestId, onClick, text, thumbnail, href, rel = 'none', target = null, tabIndex = 0, }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const innerRef = useRef(null);
     // When using both forwardRef and innerRef, React.useimperativehandle() allows a parent component
     // that renders <SearchGuideLink ref={inputRef} /> to call inputRef.current.focus()
@@ -19152,7 +19171,7 @@ SelectListWithForwardRef.displayName = 'InternalSelectList';
  */
 function SelectList({ dataTestId, children, disabled = false, errorMessage, helperText, id, label, labelDisplay = 'visible', name, onBlur, onChange, onFocus, placeholder, size = 'md', value, }) {
     const [focused, setFocused] = useState(false);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const handleOnChange = (event) => {
         if (value !== event.target.value) {
             onChange({ event, value: event.target.value });
@@ -19969,7 +19988,7 @@ SideNavigation.displayName = 'SideNavigation';
 
 // If `text` is a Text component, we need to override any text colors within to ensure they all match
 function OverridingSpan({ textElement, isError, inverseTextColor, size = '300', }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { colorSchemeName } = useColorScheme();
     const isDarkMode = colorSchemeName === 'darkMode';
     let textColorOverrideStyles = isDarkMode
@@ -20067,7 +20086,7 @@ var styles$c = {"switch":"jPl kVc Hsu XiG","borderColorTransition":"Tny","enable
  *
  */
 function Switch({ disabled = false, id, name, onChange, switched = false }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const handleChange = (event) => {
         const { checked } = event.target;
         onChange({ event, value: checked });
@@ -20464,7 +20483,7 @@ const COLORS = Object.freeze({
 const TabWithForwardRef = forwardRef(function Tab({ notificationAccessibilityLabel, bgColor, href, icon, size, indicator, id, index, isActive, onChange, text, dataTestId, }, ref) {
     const { handleOnMouseEnter, handleOnMouseLeave, handleOnBlur, handleOnFocus, handleOnMouseDown, handleOnMouseUp, isFocused, isHovered, isActive: isPressed, } = useInteractiveStates();
     const { isFocusVisible } = useFocusVisible();
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const { accessibilityNotificationLabel } = useDefaultLabelContext('Tabs');
     const isRtl = typeof document === 'undefined' ? false : (document === null || document === void 0 ? void 0 : document.dir) === 'rtl';
     let color = COLORS[bgColor].base;
@@ -20515,7 +20534,7 @@ TabWithForwardRef.displayName = 'Tab';
  *
  */
 function Tabs({ activeTabIndex, bgColor = 'default', onChange, tabs, size = 'sm', wrap, dataTestId, }) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     return (jsx(FlexWithForwardRef, { alignItems: "center", gap: theme.MAIN ? undefined : { row: 4, column: 0 }, justifyContent: "start", wrap: wrap, children: tabs.map(({ href, id, indicator, ref, text, icon }, index) => (jsx(TabWithForwardRef, { ref: ref, bgColor: bgColor, dataTestId: dataTestId, href: href, icon: icon, id: id, index: index, indicator: indicator, isActive: activeTabIndex === index, onChange: onChange, size: size, text: text }, id || `${href}_${index}`))) }));
 }
 Tabs.displayName = 'Tabs';
@@ -20820,7 +20839,7 @@ const TextAreaWithForwardRef = forwardRef(function TextArea({ dataTestId, disabl
     var _a;
     const [focused, setFocused] = useState(false);
     const [currentLength, setCurrentLength] = useState((_a = value === null || value === void 0 ? void 0 : value.length) !== null && _a !== void 0 ? _a : 0);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const defaultRows = theme.MAIN ? 2 : 3;
     const overridenRows = rows !== null && rows !== void 0 ? rows : defaultRows;
     const handleChange = (event) => {
@@ -20899,7 +20918,7 @@ function isNotNullish(val) {
  * ![Text dark mode](https://raw.githubusercontent.com/pinterest/gestalt/master/playwright/visual-test/TextUI-dark.spec.ts-snapshots/TextCompact-dark-chromium-darwin.png)
  */
 const TextCompactWithForwardRef = forwardRef(function Text({ align = 'start', children, color = 'default', dataTestId, inline = false, italic = false, lineClamp, overflow = 'breakWord', title, weight = 'default', }, ref) {
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const colorClass = semanticColors.includes(color) && stylesText[color];
     const getWordBreakStyle = () => {
         if (overflow === 'breakAll') {
@@ -20959,7 +20978,7 @@ const TextFieldWithForwardRef = forwardRef(function TextField({ autoComplete, da
      * Yes, this is initializing a state variable with a prop value and then disregarding the prop value — often a code smell, I know. This is necessary to internalize the effective input type (password vs text) and not force the user to handle responding to clicks on the button
      */
     const [type, setType] = useState(typeProp);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     useEffect(() => {
         setType(typeProp);
     }, [typeProp]);
@@ -21026,7 +21045,7 @@ var styles$2 = {"toast":"LkD"};
 function PrimaryAction(_a) {
     var _b;
     var { accessibilityLabel, label, size = 'lg' } = _a, props = __rest(_a, ["accessibilityLabel", "label", "size"]);
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     if (props.role === 'link')
         return (jsx(ButtonLinkWithForwardRef, { accessibilityLabel: accessibilityLabel, color: "white", href: (_b = props.href) !== null && _b !== void 0 ? _b : '', onClick: props.onClick, rel: props.rel, size: size, target: props.target, text: label }));
     return (jsx(ButtonWithForwardRef, { accessibilityLabel: accessibilityLabel, color: theme.MAIN ? 'white' : undefined, onClick: props.onClick, size: size, text: label }));
@@ -21056,7 +21075,7 @@ const COLORS_BY_TYPE = Object.freeze({
  */
 function Toast({ _dangerouslySetPrimaryAction, _dangerouslySetThumbnail, dismissButton, helperLink, primaryAction, text, thumbnail, type = 'default', }) {
     var _a;
-    const theme = useTapScaleAnimation$1();
+    const theme = useExperimentalTheme();
     const responsiveMinWidth = useResponsiveMinWidth();
     const isMobileWidth = responsiveMinWidth === 'xs';
     const isTextNode = isComponentNode({ text, components: ['Text'] });
@@ -21707,5 +21726,5 @@ function WashAnimated({ active, children, image, onMouseEnter, onMouseLeave, }) 
 }
 WashAnimated.displayName = 'WashAnimated';
 
-export { Accordion, ActivationCard, Avatar, AvatarGroupWithForwardRef as AvatarGroup, AvatarGroupClusterWithForwardRef as AvatarGroupCluster, Badge, BannerCallout, BannerOverlay, BannerSlim, BannerUpsell, BoxWithForwardRef as Box, ButtonWithForwardRef as Button, ButtonGroup, ButtonLinkWithForwardRef as ButtonLink, ButtonSocialWithForwardRef as ButtonSocial, ButtonToggleWithForwardRef as ButtonToggle, CheckboxWithForwardRef as Checkbox, Collage, ColorSchemeProvider, Column, ComboBoxWithForwardRef as ComboBox, CompositeZIndex, Container, Datapoint, DefaultLabelProvider, DesignTokensProvider, DeviceTypeProvider, Divider, Dropdown, ExperimentProvider, Fieldset, FixedZIndex, FlexWithForwardRef as Flex, GlobalEventsHandlerProvider, Heading, HelpButton, Icon, IconButtonWithForwardRef as IconButton, IconButtonFloatingWithForwardRef as IconButtonFloating, IconButtonLinkWithForwardRef as IconButtonLink, IconCompact, Image, Indicator, Label, Layer, Letterbox, LinkWithForwardRef as Link, List, Mask, Masonry$1 as Masonry, MasonryWithForwardRef as MasonryV2, Modal, ModalAlert, NumberFieldWithForwardRef as NumberField, OverlayPanel, PageHeader, Pog, Popover, PopoverMessage, Pulsar, RadioGroup, ScrollBoundaryContainerWithProvider as ScrollBoundaryContainer, ScrollFetch, SearchFieldWithForwardRef as SearchField, SearchGuideWithForwardRef as SearchGuide, SearchGuideLinkWithForwardRef as SearchGuideLink, SegmentedControl, SelectList, SheetMobile, SideNavigation, Spinner, Status, Sticky, Switch, Table, TableOfContents, Tabs, Tag, TagData, TapAreaWithForwardRef as TapArea, TapAreaLinkWithForwardRef as TapAreaLink, TextWithForwardRef as Text, TextAreaWithForwardRef as TextArea, TextCompactWithForwardRef as TextCompact, TextFieldWithForwardRef as TextField, TextUIWithForwardRef as TextUI, TileData, Toast, Tooltip, Video, WashAnimated, useColorScheme, useInExperiment as useDangerouslyInGestaltExperiment, useDefaultLabelContext as useDefaultLabel, useDeviceType, useTapScaleAnimation$1 as useExperimentalTheme, useFocusVisible, useGlobalEventsHandlerContext as useGlobalEventsHandler, useReducedMotion };
+export { Accordion, ActivationCard, Avatar, AvatarGroupWithForwardRef as AvatarGroup, AvatarGroupClusterWithForwardRef as AvatarGroupCluster, Badge, BannerCallout, BannerOverlay, BannerSlim, BannerUpsell, BoxWithForwardRef as Box, ButtonWithForwardRef as Button, ButtonGroup, ButtonLinkWithForwardRef as ButtonLink, ButtonSocialWithForwardRef as ButtonSocial, ButtonToggleWithForwardRef as ButtonToggle, CheckboxWithForwardRef as Checkbox, Collage, ColorSchemeProvider, Column, ComboBoxWithForwardRef as ComboBox, CompositeZIndex, Container, Datapoint, DefaultLabelProvider, DesignTokensProvider, DeviceTypeProvider, Divider, Dropdown, ExperimentProvider, Fieldset, FixedZIndex, FlexWithForwardRef as Flex, GlobalEventsHandlerProvider, Heading, HelpButton, Icon, IconButtonWithForwardRef as IconButton, IconButtonFloatingWithForwardRef as IconButtonFloating, IconButtonLinkWithForwardRef as IconButtonLink, IconCompact, Image, Indicator, Label, Layer, Letterbox, LinkWithForwardRef as Link, List, Mask, Masonry$1 as Masonry, MasonryWithForwardRef as MasonryV2, Modal, ModalAlert, NumberFieldWithForwardRef as NumberField, OverlayPanel, PageHeader, Pog, Popover, PopoverMessage, Pulsar, RadioGroup, ScrollBoundaryContainerWithProvider as ScrollBoundaryContainer, ScrollFetch, SearchFieldWithForwardRef as SearchField, SearchGuideWithForwardRef as SearchGuide, SearchGuideLinkWithForwardRef as SearchGuideLink, SegmentedControl, SelectList, SheetMobile, SideNavigation, Spinner, Status, Sticky, Switch, Table, TableOfContents, Tabs, Tag, TagData, TapAreaWithForwardRef as TapArea, TapAreaLinkWithForwardRef as TapAreaLink, TextWithForwardRef as Text, TextAreaWithForwardRef as TextArea, TextCompactWithForwardRef as TextCompact, TextFieldWithForwardRef as TextField, TextUIWithForwardRef as TextUI, TileData, Toast, Tooltip, Video, WashAnimated, useColorScheme, useInExperiment as useDangerouslyInGestaltExperiment, useDefaultLabelContext as useDefaultLabel, useDeviceType, useExperimentalTheme, useFocusVisible, useGlobalEventsHandlerContext as useGlobalEventsHandler, useReducedMotion };
 //# sourceMappingURL=morphe.es.js.map

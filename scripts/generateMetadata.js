@@ -24,6 +24,7 @@ const excludedPaths = [
   '/packages/morphe/src/useReducedMotion.ts',
   '/packages/morphe/src/useInExperiment.ts',
   '/packages/morphe/src/useFocusVisible.ts',
+  '/packages/morphe/src/utils/useExperimentalTheme.ts',
   '/packages/morphe/src/zIndex.ts',
 ].map((filePath) => path.join(root, filePath));
 

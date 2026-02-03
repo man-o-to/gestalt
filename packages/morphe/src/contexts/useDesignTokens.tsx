@@ -10,6 +10,13 @@ import vrVi from '@swipebox/morphe-design-tokens/dist/json/vr-theme-web-mapping/
 import vrLight from '@swipebox/morphe-design-tokens/dist/json/vr-theme-web-mapping/variables-light.json';
 import useExperimentalTheme from '../utils/useExperimentalTheme';
 
+// Helper to filter color tokens from a token object
+const filterColorTokens = (tokens: Record<string, string>) => {
+  return Object.fromEntries(
+    Object.entries(tokens).filter(([key]) => key.startsWith('color-'))
+  );
+};
+
 const themes = {
   classic: { name: 'classic', light: classicLight, dark: classicDark },
   visualrefresh: {
@@ -34,16 +41,28 @@ const themes = {
     th: vrTh,
     vi: vrVi,
   },
+  // Hybrid theme: VR roundness/structure + Classic colors
+  hybrid: {
+    name: 'visualrefresh',
+    light: { ...vrLight, ...filterColorTokens(classicLight) },
+    dark: { ...vrDark, ...filterColorTokens(classicDark) },
+    default: vrDefault,
+    tall: vrTall,
+    ck: vrCk,
+    ja: vrJa,
+    th: vrTh,
+    vi: vrVi,
+  },
 } as const;
 
 const useDesignTokens = ({
   forceTheme,
 }: {
-  forceTheme?: 'classic' | 'visualrefresh' | 'calico01';
+  forceTheme?: 'classic' | 'visualrefresh' | 'calico01' | 'hybrid';
 }) => {
   const theme = useExperimentalTheme();
 
-  let selectedTheme: 'classic' | 'visualrefresh' | 'calico01' = forceTheme ?? 'classic';
+  let selectedTheme: 'classic' | 'visualrefresh' | 'calico01' | 'hybrid' = forceTheme ?? 'hybrid';
 
   if (!forceTheme && theme.VR01) {
     selectedTheme = 'visualrefresh';

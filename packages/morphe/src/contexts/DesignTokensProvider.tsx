@@ -15,7 +15,7 @@ const useThemeToStyles = ({
   forceTheme,
   languageMode = 'default',
 }: {
-  forceTheme?: typeof CLASSIC | typeof VISUALREFRESH | typeof CALICO01;
+  forceTheme?: typeof CLASSIC | typeof VISUALREFRESH | typeof CALICO01 | 'hybrid';
   languageMode?: 'default' | 'tall' | 'ck' | 'ja' | 'th' | 'vi';
 }) => {
   // GET COLOR SCHEME MODE
@@ -27,7 +27,7 @@ const useThemeToStyles = ({
 
   const theme = useExperimentalTheme();
 
-  const isVR = theme.VR01 || forceTheme === VISUALREFRESH;
+  const isVR = theme.VR01 || forceTheme === VISUALREFRESH || forceTheme === 'hybrid';
 
   const isCalico01 = theme.CA01 || forceTheme === CALICO01;
 
@@ -76,7 +76,7 @@ type Props = {
   /**
    * Forces a theme. It allows applying a theme on delimited sections. It should be accompanied of a root selector.
    */
-  forceTheme?: 'classic' | 'visualrefresh' | 'calico01';
+  forceTheme?: 'classic' | 'visualrefresh' | 'calico01' | 'hybrid';
   /**
    * Forces a theme. It allows applying a theme on delimited sections. It should be accompanied of forceTheme.
    */

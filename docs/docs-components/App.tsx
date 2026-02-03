@@ -75,7 +75,7 @@ export default function App({ children, files }: Props) {
         <AppContextConsumer>
           {({ colorScheme }) => (
             <ColorSchemeProvider colorScheme={colorScheme}>
-              <DesignTokensProvider>
+              <DesignTokensProvider forceTheme="hybrid">
                 <GlobalEventsHandlerProvider linkHandlers={{ onNavigation: useOnNavigation }}>
                   <NavigationContextProvider>
                     <LocalFilesProvider files={files}>
