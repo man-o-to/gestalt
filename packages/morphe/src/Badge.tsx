@@ -121,12 +121,12 @@ export default function Badge({
   });
 
   const COLOR_TEXT_MAP = Object.freeze({
-    'info': 'shopping',
-    'error': 'error',
-    'warning': 'warning',
-    'success': 'success',
-    'neutral': theme.MAIN ? 'default' : 'inverse',
-    'recommendation': 'recommendation',
+    'info': theme.MAIN ? 'inverse' : 'shopping',
+    'error': theme.MAIN ? 'inverse' : 'error',
+    'warning': theme.MAIN ? 'inverse' : 'warning',
+    'success': theme.MAIN ? 'inverse' : 'success',
+    'neutral': theme.MAIN ? 'inverse' : 'inverse',
+    'recommendation': theme.MAIN ? 'inverse' : 'recommendation',
     'darkWash': 'light',
     'lightWash': 'dark',
   });
